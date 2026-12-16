@@ -20,7 +20,7 @@
     <properties>
         <java.version>25</java.version>
         <!-- rest-assured is not managed by Spring Boot 4 -->
-        <rest-assured.version>6.3.0</rest-assured.version>
+        <rest-assured.version>7.0.0</rest-assured.version>
     </properties>
 
     <dependencies>
