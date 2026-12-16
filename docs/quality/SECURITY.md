@@ -137,6 +137,7 @@ GitHub の **Security** タブ → **Code scanning** から確認できます。
 - **レビュアー**: @nagashima-toru（プロジェクトに応じて変更）
 - **ラベル**: `dependencies` + エコシステム固有のラベル
 - **コミットメッセージ**: `chore(deps): ...`
+- **まとめ方**: maven・npm の minor・patch は1つの PR にまとめる。npm の playwright 系・storybook 系は版を揃えるためメジャーも含めて一緒に上げる。それ以外のメジャーは個別 PR
 
 #### 自動マージ戦略
 
