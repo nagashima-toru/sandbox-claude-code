@@ -35,6 +35,10 @@ updates:
     commit-message:
       prefix: "chore(deps):"
       include: "scope"
+    groups:
+      # minor・patch は1つの PR にまとめる（メジャーは個別 PR で確認する）
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     ignore:
       # Spring Boot は慎重にアップデート
       - dependency-name: "org.springframework.boot:*"
@@ -57,6 +61,20 @@ updates:
     commit-message:
       prefix: "chore(deps):"
       include: "scope"
+    groups:
+      # 版を揃える必要があるパッケージはメジャーも含めて一緒に上げる（先に書いたグループが優先される）
+      playwright:
+        patterns:
+          - "playwright"
+          - "@playwright/*"
+      storybook:
+        patterns:
+          - "storybook"
+          - "@storybook/*"
+          - "eslint-plugin-storybook"
+      # それ以外の minor・patch は1つの PR にまとめる（メジャーは個別 PR で確認する）
+      minor-and-patch:
+        update-types: ["minor", "patch"]
     ignore:
       # Next.js は慎重にアップデート
       - dependency-name: "next"
