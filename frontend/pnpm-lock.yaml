@@ -33,7 +33,7 @@ overrides:
   follow-redirects@<1.16.2: '>=1.16.2'
   cross-spawn@<7.1.1: '>=7.1.1 <8'
   ws@>=7.0.0 <7.5.14: ^7.5.14
-  ws@>=8.0.0 <8.23.0: '>=8.23.0 <9'
+  ws@>=8.0.0 <8.23.4: '>=8.23.4 <9'
   semver@>=6.0.0 <6.3.2: ^6.3.2
   glob@>=13.0.0 <14.0.6: ^14.0.6
   katex@<0.18.2: '>=0.18.2 <0.19'
@@ -5453,8 +5453,8 @@ packages:
       utf-8-validate:
         optional: true
 
-  ws@8.23.1:
-    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -7705,7 +7705,7 @@ snapshots:
       sirv: 3.0.2
       tinyrainbow: 3.2.0
       vitest: 4.1.12(@types/node@24.19.2)(@vitest/browser-playwright@4.1.12)(@vitest/coverage-v8@4.1.12)(@vitest/ui@4.1.12)(jsdom@31.3.0)(msw@2.15.0(@types/node@24.19.2)(typescript@5.9.3))(vite@8.4.6(@types/node@24.19.2)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1))
-      ws: 8.23.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - msw
@@ -10897,7 +10897,7 @@ snapshots:
 
   ws@7.5.16: {}
 
-  ws@8.23.1: {}
+  ws@8.23.4: {}
 
   xml-name-validator@5.0.0: {}
 
