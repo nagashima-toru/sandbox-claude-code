@@ -4,6 +4,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
 import com.sandbox.api.application.dto.LoginResponse;
@@ -62,6 +63,8 @@ class RefreshTokenUseCaseTest {
     assertThatThrownBy(() -> refreshTokenUseCase.execute("invalid-token"))
         .isInstanceOf(BadCredentialsException.class)
         .hasMessage("Invalid refresh token");
+    // The store check throws the same exception, so confirm the token was rejected before it
+    verifyNoInteractions(tokenStore, userRepository);
   }
 
   @Test

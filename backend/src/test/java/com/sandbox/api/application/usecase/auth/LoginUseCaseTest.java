@@ -6,6 +6,10 @@ import static org.mockito.ArgumentMatchers.anyString;
 import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.when;
 
+import ch.qos.logback.classic.Level;
+import ch.qos.logback.classic.Logger;
+import ch.qos.logback.classic.spi.ILoggingEvent;
+import ch.qos.logback.core.read.ListAppender;
 import com.sandbox.api.application.dto.LoginResponse;
 import com.sandbox.api.application.service.TokenProvider;
 import com.sandbox.api.application.service.TokenStore;
@@ -18,6 +22,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
+import org.slf4j.LoggerFactory;
 import org.springframework.security.authentication.BadCredentialsException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 
@@ -88,6 +93,40 @@ class LoginUseCaseTest {
     assertThatThrownBy(() -> loginUseCase.execute("testuser", "wrongpassword"))
         .isInstanceOf(BadCredentialsException.class)
         .hasMessage("Invalid username or password");
+  }
+
+  @Test
+  void execute_withLineBreakInUsername_logsSanitizedUsername() {
+    // Arrange
+    String username = "test\nuser";
+    User user =
+        User.builder()
+            .id(1L)
+            .username(username)
+            .passwordHash("$2a$10$hashedPassword")
+            .role(Role.ADMIN)
+            .build();
+    when(userRepository.findByUsername(username)).thenReturn(Optional.of(user));
+    when(passwordEncoder.matches("wrongpassword", user.getPasswordHash())).thenReturn(false);
+
+    Logger logger = (Logger) LoggerFactory.getLogger(LoginUseCase.class);
+    ListAppender<ILoggingEvent> appender = new ListAppender<>();
+    appender.start();
+    logger.addAppender(appender);
+
+    // Act
+    try {
+      assertThatThrownBy(() -> loginUseCase.execute(username, "wrongpassword"))
+          .isInstanceOf(BadCredentialsException.class);
+    } finally {
+      logger.detachAppender(appender);
+    }
+
+    // Assert
+    assertThat(appender.list)
+        .filteredOn(event -> event.getLevel() == Level.WARN)
+        .extracting(ILoggingEvent::getFormattedMessage)
+        .containsExactly("Failed login attempt for username: test_user");
   }
 
   @Test

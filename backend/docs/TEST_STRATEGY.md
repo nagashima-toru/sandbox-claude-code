@@ -428,6 +428,20 @@ void testName() {
 ../scripts/backend/coverage-baseline.sh --compare <基準値ファイル>  # 変更後。LINE / BRANCH が下がると exit 1
 ```
 
+### テストの弱さを測る（PIT）
+
+カバレッジは「実行したか」しか見ない。PIT は本体をわざと壊し、テストが気づくかを見る。
+手元で必要なときに動かす（CI では動かさない）。Docker は不要。対象のクラスは `pom.xml` の `pit` プロファイルに書く。
+
+```bash
+./mvnw test-compile -Ppit pitest:mutationCoverage
+# レポート: target/pit-reports/index.html（SURVIVED と NO_COVERAGE が見逃し）
+```
+
+- 見逃しは全部を直さない。壊れると困る動きだけテストを足す
+- 何も確かめないテストが1本混ざっても、ほかのテストが気づけば点数は変わらない
+- `-DfullMutationMatrix=true` を付けると、`mutations.xml` でテストごとの検出数が分かる。0件のテストは中身を見直す（例外で落ちるだけでも検出に数えるので、目安にとどめる）
+
 ---
 
 ## 7. CI/CDでの統合

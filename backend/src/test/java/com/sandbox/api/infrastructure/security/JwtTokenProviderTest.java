@@ -2,10 +2,12 @@ package com.sandbox.api.infrastructure.security;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import io.jsonwebtoken.Claims;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.security.Keys;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
+import java.time.temporal.ChronoUnit;
 import java.util.Date;
 import javax.crypto.SecretKey;
 import org.junit.jupiter.api.BeforeEach;
@@ -182,16 +184,41 @@ class JwtTokenProviderTest {
   }
 
   @Test
-  @DisplayName("アクセストークンとリフレッシュトークンが異なる有効期限を持つこと")
-  void tokens_shouldHaveDifferentExpirations() {
-    // Given
-    String username = "testuser";
+  @DisplayName("アクセストークンに発行者・発行時刻・有効期限が設定されること")
+  void generateAccessToken_withValidUser_setsIssuerAndExpiration() {
+    // Arrange
+    Instant before = Instant.now().truncatedTo(ChronoUnit.SECONDS);
 
-    // When
-    String accessToken = jwtTokenProvider.generateAccessToken(username, "ADMIN");
-    String refreshToken = jwtTokenProvider.generateRefreshToken(username);
+    // Act
+    String token = jwtTokenProvider.generateAccessToken("testuser", "ADMIN");
 
-    // Then
-    assertThat(accessToken).isNotEqualTo(refreshToken);
+    // Assert
+    assertIssuerAndLifetime(token, before, ACCESS_TOKEN_EXPIRATION);
+  }
+
+  @Test
+  @DisplayName("リフレッシュトークンに発行者・発行時刻・有効期限が設定されること")
+  void generateRefreshToken_withValidUser_setsIssuerAndExpiration() {
+    // Arrange
+    Instant before = Instant.now().truncatedTo(ChronoUnit.SECONDS);
+
+    // Act
+    String token = jwtTokenProvider.generateRefreshToken("testuser");
+
+    // Assert
+    assertIssuerAndLifetime(token, before, REFRESH_TOKEN_EXPIRATION);
+  }
+
+  /** JWT timestamps have second precision, so {@code before} must be truncated to seconds. */
+  private void assertIssuerAndLifetime(String token, Instant before, long lifetimeMillis) {
+    SecretKey key = Keys.hmacShaKeyFor(SECRET_KEY.getBytes(StandardCharsets.UTF_8));
+    Claims claims = Jwts.parser().verifyWith(key).build().parseSignedClaims(token).getPayload();
+
+    assertThat(claims.getIssuer()).isEqualTo(ISSUER);
+    assertThat(claims.getIssuedAt()).isNotNull();
+    assertThat(claims.getExpiration()).isNotNull();
+    Instant issuedAt = claims.getIssuedAt().toInstant();
+    assertThat(issuedAt).isBetween(before, Instant.now());
+    assertThat(claims.getExpiration().toInstant()).isEqualTo(issuedAt.plusMillis(lifetimeMillis));
   }
 }
