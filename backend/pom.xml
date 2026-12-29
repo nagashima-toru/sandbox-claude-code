@@ -482,4 +482,52 @@
             </plugin>
         </plugins>
     </build>
+
+    <profiles>
+        <!--
+            Mutation testing: ./mvnw test-compile -Ppit pitest:mutationCoverage
+            CI does not run this profile, so run it once by hand after a version bump.
+        -->
+        <profile>
+            <id>pit</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.pitest</groupId>
+                        <artifactId>pitest-maven</artifactId>
+                        <version>1.31.1</version>
+                        <configuration>
+                            <targetClasses>
+                                <param>com.sandbox.api.application.usecase.auth.LoginUseCase</param>
+                                <param>com.sandbox.api.application.usecase.auth.RefreshTokenUseCase</param>
+                                <param>com.sandbox.api.infrastructure.security.JwtTokenProvider</param>
+                            </targetClasses>
+                            <targetTests>
+                                <param>com.sandbox.api.application.usecase.auth.LoginUseCaseTest</param>
+                                <param>com.sandbox.api.application.usecase.auth.RefreshTokenUseCaseTest</param>
+                                <param>com.sandbox.api.infrastructure.security.JwtTokenProviderTest</param>
+                            </targetTests>
+                            <mutators>
+                                <mutator>STRONGER</mutator>
+                                <!-- Drops one call from a builder chain, e.g. a token without an expiration -->
+                                <mutator>EXPERIMENTAL_NAKED_RECEIVER</mutator>
+                            </mutators>
+                            <outputFormats>
+                                <param>HTML</param>
+                                <param>XML</param>
+                            </outputFormats>
+                        </configuration>
+                        <dependencies>
+                            <!-- Without this plugin PIT cannot run JUnit Jupiter tests -->
+                            <dependency>
+                                <groupId>org.pitest</groupId>
+                                <artifactId>pitest-junit5-plugin</artifactId>
+                                <version>1.2.3</version>
+                            </dependency>
+                        </dependencies>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
 </project>
