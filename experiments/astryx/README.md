@@ -26,7 +26,7 @@ Issue #357 の実験。同じ土台・同じ依頼文・同じモデルで、案
 ## 気づき
 
 - 案内なしの AI も `npx astryx component` で部品を調べた。違いは CLAUDE.md の案内だけ。
-- 回2は、案内の「テンプレートから始める」に従って Astryx テンプレートを使い、存在しない `@heroicons/react` を import した。型検査が落ち、AI はそのファイルを消して直した（回6は落ちなかった）。
+- 回2は、案内の「テンプレートから始める」に従って Astryx のテンプレートを使った。テンプレートは npm の部品 `@heroicons/react` を使うが、土台に入っていなかった。実験は npm install を許可していなかったため、型検査が落ち、AI はそのファイルを消して直した（回6は同じ案内が出たが落ちなかった）。
 - 案内なしの回には生の `<div>` や `style` の指摘が出た（計3件）。案内ありは0。doctor は案内が勧める検査なので、有利に出る参考値。
 - 権限拒否が1回あたり2〜5件あった（`cd ... && ...` などの複合コマンド、作業フォルダ外の `ls`）。両条件で同程度。
 - 日本語の検索語は CLI で0件になる（「検索」「ボタン」「削除の確認」を確認済み）。この実行で、日本語の検索で0件になった回はない。回2・回4は説明文に日本語を混ぜて `astryx build` に渡し、英語の部品名で引いた。
@@ -35,7 +35,7 @@ Issue #357 の実験。同じ土台・同じ依頼文・同じモデルで、案
 
 - 取り入れたい: 画面の確認を役割と名前で書く（check.mjs の方式）。
 - 取り入れたい: 仕上げに機械の検査（doctor 相当）を回す。案内なしの回で指摘が出た。
-- やめておく: 「テンプレートから始める」指示。回2で存在しない依存を import し、型検査を落とした。
+- 今回は判断できない: 「テンプレートから始める」指示。回2の型検査失敗は、依存を入れられない実験条件の影響があり、1回だけなので判断しない。
 
 ## 方法
 
@@ -55,6 +55,7 @@ Issue #357 の実験。同じ土台・同じ依頼文・同じモデルで、案
    - `npx astryx theme add neutral`。`vite.config.ts` に `react()` と `stylex.vite()`。
    - `main.tsx` で `reset.css`・`astryx.css` を読み、`<Theme>` で包む。`App.tsx` は空。
    - scripts に `"typecheck": "tsc -b"` と `"build": "tsc -b && vite build"`。
+   - テンプレートを使う場合は `npm i @heroicons/react@^2.2.0` も入れる（ひな形が使う npm の部品。CLI も同じ案内を出す）。
 2. `src/notices.ts` に、check.mjs の NOTICES と同じ23件を書く。`CLAUDE.md` は1行。
 3. 案内ありは、そのフォルダで `npx astryx init`（`--user` は使わない）。
 4. 各回は、prompt.md のコードブロックの中身を stdin で渡す。
@@ -70,4 +71,4 @@ Issue #357 の実験。同じ土台・同じ依頼文・同じモデルで、案
 5. 確認: 別フォルダで `npm i playwright@1.66.1` と `npx playwright install chromium`。check.mjs を置く。
    `npm run build` の後、別のターミナルで `npm run preview -- --port 4173 --strictPort` を起動し、
    `node check.mjs http://localhost:4173/ out` を実行する。終了コードは 8/8 なら 0、それ以外は 1。
-6. 仕上げの検査: `npx astryx doctor --built dist --json` の `core-props`・`button-actions`・`built-astryx-purity` を数える。
+6. 仕上げの検査: `npx astryx doctor --built . --json` の `core-props`・`button-actions`・`built-astryx-purity` を数える。`--built dist` にすると purity は Not inspected になり、数えられない。
