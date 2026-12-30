@@ -59,3 +59,18 @@ export const valueOf = (loc) =>
   loc.evaluate((el) =>
     ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName) ? el.value : (el.textContent ?? '').trim(),
   );
+
+// The text a person sees in an element. Text inside visually hidden parts (screen-reader-only labels) is left out.
+export const visibleTextOf = (loc) =>
+  loc.evaluate((root) => {
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    const parts = [];
+    for (let n = walker.nextNode(); n; n = walker.nextNode()) {
+      const el = n.parentElement;
+      if (!el || el.closest('style, script')) continue;
+      const r = el.getBoundingClientRect();
+      const s = getComputedStyle(el);
+      if (r.width > 4 && r.height > 4 && s.visibility !== 'hidden' && s.display !== 'none') parts.push(n.textContent);
+    }
+    return parts.join('').trim();
+  });

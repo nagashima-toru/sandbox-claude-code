@@ -1,4 +1,4 @@
-// Checks the notice-admin screen against the 16 items of Issue #359 (A1-A10, B1-B6).
+// Checks the notice-admin screen against the 18 items of Issue #359 (A1-A12, B1-B6).
 // Each item opens a fresh browser context, so one failure does not affect the others.
 // Finds controls by role and name (name = contains), counts only visible text,
 // and reads the test hook window.__noticeTest (set up by src/api.ts) for failures and save calls.
@@ -7,7 +7,7 @@ import {chromium} from 'playwright';
 import AxeBuilder from '@axe-core/playwright';
 import {mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {sameDate, sleep, until, setText, setSelect, setDate, valueOf} from './helpers.mjs';
+import {sameDate, sleep, until, setText, setSelect, setDate, valueOf, visibleTextOf} from './helpers.mjs';
 
 const [url, outDir = './out'] = process.argv.slice(2);
 if (!url) {
@@ -75,13 +75,19 @@ const waitDialogClosed = (page) => until(() => dialogCount(page), (n) => n === 0
 
 const dataRows = (page) => page.getByRole('row').filter({has: page.getByRole('cell').or(page.getByRole('gridcell'))});
 const rowFor = (page, title) => dataRows(page).filter({hasText: title});
+// The 件名 (title) of each shown row: the cell under the 件名 header, so an extra column (a checkbox) does not shift it.
 async function rowTitles(page) {
+  const headers = page.getByRole('columnheader');
+  let col = 0;
+  for (let h = 0; h < (await headers.count()); h++) {
+    if ((await visibleTextOf(headers.nth(h))) === '件名') col = h;
+  }
   const rows = dataRows(page);
   const n = await rows.count();
   const out = [];
   for (let i = 0; i < n; i++) {
-    const cell = rows.nth(i).getByRole('cell').or(rows.nth(i).getByRole('gridcell')).first();
-    out.push((await cell.textContent()).trim());
+    const cells = rows.nth(i).getByRole('cell').or(rows.nth(i).getByRole('gridcell'));
+    out.push(await visibleTextOf(cells.nth(col)));
   }
   return out;
 }
@@ -113,6 +119,9 @@ async function openEdit(page, title) {
   await button(rowFor(page, title), '編集').click();
   await waitDialogOpen(page);
 }
+// Waits until the CSS animations and transitions on the page have finished.
+const settleAnimations = (page) =>
+  page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished.catch(() => undefined))));
 const clickSave = (page) => button(dlg(page), '保存').click();
 // Deletes the first row shown (confirming with 削除する) and returns its title.
 async function deleteFirstOnPage(page) {
@@ -459,11 +468,13 @@ await step('B6', '一覧と、間違いが出ている入力画面で、axe の�
   await go(page);
   await waitList(page);
   const heavy = (r) => r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
+  await settleAnimations(page);
   const listResult = heavy(await new AxeBuilder({page}).analyze());
   ok(listResult.length === 0, `一覧: ${listResult.map((v) => v.id).join(', ')}`);
   await openCreate(page);
   await clickSave(page);
   await shownText(page, '件名を入力してください');
+  await settleAnimations(page); // a dialog still fading in gives a false colour-contrast result
   const dialogResult = heavy(await new AxeBuilder({page}).analyze());
   ok(dialogResult.length === 0, `入力画面: ${dialogResult.map((v) => v.id).join(', ')}`);
 });
