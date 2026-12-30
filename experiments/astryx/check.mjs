@@ -1,5 +1,5 @@
 // Checks the notice-list screen built from the spec in prompt.md (issue #357).
-// Finds controls only by role and accessible name, so it does not depend on how the screen is built.
+// Finds controls by role and accessible name where it can; the count and the empty message are found by text.
 // Usage: node check.mjs <url> [outDir]   (run from a folder that has `playwright` installed)
 import {chromium} from 'playwright';
 import {mkdirSync, writeFileSync} from 'node:fs';
