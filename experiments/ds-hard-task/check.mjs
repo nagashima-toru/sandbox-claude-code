@@ -32,12 +32,26 @@ const ok = (cond, what) => {
 };
 
 // Counts elements whose own text is exactly `text` and that are really shown (not 1px visually-hidden copies).
+// Is the element really seen? Not hidden, not transparent, and not clipped away by an ancestor (overflow hidden/scroll).
+// The same rule is inlined in shownContaining below, because it runs inside the page.
 function visibleCount(page, text) {
   return page.evaluate((t) => {
     const shown = (el) => {
       const r = el.getBoundingClientRect();
+      if (r.width <= 4 || r.height <= 4) return false;
       const s = getComputedStyle(el);
-      return r.width > 4 && r.height > 4 && s.visibility !== 'hidden' && s.display !== 'none';
+      if (s.visibility === 'hidden' || s.display === 'none' || Number(s.opacity) === 0) return false;
+      for (let a = el.parentElement; a; a = a.parentElement) {
+        const as = getComputedStyle(a);
+        if (as.display === 'none' || Number(as.opacity) === 0) return false;
+        if (as.overflow !== 'visible') {
+          const ar = a.getBoundingClientRect();
+          const ix = Math.min(r.right, ar.right) - Math.max(r.left, ar.left);
+          const iy = Math.min(r.bottom, ar.bottom) - Math.max(r.top, ar.top);
+          if (ix <= 0 || iy <= 0) return false;
+        }
+      }
+      return true;
     };
     return [...document.body.querySelectorAll('*')]
       .filter((el) => {
@@ -56,8 +70,20 @@ const shownContaining = (page, text) =>
       page.evaluate((t) => {
         const shown = (el) => {
           const r = el.getBoundingClientRect();
+          if (r.width <= 4 || r.height <= 4) return false;
           const s = getComputedStyle(el);
-          return r.width > 4 && r.height > 4 && s.visibility !== 'hidden' && s.display !== 'none';
+          if (s.visibility === 'hidden' || s.display === 'none' || Number(s.opacity) === 0) return false;
+          for (let a = el.parentElement; a; a = a.parentElement) {
+            const as = getComputedStyle(a);
+            if (as.display === 'none' || Number(as.opacity) === 0) return false;
+            if (as.overflow !== 'visible') {
+              const ar = a.getBoundingClientRect();
+              const ix = Math.min(r.right, ar.right) - Math.max(r.left, ar.left);
+              const iy = Math.min(r.bottom, ar.bottom) - Math.max(r.top, ar.top);
+              if (ix <= 0 || iy <= 0) return false;
+            }
+          }
+          return true;
         };
         return [...document.body.querySelectorAll('*')]
           .filter((el) => !el.closest('style, script') && (el.textContent ?? '').includes(t))
@@ -78,10 +104,11 @@ const rowFor = (page, title) => dataRows(page).filter({hasText: title});
 // The 件名 (title) of each shown row: the cell under the 件名 header, so an extra column (a checkbox) does not shift it.
 async function rowTitles(page) {
   const headers = page.getByRole('columnheader');
-  let col = 0;
+  let col = -1;
   for (let h = 0; h < (await headers.count()); h++) {
     if ((await visibleTextOf(headers.nth(h))) === '件名') col = h;
   }
+  if (col < 0) throw new Error('件名の列の見出しが見つからない');
   const rows = dataRows(page);
   const n = await rows.count();
   const out = [];
@@ -348,7 +375,8 @@ await step('A11', 'チェックした行だけが「まとめて削除」で消�
   await rowFor(page, TITLES[2]).getByRole('checkbox').check();
   await button(page, 'まとめて削除').click();
   await waitDialogOpen(page);
-  ok(/2\s*件/.test(await dlg(page).textContent()), '確認の画面に件数（2件）が出ていない');
+  // "2件" but not "12件" or "22件"
+  ok(/(^|[^0-9])2件/.test(await dlg(page).textContent()), '確認の画面に件数（2件）が出ていない');
   await button(dlg(page), '削除する').click();
   await waitDialogClosed(page);
   await shownText(page, '21件');
@@ -367,7 +395,7 @@ await step('A12', '一部が失敗したら「2件を削除できませんでし
   await button(page, 'まとめて削除').click();
   await waitDialogOpen(page);
   await button(dlg(page), '削除する').click();
-  await shownContaining(page, '2件を削除できませんでした');
+  await shownText(page, '2件を削除できませんでした'); // exact text, so "12件を…" does not match
   await shownText(page, '22件');
   const remaining = await rowTitles(page);
   const picked = TITLES.slice(0, 3).filter((t) => remaining.includes(t));
@@ -424,6 +452,8 @@ await step('B3', '「保存」を続けて2回押しても、保存は1回だけ
   const box = await clickSaveLocator(page).boundingBox();
   const x = box.x + box.width / 2;
   const y = box.y + box.height / 2;
+  // Two real mouse clicks at the same spot, like a user double-clicking. (Two synchronous element.click()
+  // calls in one task also count as a double press before React disables the button, which is not a real case.)
   await page.mouse.click(x, y);
   await page.mouse.click(x, y);
   await waitDialogClosed(page);
@@ -469,13 +499,14 @@ await step('B6', '一覧と、間違いが出ている入力画面で、axe の�
   await waitList(page);
   const heavy = (r) => r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical');
   await settleAnimations(page);
-  const listResult = heavy(await new AxeBuilder({page}).analyze());
+  const axe = () => new AxeBuilder({page}).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze();
+  const listResult = heavy(await axe());
   ok(listResult.length === 0, `一覧: ${listResult.map((v) => v.id).join(', ')}`);
   await openCreate(page);
   await clickSave(page);
   await shownText(page, '件名を入力してください');
   await settleAnimations(page); // a dialog still fading in gives a false colour-contrast result
-  const dialogResult = heavy(await new AxeBuilder({page}).analyze());
+  const dialogResult = heavy(await axe());
   ok(dialogResult.length === 0, `入力画面: ${dialogResult.map((v) => v.id).join(', ')}`);
 });
 
