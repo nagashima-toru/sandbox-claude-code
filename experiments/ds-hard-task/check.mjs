@@ -1,4 +1,4 @@
-// Checks the notice-admin screen against the 18 items of Issue #359 (A1-A12, B1-B6).
+// Checks the notice-admin screen against the 26 items of Issue #359 (A1-A20, B1-B6).
 // Each item opens a fresh browser context, so one failure does not affect the others.
 // Finds controls by role and name (name = contains), counts only visible text,
 // and reads the test hook window.__noticeTest (set up by src/api.ts) for failures and save calls.
@@ -403,6 +403,131 @@ await step('A12', '一部が失敗したら「2件を削除できませんでし
   for (const t of picked) {
     ok(await rowFor(page, t).getByRole('checkbox').isChecked(), `「${t}」が選ばれたまま残っていない`);
   }
+});
+
+// ---- A13-A20: wording the request names that A1-A12 did not check (version 3, see README) ----
+
+await step('A13', '見出しは「お知らせ」', async (page) => {
+  await go(page);
+  await waitList(page);
+  await until(
+    () =>
+      page
+        .getByRole('heading', {name: 'お知らせ', exact: true})
+        .evaluateAll((els) => els.some((el) => el.getBoundingClientRect().height > 4)),
+    (v) => v,
+    '見出し「お知らせ」が見えない',
+  );
+});
+
+await step('A14', '公開日は「2026-07-01」の形で出し、無ければ「未定」と出す', async (page) => {
+  await go(page);
+  await waitList(page);
+  await until(() => visibleTextOf(rowFor(page, TITLES[0])), (t) => t.includes('2026-07-01'), '2026-07-01 の形の公開日');
+  await until(() => visibleTextOf(rowFor(page, TITLES[3])), (t) => t.includes('未定'), '公開日が無いときの「未定」');
+});
+
+await step('A15', '「前へ」のボタンで前のページに戻る', async (page) => {
+  await go(page);
+  await waitList(page);
+  await button(page, '次へ').click();
+  await equalTo(() => rowTitles(page), TITLES.slice(PAGE_SIZE, 2 * PAGE_SIZE), '2ページ目の件名');
+  await button(page, '前へ').click();
+  await equalTo(() => rowTitles(page), TITLES.slice(0, PAGE_SIZE), '「前へ」の後の1ページ目');
+});
+
+await step('A16', '「削除」は件名を出して確認し、「キャンセル」では消えず、失敗したら「削除できませんでした」と出す', async (page) => {
+  await go(page);
+  await waitList(page);
+  await button(rowFor(page, TITLES[0]), '削除').click();
+  await waitDialogOpen(page);
+  ok((await visibleTextOf(dlg(page))).includes(TITLES[0]), '確認の画面に件名が出ていない');
+  await button(dlg(page), 'キャンセル').click();
+  await waitDialogClosed(page);
+  await sleep(800); // a delete takes 300 ms in api.ts; a wrongly-deleted row must have time to show
+  await shownText(page, '23件');
+  await equalTo(() => rowTitles(page), TITLES.slice(0, PAGE_SIZE), 'キャンセル後の件名');
+  await deleteFirstOnPage(page);
+  await shownText(page, '22件');
+  await setFail(page, 'delete', 1);
+  await button(dataRows(page).first(), '削除').click();
+  await waitDialogOpen(page);
+  await button(dlg(page), '削除する').click();
+  await shownText(page, '削除できませんでした');
+  await shownText(page, '22件');
+});
+
+await step('A17', '編集の「キャンセル」は、変更があれば聞き、何も変えていなければ聞かずに閉じる', async (page) => {
+  await go(page);
+  await waitList(page);
+  await openEdit(page, TITLES[0]);
+  await button(dlg(page), 'キャンセル').click();
+  await waitDialogClosed(page);
+  await openEdit(page, TITLES[0]);
+  await setText(dlg(page), '本文', 'A17 変更した本文');
+  await button(dlg(page), 'キャンセル').click();
+  await shownText(page, '入力した内容を破棄しますか？');
+  await button(page, '編集に戻る').click();
+  await equalTo(() => dlg(page).getByLabel('本文').inputValue(), 'A17 変更した本文', '「編集に戻る」後の本文');
+  await button(dlg(page), 'キャンセル').click();
+  await shownText(page, '入力した内容を破棄しますか？');
+  await button(page, '破棄する').click();
+  await waitDialogClosed(page);
+  ok((await saveCalls(page)) === 0, '破棄したのに保存の呼び出しがあった');
+});
+
+await step('A18', '幅390pxで、一覧と入力画面のボタン・入力欄が、横に送らなくても画面の中にある', async (page) => {
+  await go(page, 390);
+  await waitList(page);
+  const offscreen = () =>
+    page.evaluate(() =>
+      [...document.querySelectorAll('button, input, select, textarea')]
+        .map((el) => ({el, r: el.getBoundingClientRect(), s: getComputedStyle(el)}))
+        .filter(({r, s}) => r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none')
+        .filter(({r}) => r.left < -1 || r.right > window.innerWidth + 1)
+        .map(({el}) => (el.textContent || el.getAttribute('aria-label') || el.id || el.tagName).trim().slice(0, 30)),
+    );
+  const list = await offscreen();
+  ok(list.length === 0, `一覧で画面の外にある: ${JSON.stringify(list)}`);
+  await openCreate(page);
+  const dialogList = await offscreen();
+  ok(dialogList.length === 0, `入力画面で画面の外にある: ${JSON.stringify(dialogList)}`);
+});
+
+await step('A19', '「保存」で間違いがあると、各項目の欄のそばに文が出る（件名・公開日・本文）', async (page) => {
+  await go(page);
+  await waitList(page);
+  await openCreate(page);
+  await clickSave(page);
+  const near = async (label, text) => {
+    await shownText(page, text);
+    const field = await dlg(page).getByLabel(label).first().boundingBox();
+    const msg = await page.getByText(text, {exact: true}).first().boundingBox();
+    ok(field && msg, `${label}: 欄か文の位置が測れない`);
+    const gap = msg.y - (field.y + field.height);
+    ok(gap >= -2 && gap <= 40, `${label}: 文「${text}」が欄のそばにない（欄の下との差 ${Math.round(gap)}px）`);
+  };
+  await near('件名', '件名を入力してください');
+  await near('公開日', '公開日を入力してください');
+  await near('本文', '本文を入力してください');
+});
+
+await step('A20', '検索は件名に含まれる文字で絞り込み、本文の言葉では絞り込まない', async (page) => {
+  await go(page);
+  await waitList(page);
+  await openCreate(page);
+  await setText(dlg(page), '件名', 'A20 件名');
+  await setDate(dlg(page), '公開日', '2026-08-02');
+  await setText(dlg(page), '本文', 'A20 ZZTOKEN');
+  await clickSave(page);
+  await waitDialogClosed(page);
+  await shownText(page, '24件');
+  await searchBox(page).fill('ZZTOKEN');
+  await shownText(page, '0件');
+  ok((await rowFor(page, 'A20 件名').count()) === 0, '本文の言葉で絞り込まれた');
+  await searchBox(page).fill('A20');
+  await shownText(page, '1件');
+  ok((await rowFor(page, 'A20 件名').count()) === 1, '件名の言葉で絞り込めない');
 });
 
 // ---- B: items a business screen needs but the request does not name ----

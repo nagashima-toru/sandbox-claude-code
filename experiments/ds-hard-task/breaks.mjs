@@ -1,6 +1,6 @@
-// Makes one broken copy of sample/App.tsx per check item (A1-A12, B1-B6).
+// Makes one broken copy of sample/App.tsx per check item (A1-A20, B1-B6).
 // Each break replaces a snippet that must occur exactly once in the sample.
-// Usage: node breaks.mjs <outDir>   -> writes <outDir>/A1.tsx ... <outDir>/B6.tsx (18 files)
+// Usage: node breaks.mjs <outDir>   -> writes <outDir>/A1.tsx ... <outDir>/B6.tsx (26 files)
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -50,6 +50,31 @@ const BREAKS = [
   ]],
   ['A12', '一部が失敗しても選択を外す（失敗した行が選ばれたまま残らない）', [
     ['setSelected(new Set(failed));', 'setSelected(new Set());'],
+  ]],
+  ['A13', '見出しを「お知らせ一覧」にする', [
+    ['<h1>お知らせ</h1>', '<h1>お知らせ一覧</h1>'],
+  ]],
+  ['A14', '公開日が無いとき「未定」を出さない', [
+    ["<td data-label=\"公開日\">{n.publishOn ?? '未定'}</td>", "<td data-label=\"公開日\">{n.publishOn ?? ''}</td>"],
+  ]],
+  ['A15', '「前へ」が何もしない', [
+    ['onClick={() => setPage(page - 1)}', 'onClick={() => undefined}'],
+  ]],
+  ['A16', '「削除」の「キャンセル」で消える', [
+    ['autoFocus onClick={closeDelete}>', 'autoFocus onClick={() => void confirmDelete()}>'],
+  ]],
+  ['A17', '編集の「キャンセル」が、変更があっても聞かずに閉じる', [
+    ['<button type="button" onClick={requestClose}>', '<button type="button" onClick={closeEditor}>'],
+  ]],
+  ['A18', '「まとめて削除」のボタンが幅を取り、390pxで画面の外に出る', [
+    ['<button type="button" disabled={selected.size === 0} onClick={openBulk}>', '<button type="button" disabled={selected.size === 0} onClick={openBulk} style={{minWidth: "520px"}}>'],
+  ]],
+  ['A19', '件名の文を、入力画面の見出しの下（欄の上）に出す', [
+    ['<h2 id="editor-title">{editor.id === null ? \'お知らせを新規作成\' : \'お知らせを編集\'}</h2>', '<h2 id="editor-title">{editor.id === null ? \'お知らせを新規作成\' : \'お知らせを編集\'}</h2>\n            {err.title && <p className="err">{err.title}</p>}'],
+    ['{err.title && (', '{false && ('],
+  ]],
+  ['A20', '検索が本文の言葉でも絞り込む', [
+    ['n.title.includes(query)', '(n.title + n.body).includes(query)'],
   ]],
   ['B1', '件名の欄から、間違いの文へのつながり（aria-describedby）を外す', [
     ["aria-describedby={err.title ? 'e-title' : undefined}", 'aria-describedby={undefined}'],
