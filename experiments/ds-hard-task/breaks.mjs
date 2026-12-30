@@ -1,6 +1,6 @@
-// Makes 16 broken copies of sample/App.tsx, one per check item (A1-A10, B1-B6).
+// Makes one broken copy of sample/App.tsx per check item (A1-A12, B1-B6).
 // Each break replaces a snippet that must occur exactly once in the sample.
-// Usage: node breaks.mjs <outDir>   -> writes <outDir>/A1.tsx ... <outDir>/B6.tsx
+// Usage: node breaks.mjs <outDir>   -> writes <outDir>/A1.tsx ... <outDir>/B6.tsx (18 files)
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -44,6 +44,12 @@ const BREAKS = [
   ]],
   ['A10', '入力画面の幅を560pxに固定し、390pxで横にはみ出す', [
     ['width: min(560px, 100%);', 'width: 560px; min-width: 560px;'],
+  ]],
+  ['A11', 'まとめて削除で、選んでいない行も消す', [
+    ['const ids = [...selected];', 'const ids = (notices ?? []).map((n) => n.id);'],
+  ]],
+  ['A12', '一部が失敗しても選択を外す（失敗した行が選ばれたまま残らない）', [
+    ['setSelected(new Set(failed));', 'setSelected(new Set());'],
   ]],
   ['B1', '件名の欄から、間違いの文へのつながり（aria-describedby）を外す', [
     ["aria-describedby={err.title ? 'e-title' : undefined}", 'aria-describedby={undefined}'],

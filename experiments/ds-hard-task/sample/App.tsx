@@ -75,6 +75,10 @@ export default function App() {
   const [deleteTarget, setDeleteTarget] = useState<Notice | null>(null);
   const [deleteError, setDeleteError] = useState(false);
   const [deleting, setDeleting] = useState(false);
+  const [selected, setSelected] = useState<Set<number>>(new Set());
+  const [bulkOpen, setBulkOpen] = useState(false);
+  const [bulkBusy, setBulkBusy] = useState(false);
+  const [bulkError, setBulkError] = useState<string | null>(null);
   const triggerRef = useRef<HTMLElement | null>(null);
   const savingRef = useRef(false);
 
@@ -214,6 +218,48 @@ export default function App() {
     }
   }
 
+  useEffect(() => {
+    if (!bulkOpen) return;
+    const onKey = (ev: KeyboardEvent) => {
+      if (ev.key === 'Escape' && !bulkBusy) setBulkOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [bulkOpen, bulkBusy]);
+
+  function toggleSelected(id: number) {
+    setSelected((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
+
+  function openBulk() {
+    setBulkError(null);
+    setBulkOpen(true);
+  }
+
+  async function confirmBulk() {
+    if (bulkBusy) return;
+    setBulkBusy(true);
+    const ids = [...selected];
+    const failed: number[] = [];
+    for (const id of ids) {
+      try {
+        await deleteNotice(id);
+      } catch {
+        failed.push(id);
+      }
+    }
+    setBulkBusy(false);
+    setSelected(new Set(failed));
+    await load();
+    if (failed.length === 0) setBulkOpen(false);
+    else setBulkError(`${failed.length}件を削除できませんでした`);
+  }
+
   const err = editor?.errors ?? {};
 
   return (
@@ -235,6 +281,9 @@ export default function App() {
         </div>
         <button type="button" className="primary" onClick={openCreate}>
           新規作成
+        </button>
+        <button type="button" disabled={selected.size === 0} onClick={openBulk}>
+          まとめて削除
         </button>
       </div>
 
@@ -267,6 +316,12 @@ export default function App() {
                   <td data-label="状態">{n.status}</td>
                   <td data-label="公開日">{n.publishOn ?? '未定'}</td>
                   <td data-label="操作">
+                    <input
+                      type="checkbox"
+                      aria-label={`${n.title}を選択`}
+                      checked={selected.has(n.id)}
+                      onChange={() => toggleSelected(n.id)}
+                    />
                     <button type="button" aria-label={`${n.title}を編集`} onClick={(e) => openEdit(n, e)}>
                       編集
                     </button>
@@ -394,6 +449,29 @@ export default function App() {
                 </div>
               </div>
             )}
+          </div>
+        </div>
+      )}
+
+      {bulkOpen && (
+        <div className="overlay">
+          <div className="dialog" role="dialog" aria-modal="true" aria-labelledby="bulk-title">
+            <h2 id="bulk-title">お知らせをまとめて削除しますか？</h2>
+            {bulkError ? (
+              <p role="alert" className="err">
+                {bulkError}
+              </p>
+            ) : (
+              <p>{selected.size}件のお知らせを削除します。</p>
+            )}
+            <div className="actions">
+              <button type="button" onClick={() => setBulkOpen(false)} disabled={bulkBusy}>
+                キャンセル
+              </button>
+              <button type="button" className="primary" disabled={bulkBusy} onClick={() => void confirmBulk()}>
+                削除する
+              </button>
+            </div>
           </div>
         </div>
       )}

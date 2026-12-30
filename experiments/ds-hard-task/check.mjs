@@ -49,6 +49,24 @@ function visibleCount(page, text) {
   }, text);
 }
 const shownText = (page, text) => until(() => visibleCount(page, text), (n) => n > 0, `「${text}」が見えない`);
+// Waits until a visible element's own text contains `text`.
+const shownContaining = (page, text) =>
+  until(
+    () =>
+      page.evaluate((t) => {
+        const shown = (el) => {
+          const r = el.getBoundingClientRect();
+          const s = getComputedStyle(el);
+          return r.width > 4 && r.height > 4 && s.visibility !== 'hidden' && s.display !== 'none';
+        };
+        return [...document.body.querySelectorAll('*')]
+          .filter((el) => !el.closest('style, script') && (el.textContent ?? '').includes(t))
+          .filter((el) => ![...el.children].some((c) => (c.textContent ?? '').includes(t)))
+          .filter(shown).length;
+      }, text),
+    (n) => n > 0,
+    `「${text}」を含む文が見えない`,
+  );
 
 const dlg = (page) => page.getByRole('dialog').or(page.getByRole('alertdialog'));
 const dialogCount = (page) => dlg(page).count();
@@ -71,10 +89,14 @@ const searchBox = (page) => page.getByRole('searchbox', {name: '検索'}).or(pag
 const button = (scope, name) => scope.getByRole('button', {name});
 const hookCalls = (page) => page.evaluate(() => window.__noticeTest?.calls ?? []);
 const saveCalls = async (page) => (await hookCalls(page)).filter((c) => c === 'save').length;
-const setFail = (page, action) =>
-  page.evaluate((a) => {
-    window.__noticeTest.fail[a] = 1;
-  }, action);
+// Makes the next `times` calls of `action` fail.
+const setFail = (page, action, times = 1) =>
+  page.evaluate(
+    ({a, n}) => {
+      window.__noticeTest.fail[a] = n;
+    },
+    {a: action, n: times},
+  );
 
 async function go(page, width = 1280) {
   await page.setViewportSize({width, height: 800});
@@ -308,6 +330,43 @@ await step('A10', '幅390pxで、「新規作成」「編集」「削除」「�
 function clickSaveLocator(page) {
   return button(dlg(page), '保存');
 }
+
+// A11-A12: the bulk delete that the request adds after the first 75% result (see README).
+await step('A11', 'チェックした行だけが「まとめて削除」で消え、件数が減る', async (page) => {
+  await go(page);
+  await waitList(page);
+  await rowFor(page, TITLES[0]).getByRole('checkbox').check();
+  await rowFor(page, TITLES[2]).getByRole('checkbox').check();
+  await button(page, 'まとめて削除').click();
+  await waitDialogOpen(page);
+  ok(/2\s*件/.test(await dlg(page).textContent()), '確認の画面に件数（2件）が出ていない');
+  await button(dlg(page), '削除する').click();
+  await waitDialogClosed(page);
+  await shownText(page, '21件');
+  await equalTo(
+    () => rowTitles(page),
+    TITLES.filter((_, i) => i !== 0 && i !== 2).slice(0, PAGE_SIZE),
+    '選んでいない行だけが残る',
+  );
+});
+
+await step('A12', '一部が失敗したら「2件を削除できませんでした」が出て、失敗した行だけが選ばれたまま残る', async (page) => {
+  await go(page);
+  await waitList(page);
+  for (const t of TITLES.slice(0, 3)) await rowFor(page, t).getByRole('checkbox').check();
+  await setFail(page, 'delete', 2); // the first two deletions fail, the third succeeds
+  await button(page, 'まとめて削除').click();
+  await waitDialogOpen(page);
+  await button(dlg(page), '削除する').click();
+  await shownContaining(page, '2件を削除できませんでした');
+  await shownText(page, '22件');
+  const remaining = await rowTitles(page);
+  const picked = TITLES.slice(0, 3).filter((t) => remaining.includes(t));
+  ok(picked.length === 2, `選んだ3行のうち残ったのは ${picked.length} 行（2行のはず）`);
+  for (const t of picked) {
+    ok(await rowFor(page, t).getByRole('checkbox').isChecked(), `「${t}」が選ばれたまま残っていない`);
+  }
+});
 
 // ---- B: items a business screen needs but the request does not name ----
 
