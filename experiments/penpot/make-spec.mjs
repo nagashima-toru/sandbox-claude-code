@@ -23,7 +23,7 @@ parts.push(box({id: 'background', name: '背景', x: 0, y: 0, width: 1280, fill:
 
 // Heading row: heading on the left, 新規作成 button pinned to the right edge (1200).
 parts.push(text({id: 'heading', name: '見出し', x: 80, y: 34, content: 'お知らせ', size: 24, weight: 700, lineHeight: 32, color: '#1F2933'}));
-parts.push(box({id: 'create-button', name: '新規作成ボタン', right: 1200, y: 32, height: 36, radius: 4, fill: '#0B5FA5', text: {content: '新規作成', size: 14, weight: 600, color: '#FFFFFF'}}));
+parts.push(box({id: 'create-button', name: '新規作成ボタン', right: 1200, y: 32, height: 36, radius: 4, fill: '#0B5FA5', text: {fontId: FONT.fontId, content: '新規作成', size: 14, weight: 600, color: '#FFFFFF'}}));
 
 // Search: label, then input 320 wide.
 parts.push(text({id: 'search-label', name: '検索欄のラベル', x: 80, y: 92, content: '検索', size: 13, weight: 600, lineHeight: 18, color: '#3E4C59'}));
@@ -53,17 +53,17 @@ NOTICES.forEach((n, i) => {
   parts.push(box({id: `row-${row}-line`, name: `${row}行目の下の線`, x: 80, y: top + 43, width: 1120, height: 1, fill: '#E4E7EB'}));
   parts.push(text({id: `row-${row}-title`, name: `${row}行目の件名`, x: 96, y: top + 12, content: n.title, size: 14, lineHeight: 20, color: '#1F2933'}));
   const badge = n.status === '公開中' ? {fill: '#E3F4E8', color: '#1B6E3A'} : {fill: '#EEF2F6', color: '#52606D'};
-  parts.push(box({id: `row-${row}-status`, name: `${row}行目の状態の札`, x: 576, y: top + 11, height: 22, radius: 11, fill: badge.fill, text: {content: n.status, size: 12, weight: 600, color: badge.color}}));
+  parts.push(box({id: `row-${row}-status`, name: `${row}行目の状態の札`, x: 576, y: top + 11, height: 22, radius: 11, fill: badge.fill, text: {fontId: FONT.fontId, content: n.status, size: 12, weight: 600, color: badge.color}}));
   parts.push(text({id: `row-${row}-date`, name: `${row}行目の公開日`, x: 736, y: top + 12, content: n.date, size: 14, lineHeight: 20, color: '#1F2933'}));
-  parts.push(box({id: `row-${row}-edit`, name: `${row}行目の編集ボタン`, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {content: '編集', size: 13, weight: 600, color: '#1F2933'}}));
-  parts.push(box({id: `row-${row}-delete`, name: `${row}行目の削除ボタン`, right: 1184, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#C81E1E'}, text: {content: '削除', size: 13, weight: 600, color: '#C81E1E'}}));
+  parts.push(box({id: `row-${row}-edit`, name: `${row}行目の編集ボタン`, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '編集', size: 13, weight: 600, color: '#1F2933'}}));
+  parts.push(box({id: `row-${row}-delete`, name: `${row}行目の削除ボタン`, right: 1184, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#C81E1E'}, text: {fontId: FONT.fontId, content: '削除', size: 13, weight: 600, color: '#C81E1E'}}));
 });
 
 // Pager under the table, right-aligned to 1200. First page: 前へ is grey.
 const PAGER_Y = TABLE.y + TABLE.height + 16;
-parts.push(box({id: 'pager-next', name: '次へボタン', right: 1200, y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {content: '次へ', size: 13, weight: 600, color: '#1F2933'}}));
+parts.push(box({id: 'pager-next', name: '次へボタン', right: 1200, y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '次へ', size: 13, weight: 600, color: '#1F2933'}}));
 parts.push(text({id: 'pager-info', name: 'ページ表示', y: PAGER_Y + 7, content: '1 / 3', size: 13, lineHeight: 18, color: '#52606D'}));
-parts.push(box({id: 'pager-prev', name: '前へボタン', y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {content: '前へ', size: 13, weight: 600, color: '#9AA5B1'}}));
+parts.push(box({id: 'pager-prev', name: '前へボタン', y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '前へ', size: 13, weight: 600, color: '#9AA5B1'}}));
 
 const spec = {
   artboard: {name: 'お知らせ', width: 1280, contentLeft: 80, contentWidth: 1120, contentTop: 32},

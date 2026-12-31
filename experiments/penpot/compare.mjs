@@ -1,9 +1,11 @@
 // Compares a drawn screen with spec.json and lists every difference.
 // Parts are matched by their layer name (the name in Penpot, in Japanese), not by id.
-// Drawn parts are flat objects with the same keys as the spec (see flatten below): {name, x, y, width, height, right,
-// radius, fill, stroke, stroke_width, content, size, weight, lineHeight, color, fontId}. Keys the spec does not give are not compared.
+// Drawn parts are flat objects with the same keys as the spec (see flatten below), plus shadow:
+// {name, x, y, width, height, right, radius, fill, stroke, stroke_width, shadow, content, size, weight, lineHeight, color, fontId}.
+// A drawn border width, corner radius of 0, or empty/'none' shadow means "none".
 // Tolerances (from spec.tolerance): positions and sizes within the px value, colours within the value per RGB channel.
-// Missing and extra parts are differences too.
+// Border widths, corner radii, and widths/heights of 2px or less must match exactly.
+// Borders, corner radii and shadows the spec does not give are extra. Missing and extra parts are differences too.
 
 export function flatten(part) {
   const f = {name: part.name};
@@ -21,13 +23,19 @@ export function flatten(part) {
     f.size = part.text.size;
     f.weight = part.text.weight;
     if (part.text.color !== undefined) f.color = part.text.color;
+    if (part.text.fontId !== undefined) f.fontId = part.text.fontId;
   }
   return f;
 }
 
 const POSITION = new Set(['x', 'y', 'right']);
 const SIZE = new Set(['width', 'height', 'radius', 'stroke_width']);
+const EXACT = new Set(['radius', 'stroke_width']); // always exact; width/height are exact when the spec gives 2px or less
 const COLOR = new Set(['fill', 'stroke', 'color']);
+
+function hasShadow(s) {
+  return Array.isArray(s) ? s.length > 0 : Boolean(s) && s !== 'none';
+}
 
 function rgb(hex) {
   const m = /^#([0-9A-Fa-f]{6})$/.exec(hex ?? '');
@@ -60,7 +68,8 @@ export function compare(spec, drawnParts) {
       } else if (POSITION.has(field)) {
         if (Math.abs(actual - expected) > tol.positionPx) diffs.push({id: part.name, field, expected, actual, reason: 'position'});
       } else if (SIZE.has(field)) {
-        if (Math.abs(actual - expected) > tol.sizePx) diffs.push({id: part.name, field, expected, actual, reason: 'size'});
+        const exact = EXACT.has(field) || expected <= 2;
+        if (Math.abs(actual - expected) > (exact ? 0 : tol.sizePx)) diffs.push({id: part.name, field, expected, actual, reason: 'size'});
       } else if (COLOR.has(field)) {
         const a = rgb(actual);
         const e = rgb(expected);
@@ -72,6 +81,15 @@ export function compare(spec, drawnParts) {
       } else if (actual !== expected) {
         diffs.push({id: part.name, field, expected, actual, reason: 'value'});
       }
+    }
+    if (part.stroke === undefined && (got.stroke_width ?? 0) > 0) {
+      diffs.push({id: part.name, field: 'stroke_width', expected: 'なし', actual: got.stroke_width, reason: 'extra'});
+    }
+    if (part.radius === undefined && (got.radius ?? 0) > 0) {
+      diffs.push({id: part.name, field: 'radius', expected: 'なし', actual: got.radius, reason: 'extra'});
+    }
+    if (part.shadow === undefined && hasShadow(got.shadow)) {
+      diffs.push({id: part.name, field: 'shadow', expected: 'なし', actual: got.shadow, reason: 'extra'});
     }
   }
   for (const id of drawn.keys()) {

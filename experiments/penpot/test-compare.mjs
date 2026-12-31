@@ -69,5 +69,56 @@ check('identical copy', compare(spec, base()), []);
   check('text content changed (one difference)', compare(spec, d), ['件数/content/value']);
 }
 
+// Borders and corner radii must match exactly; so must a width or height the spec gives as 2px or less.
+{
+  const d = base();
+  find(d, '検索欄').stroke_width = 0; // 1px border gone: must fail
+  check('border 1px to 0px (one difference)', compare(spec, d), ['検索欄/stroke_width/size']);
+}
+{
+  const d = base();
+  find(d, '検索欄').stroke_width = 2; // 1px border made 2px: must fail
+  check('border 1px to 2px (one difference)', compare(spec, d), ['検索欄/stroke_width/size']);
+}
+{
+  const d = base();
+  find(d, '1行目の下の線').height = 2; // 1px line made 2px: must fail
+  check('1px line made 2px (one difference)', compare(spec, d), ['1行目の下の線/height/size']);
+}
+{
+  const d = base();
+  find(d, '新規作成ボタン').radius = 3; // corner radius 4px made 3px: must fail
+  check('radius 4px to 3px (one difference)', compare(spec, d), ['新規作成ボタン/radius/size']);
+}
+
+// Borders, corner radii and shadows the spec does not give are extra.
+{
+  const d = base();
+  find(d, '新規作成ボタン').stroke_width = 1; // no border in the spec
+  check('border the spec does not give (one difference)', compare(spec, d), ['新規作成ボタン/stroke_width/extra']);
+}
+{
+  const d = base();
+  find(d, '見出し').radius = 4; // no corner radius in the spec
+  check('radius the spec does not give (one difference)', compare(spec, d), ['見出し/radius/extra']);
+}
+{
+  const d = base();
+  find(d, '背景').shadow = [{blur: 4}]; // no shadow in the spec
+  check('shadow the spec does not give (one difference)', compare(spec, d), ['背景/shadow/extra']);
+}
+
+// Font IDs are compared for buttons and badges too, not only for plain text.
+{
+  const d = base();
+  find(d, '新規作成ボタン').fontId = 'gfont-noto-sans';
+  check('button font id changed (one difference)', compare(spec, d), ['新規作成ボタン/fontId/value']);
+}
+{
+  const d = base();
+  find(d, '1行目の状態の札').fontId = 'gfont-noto-sans';
+  check('badge font id changed (one difference)', compare(spec, d), ['1行目の状態の札/fontId/value']);
+}
+
 console.log(failed === 0 ? 'ALL PASS' : `${failed} FAILED`);
 process.exit(failed === 0 ? 0 : 1);
