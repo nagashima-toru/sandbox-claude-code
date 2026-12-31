@@ -1,4 +1,5 @@
-// Summarizes one claude -p stream-json log and the run's App.tsx (counts only typecheck/build commands).
+// Summarizes one claude -p stream-json log and the run's App.tsx. Counts only typecheck/build commands, and counts a failure only when
+// the compiler or build printed an error (an unrelated blocked command in the same Bash call is not a failure).
 import {readFileSync} from 'node:fs';
 const [logPath, appPath] = process.argv.slice(2);
 const lines = readFileSync(logPath, 'utf8').split('\n').filter(Boolean);
@@ -22,7 +23,8 @@ for (const line of lines) {
       if (/^(cd [^;&]*(&&|;) )?(npm run (typecheck|build)|npx tsc)/.test(cmd)) {
         const text = typeof c.content === 'string' ? c.content : (c.content ?? []).map((x) => x.text ?? '').join('');
         const denied = /requires approval|permission/i.test(text);
-        const failed = !denied && (c.is_error === true || /error TS\d+|ERR!|Exit code [1-9]|Error:/i.test(text));
+        // A real failure is a compiler or build error. A chained `ls` that the sandbox blocks is not one.
+        const failed = !denied && /error TS\d+|ERR! /.test(text);
         checks.push({failed, denied, errors: text.split('\n').filter((s) => /error TS\d+/.test(s)).slice(0, 2)});
       }
     }

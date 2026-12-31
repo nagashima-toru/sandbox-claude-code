@@ -12,7 +12,7 @@ const read = (n, f) => readFileSync(join(dir, n, f), 'utf8');
 const json = (n, f) => JSON.parse(read(n, f));
 for (const [group, runs] of Object.entries(GROUPS)) {
   console.log(`\n## ${group}`);
-  console.log('| 回 | 合格（26中） | A（依頼文の20） | B（6） | 不足 | 余分 | コード（行） | 時間（秒） | 出力トークン | 費用（USD） | 途中の型検査・ビルドの失敗 | Astryx の部品 |');
+  console.log('| 回 | 合格（26中） | A（依頼文の20） | B（6） | 不足 | 余分 | コード（行） | 時間（秒） | 出力トークン | 費用（USD） | 途中の型検査・ビルドの失敗 | Astryx の部品（hooks を含む） |');
   console.log('| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |');
   for (const n of runs) {
     const check = read(n, 'check.log');

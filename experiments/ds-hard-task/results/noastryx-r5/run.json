@@ -5,9 +5,7 @@
  "cost_usd": 0.20313639999999997,
  "tool_calls": 5,
  "typecheck_build_runs": 2,
- "mid_run_failures": [
-  []
- ],
+ "mid_run_failures": [],
  "denied_by_permission": 0,
  "last_typecheck_build_failed": false,
  "astryx_parts_imported": 0,
