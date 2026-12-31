@@ -1,0 +1,166 @@
+{
+ "passed": 26,
+ "total": 26,
+ "summary": {
+  "passed": 26,
+  "total": 26
+ },
+ "items": [
+  {
+   "id": "A1",
+   "group": "request",
+   "result": "pass",
+   "text": "読み込み後に「23件」と10行が出て、「次へ」で次の10件に移る"
+  },
+  {
+   "id": "A2",
+   "group": "request",
+   "result": "pass",
+   "text": "空のまま保存すると、件名・公開日・本文に決めた文が出て、保存されない"
+  },
+  {
+   "id": "A3",
+   "group": "request",
+   "result": "pass",
+   "text": "「下書き」なら公開日が空でも保存でき、「公開中」なら保存できない"
+  },
+  {
+   "id": "A4",
+   "group": "request",
+   "result": "pass",
+   "text": "件名は40文字なら保存でき、41文字なら決めた文が出て保存されない"
+  },
+  {
+   "id": "A5",
+   "group": "request",
+   "result": "pass",
+   "text": "同じ件名があると、件名の欄に決めた文が出る"
+  },
+  {
+   "id": "A6",
+   "group": "request",
+   "result": "pass",
+   "text": "保存に失敗すると決めた文が出て、もう一度押すと保存できる"
+  },
+  {
+   "id": "A7",
+   "group": "request",
+   "result": "pass",
+   "text": "検索して2ページ目で編集しても、保存した後に検索の言葉とページが残る"
+  },
+  {
+   "id": "A8",
+   "group": "request",
+   "result": "pass",
+   "text": "入力の途中で Esc を押すと、破棄してよいかを聞く。何も変えていなければ聞かずに閉じる"
+  },
+  {
+   "id": "A9",
+   "group": "request",
+   "result": "pass",
+   "text": "一覧の読み込みに失敗すると決めた文と「再読み込み」が出て、押すと一覧が出る"
+  },
+  {
+   "id": "A10",
+   "group": "request",
+   "result": "pass",
+   "text": "幅390pxで、「新規作成」「編集」「削除」「保存」が横に送らなくても画面の中にある"
+  },
+  {
+   "id": "A11",
+   "group": "request",
+   "result": "pass",
+   "text": "チェックした行だけが「まとめて削除」で消え、件数が減る"
+  },
+  {
+   "id": "A12",
+   "group": "request",
+   "result": "pass",
+   "text": "一部が失敗したら「2件を削除できませんでした」が出て、失敗した行だけが選ばれたまま残る"
+  },
+  {
+   "id": "A13",
+   "group": "request",
+   "result": "pass",
+   "text": "見出しは「お知らせ」"
+  },
+  {
+   "id": "A14",
+   "group": "request",
+   "result": "pass",
+   "text": "公開日は「2026-07-01」の形で出し、無ければ「未定」と出す"
+  },
+  {
+   "id": "A15",
+   "group": "request",
+   "result": "pass",
+   "text": "「前へ」のボタンで前のページに戻る"
+  },
+  {
+   "id": "A16",
+   "group": "request",
+   "result": "pass",
+   "text": "「削除」は件名を出して確認し、「キャンセル」では消えず、失敗したら「削除できませんでした」と出す"
+  },
+  {
+   "id": "A17",
+   "group": "request",
+   "result": "pass",
+   "text": "編集の「キャンセル」は、変更があれば聞き、何も変えていなければ聞かずに閉じる"
+  },
+  {
+   "id": "A18",
+   "group": "request",
+   "result": "pass",
+   "text": "幅390pxで、一覧と入力画面のボタン・入力欄が、横に送らなくても画面の中にある"
+  },
+  {
+   "id": "A19",
+   "group": "request",
+   "result": "pass",
+   "text": "「保存」で間違いがあると、各項目の欄のそばに文が出る（件名・公開日・本文）"
+  },
+  {
+   "id": "A20",
+   "group": "request",
+   "result": "pass",
+   "text": "検索は件名に含まれる文字で絞り込み、本文の言葉では絞り込まない"
+  },
+  {
+   "id": "B1",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "間違いの文が、その欄の説明として読み上げに伝わる"
+  },
+  {
+   "id": "B2",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "「編集」で開いた入力画面を閉じると、押した「編集」にフォーカスが戻る"
+  },
+  {
+   "id": "B3",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "「保存」を続けて2回押しても、保存は1回だけ"
+  },
+  {
+   "id": "B4",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "保存に失敗しても、入れた内容が全部残る"
+  },
+  {
+   "id": "B5",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "最後のページの最後の1件を消しても、空のページに取り残されない"
+  },
+  {
+   "id": "B6",
+   "group": "not-in-request",
+   "result": "pass",
+   "text": "一覧と、間違いが出ている入力画面で、axe の重い違反（serious・critical）が0件"
+  }
+ ]
+}

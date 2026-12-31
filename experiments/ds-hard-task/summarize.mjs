@@ -15,14 +15,14 @@ for (const [group, runs] of Object.entries(GROUPS)) {
   console.log('| 回 | 合格（26中） | A（依頼文の20） | B（6） | 不足 | 余分 | コード（行） | 時間（秒） | 出力トークン | 費用（USD） | 途中の型検査・ビルドの失敗 | Astryx の部品（hooks を含む） |');
   console.log('| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |');
   for (const n of runs) {
-    const check = read(n, 'check.log');
-    const passed = check.match(/passed (\d+)\/(\d+)/);
-    const a = (check.match(/^PASS A\d+\./gm) ?? []).length;
-    const b = (check.match(/^PASS B\d+\./gm) ?? []).length;
-    const inv = read(n, 'inventory.log').match(/totals: 不足 (\d+), 余分 (\d+)/);
+    const check = json(n, 'check.json');
+    const passed = check.summary;
+    const a = check.items.filter((i) => i.group === 'request' && i.result === 'pass').length;
+    const b = check.items.filter((i) => i.group === 'not-in-request' && i.result === 'pass').length;
+    const inv = json(n, 'inventory.json').totals;
     const code = json(n, 'code-lines.json').total;
     const run = json(n, 'run.json');
-    console.log(`| ${n} | ${passed ? `${passed[1]}/${passed[2]}` : '?'} | ${a}/20 | ${b}/6 | ${inv[1]} | ${inv[2]} | ${code} | ${run.duration_s} | ${run.output_tokens} | ${run.cost_usd.toFixed(3)} | ${run.mid_run_failures.length} | ${run.astryx_parts_imported} |`);
+    console.log(`| ${n} | ${passed.passed}/${passed.total} | ${a}/20 | ${b}/6 | ${inv.missing} | ${inv.extras} | ${code} | ${run.duration_s} | ${run.output_tokens} | ${run.cost_usd.toFixed(3)} | ${run.mid_run_failures.length} | ${run.astryx_parts_imported} |`);
   }
 }
 // The look: how many different values each property takes within each group.
