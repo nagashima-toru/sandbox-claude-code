@@ -301,3 +301,35 @@ node check.mjs http://localhost:4173/ out
 # 壊した26種類を作る
 node breaks.mjs <変種フォルダ>
 ```
+
+## Astryx なしの比較
+
+### 知りたいこと
+
+前の実験（Astryx ありの9回、すべて確認に全部合格）では、Astryx の部品のおかげで合格したのか、AI だけでも同じようにできるのかが分からなかった。Astryx なしで同じ依頼文の画面を作らせ、比べる。
+
+### 作り方
+
+- 土台: Astryx・StyleX・テンプレート用のパッケージ（heroicons、recharts、lucide）を外した。React 19.3.1、TypeScript 5.9.3、Vite 8.4.6、@vitejs/plugin-react 6.4.0、@types/react 19.3.4、@types/react-dom 19.3.0 は同じ版。`main.tsx` は App を出すだけ。`CLAUDE.md`、`api.ts`、`index.html` は同じ。`App.tsx` は空（`return null`）。
+- AI: 依頼文は [prompt.md](prompt.md) のまま。`claude -p` を `claude-sonnet-5-6`、`--max-budget-usd 5` で、新しいフォルダごとに1回ずつ（[run-noastryx.sh](run-noastryx.sh)）。Astryx ありの回と同じ引数。
+- 失敗した回もやり直さない。やり直すのは、通信か利用上限で止まった回だけ。
+- 比べる相手: Astryx ありの6回（2回目の3回と3回目の3回。[prompt.md](prompt.md) の「まとめて削除」あり）。作り直していない。
+
+### 比べるもの
+
+| 比べるもの | 測り方（同じスクリプトを12回すべてに使う） |
+| --- | --- |
+| 動き | [check.mjs](check.mjs) の26項目のうち通った数。依頼文の20項目（A1〜A20）と、依頼文に書いていない6項目（B1〜B6）を分けて書く |
+| 項目の過不足 | [inventory.mjs](inventory.mjs) の不足と余分の数。余分は名前も書く |
+| 書いたコードの量 | [code-lines.mjs](code-lines.mjs)。AI が書いた `.ts`、`.tsx`、`.css` の行数（空行とコメントだけの行は除く。`api.ts` と `main.tsx` は除く） |
+| 見た目のばらつき | [visual.mjs](visual.mjs)。幅 1280px の一覧で、「新規作成」の背景色、「削除」の背景色と文字色、ボタンの角丸、本文の書体と大きさ、表の幅、データの行の高さを読む。6回で、性質ごとに何種類の値が出たかを数える（[visual-count.mjs](visual-count.mjs)） |
+| 手間 | [run-stats.mjs](run-stats.mjs)。時間、出力トークン、費用、途中の型検査とビルドの失敗 |
+
+まとめて測るのは [measure.sh](measure.sh)。
+
+### 読み方（測る前に決める）
+
+- 動き: Astryx ありの6回はすべて合格。なしの6回もすべて合格なら、「この課題では、動きに差は無かった」と書く。1回でも落ちたら、落ちた項目と回数をそのまま書く。
+- コードの量、時間、費用: なしの6回すべてが、ありのどの回よりも多い（または少ない）ときだけ「差があった」と書く。そうでなければ、差があったとは書かない。
+- 見た目: 種類の数を並べて書く。きれいかどうかは判定しない。画像を載せて、読む人に任せる。
+- 1つの画面だけなので、何枚も作るときの揃い方や、後から見た目をまとめて変えるときの楽さは、ここでは分からない。
