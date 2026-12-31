@@ -1,0 +1,902 @@
+{
+  "run": "H",
+  "stoppedByBudget": false,
+  "subtype": "success",
+  "totalCostUsd": 0.548839735,
+  "modelUsage": {
+    "claude-sonnet-5-6": {
+      "inputTokens": 42,
+      "outputTokens": 17865,
+      "cacheReadInputTokens": 379805,
+      "cacheCreationInputTokens": 113808,
+      "webSearchRequests": 0,
+      "costUSD": 0.5132225,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 5997,
+      "cacheCreationEphemeral5mInputTokens": 105816,
+      "cacheCreationEphemeral1hInputTokens": 7992,
+      "canonicalModel": "claude-sonnet-5-6",
+      "provider": "firstParty",
+      "costBasis": "list"
+    },
+    "claude-haiku-5-5": {
+      "inputTokens": 48,
+      "outputTokens": 31538,
+      "cacheReadInputTokens": 456831,
+      "cacheCreationInputTokens": 122201,
+      "webSearchRequests": 0,
+      "costUSD": 0.035617235000000004,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "thinkingTokens": 19904,
+      "cacheCreationEphemeral5mInputTokens": 122201,
+      "cacheCreationEphemeral1hInputTokens": 0,
+      "canonicalModel": "claude-haiku-5-5",
+      "provider": "firstParty",
+      "costBasis": "list"
+    }
+  },
+  "wallSeconds": 111,
+  "scriptSha1": "ae40387b9b71267c6062a987007d93ba2f7cf5f2",
+  "mainSession": {
+    "models": [
+      "claude-sonnet-5-6"
+    ],
+    "requests": 3,
+    "maxInputTokensPerRequest": 22438
+  },
+  "workflow": {
+    "runId": "wf_b45e0314-e4b",
+    "status": "completed",
+    "agentCount": 6,
+    "durationMs": 107187,
+    "totalTokens": 247271,
+    "totalToolCalls": 102
+  },
+  "agents": [
+    {
+      "label": "find:refresh-token",
+      "requestedModel": "claude-haiku-5-5",
+      "state": "done",
+      "durationMs": 34197,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "requests": 9,
+      "maxInputTokensPerRequest": 34970
+    },
+    {
+      "label": "find:create-message",
+      "requestedModel": "claude-haiku-5-5",
+      "state": "done",
+      "durationMs": 51845,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "requests": 7,
+      "maxInputTokensPerRequest": 34946
+    },
+    {
+      "label": "find:form-permission-control",
+      "requestedModel": "claude-haiku-5-5",
+      "state": "done",
+      "durationMs": 63310,
+      "models": [
+        "claude-haiku-5-5"
+      ],
+      "requests": 8,
+      "maxInputTokensPerRequest": 59955
+    },
+    {
+      "label": "challenge:refresh-token",
+      "requestedModel": "claude-sonnet-5-6",
+      "state": "done",
+      "durationMs": 26742,
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "requests": 5,
+      "maxInputTokensPerRequest": 29047
+    },
+    {
+      "label": "challenge:create-message",
+      "requestedModel": "claude-sonnet-5-6",
+      "state": "done",
+      "durationMs": 49927,
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "requests": 7,
+      "maxInputTokensPerRequest": 27000
+    },
+    {
+      "label": "challenge:form-permission-control",
+      "requestedModel": "claude-sonnet-5-6",
+      "state": "done",
+      "durationMs": 42908,
+      "models": [
+        "claude-sonnet-5-6"
+      ],
+      "requests": 6,
+      "maxInputTokensPerRequest": 61325
+    }
+  ],
+  "result": {
+    "models": {
+      "finder": "claude-haiku-5-5",
+      "skeptic": "claude-sonnet-5-6",
+      "effort": "medium"
+    },
+    "countStatus": "一致",
+    "files": [
+      {
+        "file": "specs/acceptance/auth/refresh-token.feature",
+        "finderCount": {
+          "expected": 6,
+          "actual": 6,
+          "status": "一致"
+        },
+        "skepticCount": {
+          "expected": 6,
+          "actual": 6,
+          "status": "一致"
+        },
+        "finder": [
+          {
+            "no": 1,
+            "name": "有効なリフレッシュトークンで新しいアクセストークンを取得する",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "refreshToken_withValidToken_returns200WithNewAccessToken"
+              }
+            ],
+            "missing": [
+              "新しいアクセストークンが有効なJWTトークンである"
+            ]
+          },
+          {
+            "no": 2,
+            "name": "新しいアクセストークンで保護されたリソースにアクセスできる",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 200 が返される"
+            ]
+          },
+          {
+            "no": 3,
+            "name": "無効なリフレッシュトークンでトークンリフレッシュを試みる",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "refreshToken_withInvalidToken_returns401"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である",
+              "エラーレスポンスに以下が含まれる（status 401、title Authentication Error）"
+            ]
+          },
+          {
+            "no": 4,
+            "name": "期限切れのリフレッシュトークンでトークンリフレッシュを試みる",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 401 が返される",
+              "エラーレスポンスがRFC 7807形式である"
+            ]
+          },
+          {
+            "no": 5,
+            "name": "無効化されたリフレッシュトークンで トークンリフレッシュを試みる",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "logout_withRefreshToken_returns204"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である"
+            ]
+          },
+          {
+            "no": 6,
+            "name": "リフレッシュトークンなしでリクエストする",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 400 が返される",
+              "エラーレスポンスがRFC 7807形式である"
+            ]
+          }
+        ],
+        "skeptic": [
+          {
+            "no": 1,
+            "name": "有効なリフレッシュトークンで新しいアクセストークンを取得する",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "refreshToken_withValidToken_returns200WithNewAccessToken"
+              }
+            ],
+            "missing": [
+              "新しいアクセストークンが有効なJWTトークンである"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 2,
+            "name": "新しいアクセストークンで保護されたリソースにアクセスできる",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 200 が返される"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 3,
+            "name": "無効なリフレッシュトークンでトークンリフレッシュを試みる",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "refreshToken_withInvalidToken_returns401"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である",
+              "エラーレスポンスに以下が含まれる（status 401、title Authentication Error）"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 4,
+            "name": "期限切れのリフレッシュトークンでトークンリフレッシュを試みる",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 401 が返される",
+              "エラーレスポンスがRFC 7807形式である"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 5,
+            "name": "無効化されたリフレッシュトークンで トークンリフレッシュを試みる",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/AuthControllerIntegrationTest.java",
+                "test": "logout_withRefreshToken_returns204"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 6,
+            "name": "リフレッシュトークンなしでリクエストする",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 400 が返される",
+              "エラーレスポンスがRFC 7807形式である"
+            ],
+            "reason": ""
+          }
+        ],
+        "changes": []
+      },
+      {
+        "file": "specs/acceptance/messages/create-message.feature",
+        "finderCount": {
+          "expected": 8,
+          "actual": 8,
+          "status": "一致"
+        },
+        "skepticCount": {
+          "expected": 8,
+          "actual": 8,
+          "status": "一致"
+        },
+        "finder": [
+          {
+            "no": 1,
+            "name": "有効なデータでメッセージを作成する",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withValidData_returns201WithLocation (201 と code/content の値を確認)"
+              }
+            ],
+            "missing": [
+              "データベースにメッセージが1件保存されている"
+            ]
+          },
+          {
+            "no": 2,
+            "name": "長いコンテンツでメッセージを作成する",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 201 が返される",
+              "データベースにメッセージが1件保存されている"
+            ]
+          },
+          {
+            "no": 3,
+            "name": "特殊文字を含むメッセージを作成する",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 201 が返される",
+              "レスポンスのcontentがエスケープされている"
+            ]
+          },
+          {
+            "no": 4,
+            "name": "codeが空の場合バリデーションエラー",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/exception/GlobalExceptionHandlerTest.java",
+                "test": "handleValidationErrors_returns400WithValidationErrorResponse (400, type/title, errors[0].field が code)"
+              },
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withInvalidData_returns400 (400 と title を確認。ただし入力は code が不正、content が空で、code が空の条件ではない)"
+              }
+            ],
+            "missing": [
+              "code が空のリクエストに対するステータスコード 400 (API レベルで空の code を送るテストが無い)",
+              "エラーレスポンスがRFC 7807形式である (Content-Type の確認が無い)",
+              "エラーメッセージに \"code\" が含まれる (ハンドラの単体テストは例外を組み立てた入力で確認しており、API の応答では確認していない)"
+            ]
+          },
+          {
+            "no": 5,
+            "name": "contentが空の場合バリデーションエラー",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withInvalidData_returns400 (content が空の入力で 400 と title \"Validation Error\" を確認)"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である (Content-Type の確認が無い)",
+              "エラーメッセージに \"content\" が含まれる"
+            ]
+          },
+          {
+            "no": 6,
+            "name": "バリデーションエラー - 複数パターン",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withInvalidData_returns400 (空の content を含む入力で 400 を確認。Examples の行1,2 と同じ条件ではない)"
+              },
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/exception/GlobalExceptionHandlerTest.java",
+                "test": "handleValidationErrors_returns400WithValidationErrorResponse (code フィールドのエラーを組み立てて確認)"
+              }
+            ],
+            "missing": [
+              "Examples 行1 (code 空) の API レベルの 400 と <field> の確認",
+              "Examples 行2 (content 空) の API レベルの <field> の確認",
+              "Examples 行3 (code が 50 文字超) は backend のどのテストでも確認されていない",
+              "エラーレスポンスがRFC 7807形式である (Examples 全行で Content-Type の確認が無い)"
+            ]
+          },
+          {
+            "no": 7,
+            "name": "重複するcodeでメッセージを作成しようとするとエラー",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withDuplicateCode_returns409 (409, status, title \"Duplicate Code\" を確認)"
+              },
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/exception/GlobalExceptionHandlerTest.java",
+                "test": "handleDuplicateCode_returns409WithErrorResponse (detail が \"Message with code 'duplicate' already exists\" であることを確認)"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である (409 の応答で Content-Type (problem+json) を確認するテストが無い)"
+            ]
+          },
+          {
+            "no": 8,
+            "name": "認証なしでメッセージを作成しようとするとエラー",
+            "verdict": "あり",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageAuthorizationTest.java",
+                "test": "createMessage_withoutToken_returns401 (401 と Content-Type が application/problem+json であることを確認)"
+              }
+            ],
+            "missing": []
+          }
+        ],
+        "skeptic": [
+          {
+            "no": 1,
+            "name": "有効なデータでメッセージを作成する",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withValidData_returns201WithLocation"
+              }
+            ],
+            "missing": [
+              "データベースにメッセージが1件保存されている"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 2,
+            "name": "長いコンテンツでメッセージを作成する",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 201 が返される",
+              "データベースにメッセージが1件保存されている"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 3,
+            "name": "特殊文字を含むメッセージを作成する",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 201 が返される",
+              "レスポンスのcontentがエスケープされている"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 4,
+            "name": "codeが空の場合バリデーションエラー",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/validation/OpenApiValidationTest.java",
+                "test": "createMessage_withInvalidRequest_shouldReturn400 (code が空で 400 を確認。本文と Content-Type は見ていない)"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である",
+              "エラーメッセージに \"code\" が含まれる"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 5,
+            "name": "contentが空の場合バリデーションエラー",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "ステータスコード 400 が返される",
+              "エラーレスポンスがRFC 7807形式である",
+              "エラーメッセージに \"content\" が含まれる"
+            ],
+            "reason": "根拠の createMessage_withInvalidData_returns400 は code も不正（\"invalid@code!\"。MessageRequest の code には @Pattern がある）。content の検証が無くても 400 になるため、content が空という条件の確認にならない。有効な code と空の content を API に送るテストは、調べた範囲では見つからない。"
+          },
+          {
+            "no": 6,
+            "name": "バリデーションエラー - 複数パターン",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/validation/OpenApiValidationTest.java",
+                "test": "createMessage_withInvalidRequest_shouldReturn400 (Examples 行1の code 空で 400 を確認)"
+              }
+            ],
+            "missing": [
+              "Examples 行2 (content 空)、行3 (code が 50 文字超) のステータスコード 400",
+              "エラーレスポンスがRFC 7807形式である (全行)",
+              "エラーメッセージに \"<field>\" が含まれる (全行)"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 7,
+            "name": "重複するcodeでメッセージを作成しようとするとエラー",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageControllerTest.java",
+                "test": "createMessage_withDuplicateCode_returns409"
+              },
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/exception/GlobalExceptionHandlerTest.java",
+                "test": "handleDuplicateCode_returns409WithErrorResponse"
+              }
+            ],
+            "missing": [
+              "エラーレスポンスがRFC 7807形式である (409 の応答の Content-Type が application/problem+json であることは未確認。type・title・detail は確認されている)"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 8,
+            "name": "認証なしでメッセージを作成しようとするとエラー",
+            "verdict": "あり",
+            "evidence": [
+              {
+                "file": "backend/src/test/java/com/sandbox/api/presentation/controller/MessageAuthorizationTest.java",
+                "test": "createMessage_withoutToken_returns401"
+              }
+            ],
+            "missing": [],
+            "reason": ""
+          }
+        ],
+        "changes": [
+          {
+            "no": 5,
+            "name": "contentが空の場合バリデーションエラー",
+            "from": "一部",
+            "to": "なし",
+            "reason": "根拠の createMessage_withInvalidData_returns400 は code も不正（\"invalid@code!\"。MessageRequest の code には @Pattern がある）。content の検証が無くても 400 になるため、content が空という条件の確認にならない。有効な code と空の content を API に送るテストは、調べた範囲では見つからない。"
+          }
+        ]
+      },
+      {
+        "file": "specs/acceptance/permission-ui/form-permission-control.feature",
+        "finderCount": {
+          "expected": 8,
+          "actual": 8,
+          "status": "一致"
+        },
+        "skepticCount": {
+          "expected": 8,
+          "actual": 8,
+          "status": "一致"
+        },
+        "finder": [
+          {
+            "no": 1,
+            "name": "管理者ロールでメッセージ一覧を表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTable.test.tsx",
+                "test": "権限制御 / 編集ボタンと削除ボタンが表示される (データ表示)"
+              }
+            ],
+            "missing": [
+              "\"作成\" ボタンが表示される"
+            ]
+          },
+          {
+            "no": 2,
+            "name": "閲覧者ロールでメッセージ一覧を表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTableRow.test.tsx",
+                "test": "VIEWER ロールの場合、編集・削除ボタンが表示されない (MessageTableRow と MessageCard の両方)"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageTable.test.tsx",
+                "test": "権限制御 / VIEWER ロールの場合、読み取り専用メッセージが表示される"
+              }
+            ],
+            "missing": [
+              "\"作成\" ボタンが非表示である",
+              "メッセージの内容は閲覧可能である"
+            ]
+          },
+          {
+            "no": 3,
+            "name": "管理者ロールでメッセージ作成フォームを表示",
+            "verdict": "あり",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "権限制御 / ADMIN ロールの場合、create モードでモーダルが表示される"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / フォームが正しくレンダリングされる (コード・内容入力欄, 保存・キャンセルの testid を確認)"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "フォーム入力 / codeフィールドに入力できる, contentフィールドに入力できる"
+              }
+            ],
+            "missing": []
+          },
+          {
+            "no": 4,
+            "name": "閲覧者ロールで作成ボタンを直接操作しようとする",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "権限制御 / VIEWER ロールの場合、create モードでモーダルが表示されない"
+              }
+            ],
+            "missing": [
+              "\"作成\" ボタンが非表示であり、クリックできない (作成ボタン自体の表示・クリック不可を確認するテストがない。page.tsx の RoleBasedComponent は未テスト)"
+            ]
+          },
+          {
+            "no": 5,
+            "name": "管理者ロールでメッセージ編集フォームを表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "edit モードで正しいタイトルと説明を表示する / MessageForm に initialData を渡す"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / 初期データが設定されている場合、フォームに値が表示される"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / フォームが正しくレンダリングされる; フォーム入力 / codeフィールドに入力できる, contentフィールドに入力できる"
+              }
+            ],
+            "missing": [
+              "\"削除\" ボタンが表示される (MessageForm と MessageModal に削除ボタンがあり、それを確かめるテストがない)"
+            ]
+          },
+          {
+            "no": 6,
+            "name": "閲覧者ロールでメッセージ詳細を表示（読み取り専用）",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/e2e/permission-ui-viewer.spec.ts",
+                "test": "should open readonly modal when clicking on a message row (入力欄 disabled, 保存ボタン非表示, キャンセル表示; ただし rowCount > 0 の条件付き)"
+              },
+              {
+                "file": "frontend/tests/e2e/permission-ui-viewer.spec.ts",
+                "test": "should display all form fields as disabled in readonly modal (コードと内容の値, disabled, 保存非表示)"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "読み取り専用モード / isReadOnly が true の場合、タイトルが \"メッセージ詳細\" になる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "読み取り専用モード / disabled が true の場合、Cancelボタンが\"閉じる\"に変わる, disabled が true の場合、Saveボタンが非表示になる"
+              }
+            ],
+            "missing": [
+              "\"削除\" ボタンが非表示である (モーダル内で削除ボタンの非表示を確認していない)",
+              "\"閉じる\" ボタンのみが表示される (閉じるボタンの表示は確認しているが、他のボタンが無いことは確認していない)"
+            ]
+          },
+          {
+            "no": 7,
+            "name": "閲覧者ロールで権限不足メッセージを表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTable.test.tsx",
+                "test": "権限制御 / VIEWER ロールの場合、読み取り専用メッセージが表示される (testid readonly-info-message と文言 \"閲覧のみ可能です\" を確認)"
+              }
+            ],
+            "missing": [
+              "\"画面上部\" に表示されること (表示位置を確認するアサーションがない)"
+            ]
+          },
+          {
+            "no": 8,
+            "name": "ロール変更後にUIが更新される",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "\"作成\" ボタンが表示される",
+              "各メッセージ行に \"編集\" ボタンが表示される",
+              "各メッセージ行に \"削除\" ボタンが表示される"
+            ]
+          }
+        ],
+        "skeptic": [
+          {
+            "no": 1,
+            "name": "管理者ロールでメッセージ一覧を表示",
+            "verdict": "あり",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTable.test.tsx",
+                "test": "権限制御以外の データ表示 / 編集ボタンと削除ボタンが表示される"
+              },
+              {
+                "file": "frontend/tests/e2e/messages-crud.spec.ts",
+                "test": "Messages CRUD Operations / should create a new message"
+              }
+            ],
+            "missing": [],
+            "reason": "E2E は admin でログインし、helpers.ts の openCreateModal が create-message-button の toBeVisible を確認している。「作成ボタンが表示される」の見落とし。"
+          },
+          {
+            "no": 2,
+            "name": "閲覧者ロールでメッセージ一覧を表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTableRow.test.tsx",
+                "test": "MessageTableRow / VIEWER ロールの場合、編集・削除ボタンが表示されない"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageTableRow.test.tsx",
+                "test": "MessageCard / VIEWER ロールの場合、編集・削除ボタンが表示されない"
+              },
+              {
+                "file": "frontend/tests/e2e/permission-ui-viewer.spec.ts",
+                "test": "should display all form fields as disabled in readonly modal"
+              }
+            ],
+            "missing": [
+              "\"作成\" ボタンが非表示である"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 3,
+            "name": "管理者ロールでメッセージ作成フォームを表示",
+            "verdict": "あり",
+            "evidence": [
+              {
+                "file": "frontend/tests/e2e/messages-crud.spec.ts",
+                "test": "Messages CRUD Operations / should create a new message"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / フォームが正しくレンダリングされる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "権限制御 / ADMIN ロールの場合、create モードでモーダルが表示される"
+              }
+            ],
+            "missing": [],
+            "reason": ""
+          },
+          {
+            "no": 4,
+            "name": "閲覧者ロールで作成ボタンを直接操作しようとする",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "\"作成\" ボタンが非表示であり、クリックできない"
+            ],
+            "reason": "根拠の MessageModal のテストは、open=true の create モーダルが出ないことを見ているだけで、一覧画面の作成ボタンの非表示もクリック不可も確認していない。RoleBasedComponent や usePermission の単体テストも page.tsx の作成ボタンを描画しない。"
+          },
+          {
+            "no": 5,
+            "name": "管理者ロールでメッセージ編集フォームを表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/e2e/messages-crud.spec.ts",
+                "test": "Messages CRUD Operations / should edit an existing message"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / 初期データが設定されている場合、フォームに値が表示される"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "レンダリング / フォームが正しくレンダリングされる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "フォーム入力 / codeフィールドに入力できる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "フォーム入力 / contentフィールドに入力できる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "edit モードで正しいタイトルと説明を表示する"
+              }
+            ],
+            "missing": [
+              "\"削除\" ボタンが表示される"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 6,
+            "name": "閲覧者ロールでメッセージ詳細を表示（読み取り専用）",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/e2e/permission-ui-viewer.spec.ts",
+                "test": "should display all form fields as disabled in readonly modal"
+              },
+              {
+                "file": "frontend/tests/e2e/permission-ui-viewer.spec.ts",
+                "test": "should open readonly modal when clicking on a message row"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageModal.test.tsx",
+                "test": "読み取り専用モード / isReadOnly が true の場合、タイトルが \"メッセージ詳細\" になる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "読み取り専用モード / disabled が true の場合、Cancelボタンが\"閉じる\"に変わる"
+              },
+              {
+                "file": "frontend/tests/component/messages/MessageForm.test.tsx",
+                "test": "読み取り専用モード / disabled が true の場合、Saveボタンが非表示になる"
+              }
+            ],
+            "missing": [
+              "\"削除\" ボタンが非表示である",
+              "\"閉じる\" ボタンのみが表示される"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 7,
+            "name": "閲覧者ロールで権限不足メッセージを表示",
+            "verdict": "一部",
+            "evidence": [
+              {
+                "file": "frontend/tests/component/messages/MessageTable.test.tsx",
+                "test": "権限制御 / VIEWER ロールの場合、読み取り専用メッセージが表示される"
+              }
+            ],
+            "missing": [
+              "\"画面上部\" に表示されること（表示位置の確認がない）"
+            ],
+            "reason": ""
+          },
+          {
+            "no": 8,
+            "name": "ロール変更後にUIが更新される",
+            "verdict": "なし",
+            "evidence": [],
+            "missing": [
+              "\"作成\" ボタンが表示される",
+              "各メッセージ行に \"編集\" ボタンが表示される",
+              "各メッセージ行に \"削除\" ボタンが表示される"
+            ],
+            "reason": ""
+          }
+        ],
+        "changes": [
+          {
+            "no": 1,
+            "name": "管理者ロールでメッセージ一覧を表示",
+            "from": "一部",
+            "to": "あり",
+            "reason": "E2E は admin でログインし、helpers.ts の openCreateModal が create-message-button の toBeVisible を確認している。「作成ボタンが表示される」の見落とし。"
+          },
+          {
+            "no": 4,
+            "name": "閲覧者ロールで作成ボタンを直接操作しようとする",
+            "from": "一部",
+            "to": "なし",
+            "reason": "根拠の MessageModal のテストは、open=true の create モーダルが出ないことを見ているだけで、一覧画面の作成ボタンの非表示もクリック不可も確認していない。RoleBasedComponent や usePermission の単体テストも page.tsx の作成ボタンを描画しない。"
+          }
+        ]
+      }
+    ]
+  }
+}
