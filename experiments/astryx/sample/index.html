@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>お知らせ</title>
+<style>
+  body { font-family: sans-serif; margin: 16px; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #ccc; padding: 6px; text-align: left; }
+  .toolbar { display: flex; gap: 8px; align-items: end; margin: 8px 0; flex-wrap: wrap; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<h1>お知らせ</h1>
+<div class="toolbar">
+  <label>検索 <input type="search" id="q"></label>
+  <label>状態 <select id="status"><option>すべて</option><option>公開中</option><option>下書き</option></select></label>
+</div>
+<p id="count"></p>
+<p id="empty" class="hidden">該当するお知らせはありません</p>
+<table>
+  <thead><tr><th>件名</th><th>状態</th><th>公開日</th><th>操作</th></tr></thead>
+  <tbody id="rows"></tbody>
+</table>
+<p><button id="prev">前へ</button> <span id="pg"></span> <button id="next">次へ</button></p>
+<dialog id="dlg">
+  <p>「<span id="target"></span>」を削除します。</p>
+  <button id="cancel">キャンセル</button> <button id="confirm">削除する</button>
+</dialog>
+<script>
+let DATA = [{"title":"夏季休業のお知らせ","status":"公開中","publishedOn":"2026-07-01"},{"title":"システムメンテナンスのご案内（7月）","status":"公開中","publishedOn":"2026-06-20"},{"title":"新機能「お気に入り」を追加しました","status":"公開中","publishedOn":"2026-06-18"},{"title":"利用規約改定について","status":"公開中","publishedOn":"2026-06-10"},{"title":"夏のキャンペーン開始","status":"下書き","publishedOn":"2026-07-15"},{"title":"営業時間変更のお知らせ","status":"公開中","publishedOn":"2026-05-30"},{"title":"メンテナンス作業に伴う一時停止","status":"公開中","publishedOn":"2026-05-25"},{"title":"採用情報の更新","status":"下書き","publishedOn":"2026-08-01"},{"title":"年末年始の休業日について","status":"下書き","publishedOn":"2026-11-20"},{"title":"決済方法の追加","status":"公開中","publishedOn":"2026-05-12"},{"title":"パスワード強化のお願い","status":"公開中","publishedOn":"2026-05-08"},{"title":"新店舗オープンのご案内","status":"公開中","publishedOn":"2026-04-28"},{"title":"プライバシーポリシー更新","status":"公開中","publishedOn":"2026-04-20"},{"title":"春のメンテナンス結果報告","status":"公開中","publishedOn":"2026-04-05"},{"title":"配送遅延に関するお詫び","status":"公開中","publishedOn":"2026-03-30"},{"title":"会員特典の見直し","status":"下書き","publishedOn":"2026-09-01"},{"title":"アプリ版の提供開始","status":"公開中","publishedOn":"2026-03-15"},{"title":"問い合わせ窓口の移転","status":"公開中","publishedOn":"2026-03-02"},{"title":"冬季キャンペーン終了","status":"公開中","publishedOn":"2026-02-20"},{"title":"新しい支払いプランのご案内","status":"下書き","publishedOn":"2026-10-01"},{"title":"災害時の対応について","status":"公開中","publishedOn":"2026-02-01"},{"title":"ポイント還元率の変更","status":"下書き","publishedOn":"2026-12-01"},{"title":"創立記念日のごあいさつ","status":"下書き","publishedOn":"2026-11-05"}];
+const PAGE = 10;
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
+const q = document.getElementById('q');
+const st = document.getElementById('status');
+let page = 0;
+let pending = null;
+
+const matching = () => DATA.filter((n) => (st.value === 'すべて' || n.status === st.value) && n.title.includes(q.value));
+
+function row(n) {
+  return `<tr><td>${esc(n.title)}</td><td>${esc(n.status)}</td><td>${esc(n.publishedOn)}</td><td><button class="del" data-t="${esc(n.title)}">削除</button></td></tr>`;
+}
+
+function render() {
+  const list = matching();
+  const pages = Math.max(1, Math.ceil(list.length / PAGE));
+  page = Math.min(page, pages - 1);
+  document.getElementById('count').textContent = `${list.length}件`;
+  document.getElementById('empty').classList.toggle('hidden', list.length > 0);
+  document.getElementById('rows').innerHTML = list.slice(page * PAGE, page * PAGE + PAGE).map(row).join('');
+  document.getElementById('pg').textContent = `${page + 1} / ${pages}`;
+  document.getElementById('prev').disabled = page === 0;
+  document.getElementById('next').disabled = page >= pages - 1;
+}
+
+q.addEventListener('input', () => { page = 0; render(); });
+st.addEventListener('change', () => { page = 0; render(); });
+document.getElementById('prev').addEventListener('click', () => { page -= 1; render(); });
+document.getElementById('next').addEventListener('click', () => { page += 1; render(); });
+document.getElementById('rows').addEventListener('click', (e) => {
+  const btn = e.target.closest('.del');
+  if (!btn) return;
+  pending = btn.dataset.t;
+  document.getElementById('target').textContent = pending;
+  document.getElementById('dlg').showModal();
+});
+document.getElementById('cancel').addEventListener('click', () => document.getElementById('dlg').close());
+document.getElementById('confirm').addEventListener('click', () => {
+  DATA = DATA.filter((n) => n.title !== pending);
+  pending = null;
+  document.getElementById('dlg').close();
+  render();
+});
+render();
+</script>
+</body>
+</html>
