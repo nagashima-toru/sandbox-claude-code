@@ -1,0 +1,10 @@
+{
+ "create_button_background": "rgb(27, 27, 27)",
+ "create_button_radius": "10px",
+ "delete_button_background": "rgba(0, 0, 0, 0)",
+ "delete_button_text_color": "rgb(0, 0, 0)",
+ "body_font_family": "Figtree, -apple-system, \"system-ui\", \"Segoe UI\", Roboto, Helvetica, Arial, sans-serif",
+ "body_font_size": "16px",
+ "table_width_px": 912,
+ "row_height_px": 45
+}

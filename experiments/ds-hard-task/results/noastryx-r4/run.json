@@ -1,0 +1,15 @@
+{
+ "subtype": "success",
+ "duration_s": 75,
+ "output_tokens": 11651,
+ "cost_usd": 0.20997740000000004,
+ "tool_calls": 5,
+ "typecheck_build_runs": 2,
+ "mid_run_failures": [
+  []
+ ],
+ "denied_by_permission": 0,
+ "last_typecheck_build_failed": false,
+ "astryx_parts_imported": 0,
+ "astryx_parts": []
+}

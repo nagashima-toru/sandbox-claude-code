@@ -1,0 +1,10 @@
+{
+ "create_button_background": "rgb(239, 239, 239)",
+ "create_button_radius": "0px",
+ "delete_button_background": "rgb(239, 239, 239)",
+ "delete_button_text_color": "rgb(0, 0, 0)",
+ "body_font_family": "system-ui, sans-serif",
+ "body_font_size": "16px",
+ "table_width_px": 776,
+ "row_height_px": 49
+}

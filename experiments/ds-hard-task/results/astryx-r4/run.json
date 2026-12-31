@@ -1,0 +1,31 @@
+{
+ "subtype": "success",
+ "duration_s": 173,
+ "output_tokens": 24324,
+ "cost_usd": 0.5911056000000001,
+ "tool_calls": 21,
+ "typecheck_build_runs": 2,
+ "mid_run_failures": [],
+ "denied_by_permission": 0,
+ "last_typecheck_build_failed": false,
+ "astryx_parts_imported": 17,
+ "astryx_parts": [
+  "AlertDialog",
+  "Banner",
+  "Button",
+  "CheckboxInput",
+  "DateInput",
+  "Dialog",
+  "FormLayout",
+  "HStack",
+  "Heading",
+  "Layout",
+  "Selector",
+  "Spinner",
+  "Table",
+  "Text",
+  "TextArea",
+  "TextInput",
+  "VStack"
+ ]
+}

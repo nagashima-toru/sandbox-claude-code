@@ -1,0 +1,90 @@
+{
+  "url": "http://localhost:4961/",
+  "mode": "bulk",
+  "screens": {
+    "list": {
+      "missing": [],
+      "headers": {
+        "actual": [
+          "このページをすべて選択",
+          "件名",
+          "状態",
+          "公開日",
+          "操作"
+        ],
+        "orderOk": true,
+        "extra": [
+          "列「このページをすべて選択」（期待に無い）"
+        ]
+      },
+      "values": {
+        "rows": 10,
+        "problems": []
+      },
+      "extras": [],
+      "rowCount": 10
+    },
+    "create": {
+      "missing": [],
+      "extras": [
+        {
+          "label": "カレンダーを開く",
+          "tag": "button",
+          "path": "div > div > div > button",
+          "reason": "期待に無い"
+        }
+      ]
+    },
+    "edit": {
+      "missing": [],
+      "extras": [
+        {
+          "label": "カレンダーを開く",
+          "tag": "button",
+          "path": "div > div > div > button",
+          "reason": "期待に無い"
+        },
+        {
+          "label": "公開日 をクリア",
+          "tag": "button",
+          "path": "div > div > div > button",
+          "reason": "期待に無い"
+        }
+      ]
+    },
+    "discard": {
+      "missing": [],
+      "extras": [
+        {
+          "label": "カレンダーを開く",
+          "tag": "button",
+          "path": "div > div > div > button",
+          "reason": "期待に無い"
+        },
+        {
+          "label": "公開日 をクリア",
+          "tag": "button",
+          "path": "div > div > div > button",
+          "reason": "期待に無い"
+        }
+      ]
+    },
+    "deleteOne": {
+      "missing": [],
+      "extras": []
+    },
+    "deleteBulk": {
+      "missing": [],
+      "extras": []
+    },
+    "loadError": {
+      "missing": [],
+      "extras": []
+    }
+  },
+  "totals": {
+    "missing": 0,
+    "extras": 6,
+    "values": 0
+  }
+}
