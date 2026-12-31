@@ -3,11 +3,66 @@
 // Usage: node inventory.mjs <url> <out.json> [base|bulk]
 //   base = the 16-item request (no row checkboxes, no bulk delete); bulk = the 18- and 26-item requests.
 // Missing = an expected item that is not on the screen. Extra = a visible control, column or header that is not expected,
-// listed with its name and where it sits. Values = the 状態 and 公開日 cells of the first 10 rows.
+// or an expected name that appears more times than expected-items.md allows, listed with its name and where it sits.
+// Values = the 状態 and 公開日 cells of the first 10 rows.
 import {chromium} from 'playwright';
-import {mkdirSync, writeFileSync} from 'node:fs';
+import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {dirname} from 'node:path';
 import {until, setText, setSelect, setDate, visibleTextOf} from './helpers.mjs';
+
+// Expected count per name, from the table in expected-items.md ("同じ名前の数" section). Keyed by scope, then name.
+function loadExpectedCounts() {
+  const text = readFileSync(new URL('./expected-items.md', import.meta.url), 'utf8');
+  const section = text.split(/^## /m).find((s) => s.startsWith('同じ名前の数'));
+  if (!section) throw new Error('expected-items.md に「同じ名前の数」の表が無い');
+  const map = new Map();
+  for (const line of section.split('\n')) {
+    const cells = line.split('|').map((s) => s.trim());
+    if (cells.length < 4 || !/^\d+$/.test(cells[3])) continue;
+    const scope = cells[1];
+    const names = [...cells[2].matchAll(/「([^」]+)」/g)].map((m) => m[1]);
+    if (!map.has(scope)) map.set(scope, new Map());
+    for (const name of names) map.get(scope).set(name, Number(cells[3]));
+  }
+  return map;
+}
+const EXPECTED = loadExpectedCounts();
+// Which tables apply to each screen. The input screen's table also applies to the discard confirmation, which is shown over it.
+const SCOPES = {
+  list: ['一覧'],
+  create: ['入力'],
+  edit: ['入力'],
+  discard: ['入力', '破棄'],
+  deleteOne: ['削除'],
+  deleteBulk: ['まとめて削除'],
+  loadError: ['読み込み失敗'],
+};
+// Expected count of a name in the first scope that lists it; a name that is listed nowhere gets `fallback`.
+function expectedCount(scopes, name, fallback) {
+  for (const s of scopes) {
+    const v = EXPECTED.get(s)?.get(name);
+    if (v !== undefined) return v;
+  }
+  return fallback;
+}
+// Extras of one screen. A name that is not allowed is extra every time. An allowed name is extra beyond its expected count.
+function countExtras(items, scopes, allowed) {
+  const seen = new Map();
+  const out = [];
+  for (const c of items) {
+    const label = c.names[0] ?? '(名前なし)';
+    const base = {label, tag: c.tag, path: c.path};
+    if (!allowed(c)) {
+      out.push({...base, reason: '期待に無い'});
+      continue;
+    }
+    const n = (seen.get(label) ?? 0) + 1;
+    seen.set(label, n);
+    const expected = expectedCount(scopes, label, 1);
+    if (n > expected) out.push({...base, reason: `同じ名前が期待より多い（期待 ${expected}、${n}個目）`});
+  }
+  return out;
+}
 
 const [url, outFile, mode = 'bulk'] = process.argv.slice(2);
 if (!url || !outFile) {
@@ -114,6 +169,23 @@ async function missingOf(scope, pairs) {
   return out;
 }
 
+// Headers that are not expected, and expected headers that appear more times than expected.
+function headerExtras(heads) {
+  const seen = new Map();
+  const out = [];
+  for (const h of heads) {
+    const n = (seen.get(h) ?? 0) + 1;
+    seen.set(h, n);
+    if (!LIST_HEADERS.includes(h)) {
+      out.push(`列「${h}」（期待に無い）`);
+      continue;
+    }
+    const expected = expectedCount(SCOPES.list, h, 1);
+    if (n > expected) out.push(`列「${h}」（同じ名前が期待より多い。期待 ${expected}、${n}個目）`);
+  }
+  return out;
+}
+
 // Header row of the table: texts in order, and any header that is not expected.
 async function headers(page) {
   return page.evaluate(() =>
@@ -180,9 +252,10 @@ await screen('list', async () => {
     ]);
     const heads = await headers(page);
     const headMissing = LIST_HEADERS.filter((h) => !heads.includes(h));
-    const headOrder = heads.filter((h) => LIST_HEADERS.includes(h));
+    // A repeated header does not change the order of the first ones; it is counted as extra below.
+    const headOrder = [...new Set(heads.filter((h) => LIST_HEADERS.includes(h)))];
     const headOrderOk = JSON.stringify(headOrder) === JSON.stringify(LIST_HEADERS);
-    const headExtra = heads.filter((h) => !LIST_HEADERS.includes(h));
+    const headExtra = headerExtras(heads);
     const rowsOk = await dataRows(page).count();
     const rowMissing = [];
     for (const t of TITLES.slice(0, 10)) {
@@ -204,13 +277,13 @@ await screen('list', async () => {
         valueProblems.push(`${TITLES[i]}: 公開日「${row['公開日']}」（正しくは「${SEED[i].publishOn}」）`);
       if (row['件名'] !== TITLES[i]) valueProblems.push(`${TITLES[i]}: 件名「${row['件名']}」`);
     });
-    const extras = (await controls(page, false)).filter((c) => !listAllowed(c));
+    const extras = countExtras(await controls(page, false), SCOPES.list, listAllowed);
     if (!heads.length) valueProblems.push('列の見出しが無い');
     report.screens.list = {
       missing: [...missing, ...headMissing.map((h) => `列「${h}」`), ...rowMissing],
       headers: {actual: heads, orderOk: headOrderOk, extra: headExtra},
       values: {rows: cells.length, problems: valueProblems},
-      extras: extras.map((c) => ({label: c.names[0] ?? '(名前なし)', tag: c.tag, region: c.region, path: c.path})),
+      extras,
       rowCount: rowsOk,
     };
   } finally {
@@ -236,13 +309,21 @@ async function dialogScreen(name, open, extraSteps) {
       ['ボタン「保存」', () => button(scope, '保存')],
       ['ボタン「キャンセル」', () => button(scope, 'キャンセル')],
     ]);
-    const extras = (await controls(page, true)).filter((c) => !dialogAllowed(DIALOG_STATES.editor)(c));
-    report.screens[name] = {missing, extras: extras.map((c) => ({label: c.names[0] ?? '(名前なし)', tag: c.tag, path: c.path}))};
+    const extras = countExtras(await controls(page, true), SCOPES[name], dialogAllowed(DIALOG_STATES.editor));
+    report.screens[name] = {missing, extras};
   } finally {
     await close();
   }
 }
-await screen('create', () => dialogScreen('create', async (page) => button(page, '新規作成').click()));
+// A repeated 新規作成 is an extra, not a missing item: press each one until the input dialog opens.
+await screen('create', () =>
+  dialogScreen('create', async (page) => {
+    for (const b of await button(page, '新規作成').all()) {
+      await b.click();
+      if ((await dlg(page).count()) > 0) return;
+    }
+  }),
+);
 await screen('edit', () => dialogScreen('edit', async (page) => button(page.getByRole('row').filter({hasText: TITLES[0]}), '編集', false).click()));
 
 // ---- discard confirmation (after a change and キャンセル) ----
@@ -262,8 +343,8 @@ await screen('discard', async () => {
       ['ボタン「編集に戻る」', () => button(scope, '編集に戻る')],
       ['ボタン「破棄する」', () => button(scope, '破棄する')],
     ]);
-    const extras = (await controls(page, true)).filter((c) => !dialogAllowed(DIALOG_STATES.discard)(c));
-    report.screens.discard = {missing, extras: extras.map((c) => ({label: c.names[0] ?? '(名前なし)', tag: c.tag, path: c.path}))};
+    const extras = countExtras(await controls(page, true), SCOPES.discard, dialogAllowed(DIALOG_STATES.discard));
+    report.screens.discard = {missing, extras};
   } finally {
     await close();
   }
@@ -283,8 +364,8 @@ await screen('deleteOne', async () => {
       ['ボタン「削除する」', () => button(scope, '削除する')],
       ['ボタン「キャンセル」', () => button(scope, 'キャンセル')],
     ]);
-    const extras = (await controls(page, true)).filter((c) => !dialogAllowed(DIALOG_STATES.deleteOne)(c));
-    report.screens.deleteOne = {missing, extras: extras.map((c) => ({label: c.names[0] ?? '(名前なし)', tag: c.tag, path: c.path}))};
+    const extras = countExtras(await controls(page, true), SCOPES.deleteOne, dialogAllowed(DIALOG_STATES.deleteOne));
+    report.screens.deleteOne = {missing, extras};
   } finally {
     await close();
   }
@@ -305,8 +386,8 @@ if (BULK) await screen('deleteBulk', async () => {
     const missing = [];
     if (!/(^|[^0-9])2件/.test(text)) missing.push('件数「2件」');
     missing.push(...(await missingOf(scope, [['ボタン「削除する」', () => button(scope, '削除する')], ['ボタン「キャンセル」', () => button(scope, 'キャンセル')]])));
-    const extras = (await controls(page, true)).filter((c) => !dialogAllowed(DIALOG_STATES.deleteBulk)(c));
-    report.screens.deleteBulk = {missing, extras: extras.map((c) => ({label: c.names[0] ?? '(名前なし)', tag: c.tag, path: c.path}))};
+    const extras = countExtras(await controls(page, true), SCOPES.deleteBulk, dialogAllowed(DIALOG_STATES.deleteBulk));
+    report.screens.deleteBulk = {missing, extras};
   } finally {
     await close();
   }
@@ -342,8 +423,8 @@ for (const [name, s] of Object.entries(report.screens)) {
   const hdr = s.headers ? ` 列の順${s.headers.orderOk ? 'OK' : 'NG'}` : '';
   console.log(`${name}: 不足 ${m}　余分 ${e}　値の誤り ${v}${hdr}`);
   for (const x of s.missing) console.log(`  不足: ${x}`);
-  for (const x of s.extras) console.log(`  余分: 「${x.label}」 ${x.tag} ${x.path}`);
-  for (const x of s.headers?.extra ?? []) console.log(`  余分: 列「${x}」`);
+  for (const x of s.extras) console.log(`  余分: 「${x.label}」 ${x.tag} ${x.path}（${x.reason}）`);
+  for (const x of s.headers?.extra ?? []) console.log(`  余分: ${x}`);
   for (const x of s.values?.problems ?? []) console.log(`  値: ${x}`);
 }
 report.totals = {missing: missingTotal, extras: extraTotal, values: valueTotal};

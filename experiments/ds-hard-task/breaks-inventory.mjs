@@ -31,6 +31,16 @@ const BREAKS = [
     ['{err.form && (', '<div><label htmlFor="f-tag">タグ</label><input id="f-tag" type="text" /></div>\n              {err.form && ('],
   ]],
   ['I9', '不足: 本文の欄の名前（ラベル）を「内容」に変える（「本文」の欄が無くなる）', [['<label htmlFor="f-body">本文</label>', '<label htmlFor="f-body">内容</label>']]],
+  ['I10', '余分（同じ名前）: 「新規作成」ボタンをもう1つ足す', [
+    ['        <button type="button" className="primary" onClick={openCreate}>', '        <button type="button" onClick={() => undefined}>新規作成</button>\n        <button type="button" className="primary" onClick={openCreate}>'],
+  ]],
+  ['I11', '余分（同じ名前）: 入力画面の「保存」ボタンをもう1つ足す', [
+    ['<button type="submit" className="primary" disabled={editor.saving}>', '<button type="button" onClick={() => undefined}>保存</button>\n                <button type="submit" className="primary" disabled={editor.saving}>'],
+  ]],
+  ['I12', '余分（同じ名前）: 列「状態」を2つにする（見出しと、各行のセル）', [
+    ['<th scope="col">状態</th>', '<th scope="col">状態</th>\n                <th scope="col">状態</th>'],
+    ['<td data-label="状態">{n.status}</td>', '<td data-label="状態">{n.status}</td>\n                  <td data-label="状態">{n.status}</td>'],
+  ]],
   ['I8', '余分: 削除の確認に「ヘルプ」ボタンを足す', [
     ['<button type="button" autoFocus onClick={closeDelete}>', '<button type="button" onClick={() => undefined}>ヘルプ</button>\n              <button type="button" autoFocus onClick={closeDelete}>'],
   ]],
