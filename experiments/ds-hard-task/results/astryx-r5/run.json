@@ -1,0 +1,36 @@
+{
+ "subtype": "success",
+ "duration_s": 139,
+ "output_tokens": 17587,
+ "cost_usd": 0.5834984000000001,
+ "tool_calls": 23,
+ "typecheck_build_runs": 5,
+ "mid_run_failures": [
+  [
+   "src/App.tsx(5,25): error TS2305: Module '\"@astryxdesign/core/DateInput\"' has no exported member 'ISODateString'."
+  ],
+  [
+   "src/App.tsx(5,25): error TS2305: Module '\"@astryxdesign/core/DateInput\"' has no exported member 'ISODateString'."
+  ]
+ ],
+ "denied_by_permission": 1,
+ "last_typecheck_build_failed": false,
+ "astryx_parts_imported": 15,
+ "astryx_parts": [
+  "AlertDialog",
+  "Banner",
+  "Button",
+  "Calendar",
+  "DateInput",
+  "Dialog",
+  "Layout",
+  "Selector",
+  "Spinner",
+  "Stack",
+  "Table",
+  "Text",
+  "TextArea",
+  "TextInput",
+  "hooks"
+ ]
+}

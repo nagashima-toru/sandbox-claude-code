@@ -1,0 +1,54 @@
+{
+  "url": "http://localhost:4967/",
+  "mode": "bulk",
+  "screens": {
+    "list": {
+      "missing": [],
+      "headers": {
+        "actual": [
+          "件名",
+          "状態",
+          "公開日",
+          "操作"
+        ],
+        "orderOk": true,
+        "extra": []
+      },
+      "values": {
+        "rows": 10,
+        "problems": []
+      },
+      "extras": [],
+      "rowCount": 10
+    },
+    "create": {
+      "missing": [],
+      "extras": []
+    },
+    "edit": {
+      "missing": [],
+      "extras": []
+    },
+    "discard": {
+      "missing": [],
+      "extras": []
+    },
+    "deleteOne": {
+      "missing": [],
+      "extras": []
+    },
+    "deleteBulk": {
+      "missing": [],
+      "extras": []
+    },
+    "loadError": {
+      "missing": [],
+      "extras": []
+    }
+  },
+  "totals": {
+    "missing": 0,
+    "extras": 0,
+    "values": 0
+  }
+}

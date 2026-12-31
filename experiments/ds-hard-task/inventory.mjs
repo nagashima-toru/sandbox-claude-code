@@ -146,7 +146,8 @@ function listAllowed(c) {
   }
   if (c.region === 'table') {
     if (has('編集', '削除') || endsWith('を編集') || endsWith('を削除')) return true;
-    if (BULK && c.type === 'checkbox' && endsWith('を選択')) return true;
+    // A row checkbox is named "○○を選択" (sample) or by the row's 件名 (some AI screens); both are the request's row checkbox.
+    if (BULK && c.type === 'checkbox' && (endsWith('を選択') || c.names.some((n) => TITLES.includes(n)))) return true;
   }
   return false;
 }
@@ -337,7 +338,8 @@ await screen('discard', async () => {
     await setText(dlg(page).first(), '本文', '検査の変更');
     await button(dlg(page).first(), 'キャンセル').click();
     await until(() => page.getByText('入力した内容を破棄しますか？').filter({visible: true}).count(), (n) => n > 0, '破棄の確認');
-    const scope = dlg(page).last();
+    // The confirmation may sit inside or beside the input dialog, so take the last dialog that shows its text.
+    const scope = dlg(page).filter({hasText: '入力した内容を破棄しますか？'}).last();
     const missing = await missingOf(scope, [
       ['文「入力した内容を破棄しますか？」', () => page.getByText('入力した内容を破棄しますか？', {exact: true})],
       ['ボタン「編集に戻る」', () => button(scope, '編集に戻る')],

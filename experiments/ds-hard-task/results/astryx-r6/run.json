@@ -1,0 +1,35 @@
+{
+ "subtype": "success",
+ "duration_s": 146,
+ "output_tokens": 16871,
+ "cost_usd": 0.6383587,
+ "tool_calls": 29,
+ "typecheck_build_runs": 3,
+ "mid_run_failures": [
+  [
+   "src/App.tsx(165,19): error TS2322: Type '`${number}-${number}-${number}` | undefined' is not assignable to type '`${number}${number}${number}${number}-${number}${number}-${number}${number}` | undefined'."
+  ]
+ ],
+ "denied_by_permission": 0,
+ "last_typecheck_build_failed": false,
+ "astryx_parts_imported": 17,
+ "astryx_parts": [
+  "AlertDialog",
+  "Banner",
+  "Button",
+  "Calendar",
+  "DateInput",
+  "Dialog",
+  "HStack",
+  "Heading",
+  "Layout",
+  "Selector",
+  "Spinner",
+  "Table",
+  "Text",
+  "TextArea",
+  "TextInput",
+  "VStack",
+  "hooks"
+ ]
+}
