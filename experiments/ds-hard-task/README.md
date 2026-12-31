@@ -389,7 +389,16 @@ node breaks.mjs <変種フォルダ>
 - あり 6回（2回目①〜③ = astryx-r4〜r6、3回目①〜③ = v3-r1〜r3）: [images/astryx-contact-sheet.png](images/astryx-contact-sheet.png)
 - `images/astryx-r1.png` などの既存の画像は、前の実験（1回目の画面）のもの。この表には入れていない。
 
-数字の元: [results/](results/)。各回のファイルは次のとおり。`check.json`（26項目の合否。[check-json.mjs](check-json.mjs) が check.log から作った）、`inventory.json`（不足・余分・値の誤り）、`look.json`（見た目）、`code-lines.json`（コードの行数）、`run.json`（時間・出力トークン・費用・型検査の失敗）、`status.txt`（型検査とビルドの終了コード）。[summarize.mjs](summarize.mjs) がこれらから表を作る。`*.log` は .gitignore の対象なので入れていない。Claude のログ（stream-json）は、自分の PC のパスを含むので入れていない。
+数字の元: [results/](results/)。各回のファイルは次のとおり。
+
+- `check.json`: 26項目の合否（[check-json.mjs](check-json.mjs) が check.log から作った）
+- `inventory.json`: 不足・余分・値の誤り
+- `look.json`: 見た目
+- `code-lines.json`: コードの行数
+- `run.json`: 時間・出力トークン・費用・型検査の失敗
+- `status.txt`: 型検査とビルドの終了コード
+
+[summarize.mjs](summarize.mjs) がこれらから表を作る。`*.log` は .gitignore の対象なので入れていない。Claude のログ（stream-json）は、自分の PC のパスを含むので入れていない。
 
 ### 測るスクリプトを直した内容（測り直して分かった）
 
