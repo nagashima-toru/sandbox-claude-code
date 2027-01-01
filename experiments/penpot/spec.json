@@ -1,0 +1,1193 @@
+{
+  "artboard": {
+    "name": "お知らせ",
+    "width": 1280,
+    "contentLeft": 80,
+    "contentWidth": 1120,
+    "contentTop": 32
+  },
+  "tolerance": {
+    "positionPx": 1,
+    "sizePx": 1,
+    "colorEachChannel": 2
+  },
+  "parts": [
+    {
+      "kind": "box",
+      "id": "background",
+      "name": "背景",
+      "x": 0,
+      "y": 0,
+      "width": 1280,
+      "fill": "#F7F8FA"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "heading",
+      "name": "見出し",
+      "x": 80,
+      "y": 34,
+      "content": "お知らせ",
+      "size": 24,
+      "weight": 700,
+      "lineHeight": 32,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "create-button",
+      "name": "新規作成ボタン",
+      "right": 1200,
+      "y": 32,
+      "height": 36,
+      "radius": 4,
+      "fill": "#0B5FA5",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "新規作成",
+        "size": 14,
+        "weight": 600,
+        "color": "#FFFFFF"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "search-label",
+      "name": "検索欄のラベル",
+      "x": 80,
+      "y": 92,
+      "content": "検索",
+      "size": 13,
+      "weight": 600,
+      "lineHeight": 18,
+      "color": "#3E4C59"
+    },
+    {
+      "kind": "box",
+      "id": "search-input",
+      "name": "検索欄",
+      "x": 80,
+      "y": 116,
+      "width": 320,
+      "height": 36,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "radius": 4
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "count",
+      "name": "件数",
+      "x": 80,
+      "y": 168,
+      "content": "10件",
+      "size": 13,
+      "weight": 400,
+      "lineHeight": 18,
+      "color": "#52606D"
+    },
+    {
+      "kind": "box",
+      "id": "table",
+      "name": "表",
+      "x": 80,
+      "y": 194,
+      "width": 1120,
+      "height": 480,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#D9E2EC"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "table-header",
+      "name": "表の見出し行",
+      "x": 80,
+      "y": 194,
+      "width": 1120,
+      "height": 40,
+      "fill": "#EEF2F6"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "header-title",
+      "name": "見出し（件名）",
+      "x": 96,
+      "y": 205,
+      "content": "件名",
+      "size": 13,
+      "weight": 600,
+      "lineHeight": 18,
+      "color": "#3E4C59"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "header-status",
+      "name": "見出し（状態）",
+      "x": 576,
+      "y": 205,
+      "content": "状態",
+      "size": 13,
+      "weight": 600,
+      "lineHeight": 18,
+      "color": "#3E4C59"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "header-date",
+      "name": "見出し（公開日）",
+      "x": 736,
+      "y": 205,
+      "content": "公開日",
+      "size": 13,
+      "weight": 600,
+      "lineHeight": 18,
+      "color": "#3E4C59"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "header-ops",
+      "name": "見出し（操作）",
+      "x": 936,
+      "y": 205,
+      "content": "操作",
+      "size": 13,
+      "weight": 600,
+      "lineHeight": 18,
+      "color": "#3E4C59"
+    },
+    {
+      "kind": "box",
+      "id": "row-1-line",
+      "name": "1行目の下の線",
+      "x": 80,
+      "y": 277,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-1-title",
+      "name": "1行目の件名",
+      "x": 96,
+      "y": 246,
+      "content": "夏季休業のお知らせ",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-1-status",
+      "name": "1行目の状態の札",
+      "x": 576,
+      "y": 245,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-1-date",
+      "name": "1行目の公開日",
+      "x": 736,
+      "y": 246,
+      "content": "2026-07-01",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-1-edit",
+      "name": "1行目の編集ボタン",
+      "y": 242,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-1-delete",
+      "name": "1行目の削除ボタン",
+      "right": 1184,
+      "y": 242,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-2-line",
+      "name": "2行目の下の線",
+      "x": 80,
+      "y": 321,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-2-title",
+      "name": "2行目の件名",
+      "x": 96,
+      "y": 290,
+      "content": "システムメンテナンスの予定について（7月の作業内容と影響範囲）",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-2-status",
+      "name": "2行目の状態の札",
+      "x": 576,
+      "y": 289,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-2-date",
+      "name": "2行目の公開日",
+      "x": 736,
+      "y": 290,
+      "content": "2026-07-02",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-2-edit",
+      "name": "2行目の編集ボタン",
+      "y": 286,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-2-delete",
+      "name": "2行目の削除ボタン",
+      "right": 1184,
+      "y": 286,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-3-line",
+      "name": "3行目の下の線",
+      "x": 80,
+      "y": 365,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-3-title",
+      "name": "3行目の件名",
+      "x": 96,
+      "y": 334,
+      "content": "新しい申請画面の利用開始",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-3-status",
+      "name": "3行目の状態の札",
+      "x": 576,
+      "y": 333,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-3-date",
+      "name": "3行目の公開日",
+      "x": 736,
+      "y": 334,
+      "content": "2026-07-03",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-3-edit",
+      "name": "3行目の編集ボタン",
+      "y": 330,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-3-delete",
+      "name": "3行目の削除ボタン",
+      "right": 1184,
+      "y": 330,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-4-line",
+      "name": "4行目の下の線",
+      "x": 80,
+      "y": 409,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-4-title",
+      "name": "4行目の件名",
+      "x": 96,
+      "y": 378,
+      "content": "年末年始の窓口対応",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-4-status",
+      "name": "4行目の状態の札",
+      "x": 576,
+      "y": 377,
+      "height": 22,
+      "radius": 11,
+      "fill": "#EEF2F6",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "下書き",
+        "size": 12,
+        "weight": 600,
+        "color": "#52606D"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-4-date",
+      "name": "4行目の公開日",
+      "x": 736,
+      "y": 378,
+      "content": "未定",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-4-edit",
+      "name": "4行目の編集ボタン",
+      "y": 374,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-4-delete",
+      "name": "4行目の削除ボタン",
+      "right": 1184,
+      "y": 374,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-5-line",
+      "name": "5行目の下の線",
+      "x": 80,
+      "y": 453,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-5-title",
+      "name": "5行目の件名",
+      "x": 96,
+      "y": 422,
+      "content": "利用規約の改定",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-5-status",
+      "name": "5行目の状態の札",
+      "x": 576,
+      "y": 421,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-5-date",
+      "name": "5行目の公開日",
+      "x": 736,
+      "y": 422,
+      "content": "2026-07-05",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-5-edit",
+      "name": "5行目の編集ボタン",
+      "y": 418,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-5-delete",
+      "name": "5行目の削除ボタン",
+      "right": 1184,
+      "y": 418,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-6-line",
+      "name": "6行目の下の線",
+      "x": 80,
+      "y": 497,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-6-title",
+      "name": "6行目の件名",
+      "x": 96,
+      "y": 466,
+      "content": "ログインできないときの確認手順",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-6-status",
+      "name": "6行目の状態の札",
+      "x": 576,
+      "y": 465,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-6-date",
+      "name": "6行目の公開日",
+      "x": 736,
+      "y": 466,
+      "content": "2026-07-06",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-6-edit",
+      "name": "6行目の編集ボタン",
+      "y": 462,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-6-delete",
+      "name": "6行目の削除ボタン",
+      "right": 1184,
+      "y": 462,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-7-line",
+      "name": "7行目の下の線",
+      "x": 80,
+      "y": 541,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-7-title",
+      "name": "7行目の件名",
+      "x": 96,
+      "y": 510,
+      "content": "研修の案内",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-7-status",
+      "name": "7行目の状態の札",
+      "x": 576,
+      "y": 509,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-7-date",
+      "name": "7行目の公開日",
+      "x": 736,
+      "y": 510,
+      "content": "2026-07-07",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-7-edit",
+      "name": "7行目の編集ボタン",
+      "y": 506,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-7-delete",
+      "name": "7行目の削除ボタン",
+      "right": 1184,
+      "y": 506,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-8-line",
+      "name": "8行目の下の線",
+      "x": 80,
+      "y": 585,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-8-title",
+      "name": "8行目の件名",
+      "x": 96,
+      "y": 554,
+      "content": "新機能のテスト公開",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-8-status",
+      "name": "8行目の状態の札",
+      "x": 576,
+      "y": 553,
+      "height": 22,
+      "radius": 11,
+      "fill": "#EEF2F6",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "下書き",
+        "size": 12,
+        "weight": 600,
+        "color": "#52606D"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-8-date",
+      "name": "8行目の公開日",
+      "x": 736,
+      "y": 554,
+      "content": "未定",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-8-edit",
+      "name": "8行目の編集ボタン",
+      "y": 550,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-8-delete",
+      "name": "8行目の削除ボタン",
+      "right": 1184,
+      "y": 550,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-9-line",
+      "name": "9行目の下の線",
+      "x": 80,
+      "y": 629,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-9-title",
+      "name": "9行目の件名",
+      "x": 96,
+      "y": 598,
+      "content": "製品ロードマップの更新",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-9-status",
+      "name": "9行目の状態の札",
+      "x": 576,
+      "y": 597,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-9-date",
+      "name": "9行目の公開日",
+      "x": 736,
+      "y": 598,
+      "content": "2026-07-09",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-9-edit",
+      "name": "9行目の編集ボタン",
+      "y": 594,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-9-delete",
+      "name": "9行目の削除ボタン",
+      "right": 1184,
+      "y": 594,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-10-line",
+      "name": "10行目の下の線",
+      "x": 80,
+      "y": 673,
+      "width": 1120,
+      "height": 1,
+      "fill": "#E4E7EB"
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-10-title",
+      "name": "10行目の件名",
+      "x": 96,
+      "y": 642,
+      "content": "よくある質問を整理しました",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-10-status",
+      "name": "10行目の状態の札",
+      "x": 576,
+      "y": 641,
+      "height": 22,
+      "radius": 11,
+      "fill": "#E3F4E8",
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "公開中",
+        "size": 12,
+        "weight": 600,
+        "color": "#1B6E3A"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "row-10-date",
+      "name": "10行目の公開日",
+      "x": 736,
+      "y": 642,
+      "content": "2026-07-10",
+      "size": 14,
+      "weight": 400,
+      "lineHeight": 20,
+      "color": "#1F2933"
+    },
+    {
+      "kind": "box",
+      "id": "row-10-edit",
+      "name": "10行目の編集ボタン",
+      "y": 638,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "編集",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "row-10-delete",
+      "name": "10行目の削除ボタン",
+      "right": 1184,
+      "y": 638,
+      "height": 28,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#C81E1E"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "削除",
+        "size": 13,
+        "weight": 600,
+        "color": "#C81E1E"
+      }
+    },
+    {
+      "kind": "box",
+      "id": "pager-next",
+      "name": "次へボタン",
+      "right": 1200,
+      "y": 690,
+      "height": 32,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "次へ",
+        "size": 13,
+        "weight": 600,
+        "color": "#1F2933"
+      }
+    },
+    {
+      "kind": "text",
+      "family": "Noto Sans JP",
+      "fontId": "gfont-noto-sans-jp",
+      "id": "pager-info",
+      "name": "ページ表示",
+      "y": 697,
+      "content": "1 / 3",
+      "size": 13,
+      "weight": 400,
+      "lineHeight": 18,
+      "color": "#52606D"
+    },
+    {
+      "kind": "box",
+      "id": "pager-prev",
+      "name": "前へボタン",
+      "y": 690,
+      "height": 32,
+      "radius": 4,
+      "fill": "#FFFFFF",
+      "stroke": {
+        "width": 1,
+        "color": "#CBD2D9"
+      },
+      "text": {
+        "fontId": "gfont-noto-sans-jp",
+        "content": "前へ",
+        "size": 13,
+        "weight": 600,
+        "color": "#9AA5B1"
+      }
+    }
+  ]
+}

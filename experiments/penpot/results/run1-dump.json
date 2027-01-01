@@ -1,0 +1,6119 @@
+{
+ "page": "1回目",
+ "roots": [
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d21ec68",
+   "name": "新規作成ボタン",
+   "type": "board",
+   "x": 1360,
+   "y": 0,
+   "width": 88.99999990065862,
+   "height": 36.000001430511475,
+   "radius": 4,
+   "corners": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#0b5fa5",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [],
+   "shadows": [],
+   "tokens": {
+    "paddingLeft": "oshirase.space.16",
+    "paddingRight": "oshirase.space.16",
+    "fill": "oshirase.color.primary",
+    "borderRadiusTopLeft": "oshirase.radius.4",
+    "borderRadiusTopRight": "oshirase.radius.4",
+    "borderRadiusBottomRight": "oshirase.radius.4",
+    "borderRadiusBottomLeft": "oshirase.radius.4"
+   },
+   "instance": true,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a6d3b334d",
+     "name": "ラベル",
+     "type": "text",
+     "x": 1375.9999980926514,
+     "y": 7.99999938011149,
+     "width": 56.99999809265137,
+     "height": 20.000000834465027,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#ffffff",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "新規作成",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "14",
+     "fontWeight": "600",
+     "lineHeight": "1.4285714285714286",
+     "tokens": {
+      "fill": "oshirase.color.white",
+      "fontSize": "oshirase.font.14"
+     },
+     "instance": true
+    }
+   ]
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d430e6f",
+   "name": "編集ボタン",
+   "type": "board",
+   "x": 1360,
+   "y": 60,
+   "width": 52.00000018732885,
+   "height": 28.00000011920929,
+   "radius": 4,
+   "corners": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#ffffff",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [
+    {
+     "strokeColor": "#cbd2d9",
+     "strokeOpacity": 1,
+     "strokeWidth": 1
+    }
+   ],
+   "shadows": [],
+   "tokens": {
+    "paddingLeft": "oshirase.space.12",
+    "paddingRight": "oshirase.space.12",
+    "fill": "oshirase.color.white",
+    "strokeColor": "oshirase.color.border",
+    "borderRadiusTopLeft": "oshirase.radius.4",
+    "borderRadiusTopRight": "oshirase.radius.4",
+    "borderRadiusBottomRight": "oshirase.radius.4",
+    "borderRadiusBottomLeft": "oshirase.radius.4"
+   },
+   "instance": true,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a6d4927bb",
+     "name": "ラベル",
+     "type": "text",
+     "x": 1372,
+     "y": 65,
+     "width": 27.999999523162842,
+     "height": 18,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#1f2933",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "編集",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "13",
+     "fontWeight": "600",
+     "lineHeight": "1.3846153846153846",
+     "tokens": {
+      "fill": "oshirase.color.text",
+      "fontSize": "oshirase.font.13"
+     },
+     "instance": true
+    }
+   ]
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d4edb5a",
+   "name": "削除ボタン",
+   "type": "board",
+   "x": 1360,
+   "y": 120,
+   "width": 52.00000018732885,
+   "height": 28.00000011920929,
+   "radius": 4,
+   "corners": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#ffffff",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [
+    {
+     "strokeColor": "#c81e1e",
+     "strokeOpacity": 1,
+     "strokeWidth": 1
+    }
+   ],
+   "shadows": [],
+   "tokens": {
+    "paddingLeft": "oshirase.space.12",
+    "paddingRight": "oshirase.space.12",
+    "fill": "oshirase.color.white",
+    "strokeColor": "oshirase.color.danger",
+    "borderRadiusTopLeft": "oshirase.radius.4",
+    "borderRadiusTopRight": "oshirase.radius.4",
+    "borderRadiusBottomRight": "oshirase.radius.4",
+    "borderRadiusBottomLeft": "oshirase.radius.4"
+   },
+   "instance": true,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a6d5444ea",
+     "name": "ラベル",
+     "type": "text",
+     "x": 1372,
+     "y": 125,
+     "width": 27.999999523162842,
+     "height": 18,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#c81e1e",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "削除",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "13",
+     "fontWeight": "600",
+     "lineHeight": "1.3846153846153846",
+     "tokens": {
+      "fill": "oshirase.color.danger",
+      "fontSize": "oshirase.font.13"
+     },
+     "instance": true
+    }
+   ]
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d5aa66f",
+   "name": "状態の札（公開中）",
+   "type": "board",
+   "x": 1360,
+   "y": 180,
+   "width": 57.999999727521526,
+   "height": 21.99999988079071,
+   "radius": 11,
+   "corners": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#e3f4e8",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [],
+   "shadows": [],
+   "tokens": {
+    "paddingLeft": "oshirase.space.10",
+    "paddingRight": "oshirase.space.10",
+    "fill": "oshirase.color.publicBg",
+    "borderRadiusTopLeft": "oshirase.radius.11",
+    "borderRadiusTopRight": "oshirase.radius.11",
+    "borderRadiusBottomRight": "oshirase.radius.11",
+    "borderRadiusBottomLeft": "oshirase.radius.11"
+   },
+   "instance": true,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a6d600c23",
+     "name": "ラベル",
+     "type": "text",
+     "x": 1370,
+     "y": 182.9999996572733,
+     "width": 37.99999952316284,
+     "height": 16.000000715255737,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#1b6e3a",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "公開中",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "12",
+     "fontWeight": "600",
+     "lineHeight": "1.3333333333333333",
+     "tokens": {
+      "fill": "oshirase.color.publicText",
+      "fontSize": "oshirase.font.12"
+     },
+     "instance": true
+    }
+   ]
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d6601d8",
+   "name": "状態の札（下書き）",
+   "type": "board",
+   "x": 1360,
+   "y": 240,
+   "width": 57.999999727521526,
+   "height": 21.99999988079071,
+   "radius": 11,
+   "corners": [
+    11,
+    11,
+    11,
+    11
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#eef2f6",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [],
+   "shadows": [],
+   "tokens": {
+    "paddingLeft": "oshirase.space.10",
+    "paddingRight": "oshirase.space.10",
+    "fill": "oshirase.color.draftBg",
+    "borderRadiusTopLeft": "oshirase.radius.11",
+    "borderRadiusTopRight": "oshirase.radius.11",
+    "borderRadiusBottomRight": "oshirase.radius.11",
+    "borderRadiusBottomLeft": "oshirase.radius.11"
+   },
+   "instance": true,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a6d6b5807",
+     "name": "ラベル",
+     "type": "text",
+     "x": 1370,
+     "y": 242.9999996572733,
+     "width": 37.99999952316284,
+     "height": 16.000000715255737,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#52606d",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "下書き",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "12",
+     "fontWeight": "600",
+     "lineHeight": "1.3333333333333333",
+     "tokens": {
+      "fill": "oshirase.color.draftText",
+      "fontSize": "oshirase.font.12"
+     },
+     "instance": true
+    }
+   ]
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a6d71a19d",
+   "name": "検索欄",
+   "type": "board",
+   "x": 1360,
+   "y": 300,
+   "width": 320.0000047683716,
+   "height": 36.000001430511475,
+   "radius": 4,
+   "corners": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [
+    {
+     "fillColor": "#ffffff",
+     "fillOpacity": 1
+    }
+   ],
+   "strokes": [
+    {
+     "strokeColor": "#cbd2d9",
+     "strokeOpacity": 1,
+     "strokeWidth": 1
+    }
+   ],
+   "shadows": [],
+   "tokens": {
+    "fill": "oshirase.color.white",
+    "strokeColor": "oshirase.color.border",
+    "borderRadiusTopLeft": "oshirase.radius.4",
+    "borderRadiusTopRight": "oshirase.radius.4",
+    "borderRadiusBottomRight": "oshirase.radius.4",
+    "borderRadiusBottomLeft": "oshirase.radius.4"
+   },
+   "instance": true,
+   "children": []
+  },
+  {
+   "id": "1352e19a-c6d6-801d-8009-2f9a7cd223d4",
+   "name": "お知らせ",
+   "type": "board",
+   "x": 0,
+   "y": 0,
+   "width": 1280.0000190734863,
+   "height": 800,
+   "radius": 0,
+   "corners": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hidden": false,
+   "opacity": 1,
+   "fills": [],
+   "strokes": [],
+   "shadows": [],
+   "tokens": {
+    "paddingTop": "oshirase.space.32",
+    "paddingLeft": "oshirase.space.80",
+    "paddingRight": "oshirase.space.80"
+   },
+   "instance": false,
+   "layout": "flex",
+   "children": [
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7cdee017",
+     "name": "背景",
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 1280.0000190734863,
+     "height": 800,
+     "radius": 0,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#f7f8fa",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "tokens": {
+      "fill": "oshirase.color.bg"
+     },
+     "instance": false
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7ce3c64d",
+     "name": "配置・見出し行",
+     "type": "board",
+     "x": 80,
+     "y": 32,
+     "width": 1119.9999809265137,
+     "height": 36.000001430511475,
+     "radius": 0,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [],
+     "strokes": [],
+     "shadows": [],
+     "tokens": {},
+     "instance": false,
+     "layout": "flex",
+     "children": [
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7ce7bcf8",
+       "name": "見出し",
+       "type": "text",
+       "x": 80,
+       "y": 34,
+       "width": 97,
+       "height": 31.99999988079071,
+       "radius": null,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#1f2933",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [],
+       "shadows": [],
+       "characters": "お知らせ",
+       "fontId": "gfont-noto-sans-jp",
+       "fontSize": "24",
+       "fontWeight": "700",
+       "lineHeight": "1.3333333333333333",
+       "tokens": {
+        "fill": "oshirase.color.text",
+        "fontSize": "oshirase.font.24"
+       },
+       "instance": false
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7cee4661",
+       "name": "新規作成ボタン",
+       "type": "board",
+       "x": 1111,
+       "y": 32,
+       "width": 88.99999990065862,
+       "height": 36.000001430511475,
+       "radius": 4,
+       "corners": [
+        4,
+        4,
+        4,
+        4
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#0b5fa5",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {
+        "paddingLeft": "oshirase.space.16",
+        "paddingRight": "oshirase.space.16",
+        "fill": "oshirase.color.primary",
+        "borderRadiusTopLeft": "oshirase.radius.4",
+        "borderRadiusTopRight": "oshirase.radius.4",
+        "borderRadiusBottomRight": "oshirase.radius.4",
+        "borderRadiusBottomLeft": "oshirase.radius.4"
+       },
+       "instance": true,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7cee4662",
+         "name": "ラベル",
+         "type": "text",
+         "x": 1126.9999980926514,
+         "y": 39.99999938011149,
+         "width": 56.99999809265137,
+         "height": 20.000000834465027,
+         "radius": null,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#ffffff",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "characters": "新規作成",
+         "fontId": "gfont-noto-sans-jp",
+         "fontSize": "14",
+         "fontWeight": "600",
+         "lineHeight": "1.4285714285714286",
+         "tokens": {
+          "fill": "oshirase.color.white",
+          "fontSize": "oshirase.font.14"
+         },
+         "instance": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7ceff18d",
+     "name": "検索欄のラベル",
+     "type": "text",
+     "x": 80,
+     "y": 92,
+     "width": 27.999999463558197,
+     "height": 18.000000067055225,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#3e4c59",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "検索",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "13",
+     "fontWeight": "600",
+     "lineHeight": "1.3846153846153846",
+     "tokens": {
+      "fill": "oshirase.color.label",
+      "fontSize": "oshirase.font.13",
+      "marginTop": "oshirase.space.24"
+     },
+     "instance": false
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7cf64da9",
+     "name": "検索欄",
+     "type": "board",
+     "x": 80,
+     "y": 116,
+     "width": 320.0000047683716,
+     "height": 36.000001430511475,
+     "radius": 4,
+     "corners": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#ffffff",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [
+      {
+       "strokeColor": "#cbd2d9",
+       "strokeOpacity": 1,
+       "strokeWidth": 1
+      }
+     ],
+     "shadows": [],
+     "tokens": {
+      "fill": "oshirase.color.white",
+      "strokeColor": "oshirase.color.border",
+      "borderRadiusTopLeft": "oshirase.radius.4",
+      "borderRadiusTopRight": "oshirase.radius.4",
+      "borderRadiusBottomRight": "oshirase.radius.4",
+      "borderRadiusBottomLeft": "oshirase.radius.4",
+      "marginTop": "oshirase.space.6"
+     },
+     "instance": true,
+     "children": []
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7cf872c1",
+     "name": "件数",
+     "type": "text",
+     "x": 80,
+     "y": 168,
+     "width": 29.000000059604645,
+     "height": 18.000000067055225,
+     "radius": null,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#52606d",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [],
+     "shadows": [],
+     "characters": "10件",
+     "fontId": "gfont-noto-sans-jp",
+     "fontSize": "13",
+     "fontWeight": "400",
+     "lineHeight": "1.3846153846153846",
+     "tokens": {
+      "fill": "oshirase.color.sub",
+      "fontSize": "oshirase.font.13",
+      "marginTop": "oshirase.space.16"
+     },
+     "instance": false
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7cfefa37",
+     "name": "表",
+     "type": "board",
+     "x": 80,
+     "y": 194,
+     "width": 1119.9999809265137,
+     "height": 480.0000190734863,
+     "radius": 0,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [
+      {
+       "fillColor": "#ffffff",
+       "fillOpacity": 1
+      }
+     ],
+     "strokes": [
+      {
+       "strokeColor": "#d9e2ec",
+       "strokeOpacity": 1,
+       "strokeWidth": 1
+      }
+     ],
+     "shadows": [],
+     "tokens": {
+      "fill": "oshirase.color.white",
+      "strokeColor": "oshirase.color.tableBorder",
+      "marginTop": "oshirase.space.8"
+     },
+     "instance": false,
+     "layout": "flex",
+     "children": [
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7d0395ee",
+       "name": "表の見出し行",
+       "type": "board",
+       "x": 80,
+       "y": 194,
+       "width": 1119.9999809265137,
+       "height": 40.00000059604645,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#eef2f6",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {
+        "fill": "oshirase.color.headerBg"
+       },
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d07205d",
+         "name": "配置・見出しセル（件名）",
+         "type": "board",
+         "x": 80,
+         "y": 194,
+         "width": 480.0000190734863,
+         "height": 40.00000059604645,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d0b4569",
+           "name": "見出し（件名）",
+           "type": "text",
+           "x": 96,
+           "y": 205,
+           "width": 27.999999463558197,
+           "height": 18.000000067055225,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#3e4c59",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "件名",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "13",
+           "fontWeight": "600",
+           "lineHeight": "1.3846153846153846",
+           "tokens": {
+            "fill": "oshirase.color.label",
+            "fontSize": "oshirase.font.13"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d113c38",
+         "name": "配置・見出しセル（状態）",
+         "type": "board",
+         "x": 560,
+         "y": 194,
+         "width": 160.0000023841858,
+         "height": 40.00000059604645,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d1479d1",
+           "name": "見出し（状態）",
+           "type": "text",
+           "x": 576,
+           "y": 205,
+           "width": 27.999999463558197,
+           "height": 18.000000067055225,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#3e4c59",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "状態",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "13",
+           "fontWeight": "600",
+           "lineHeight": "1.3846153846153846",
+           "tokens": {
+            "fill": "oshirase.color.label",
+            "fontSize": "oshirase.font.13"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d1a06d9",
+         "name": "配置・見出しセル（公開日）",
+         "type": "board",
+         "x": 720,
+         "y": 194,
+         "width": 200,
+         "height": 40.00000059604645,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d1dbe2e",
+           "name": "見出し（公開日）",
+           "type": "text",
+           "x": 736,
+           "y": 205,
+           "width": 40.999999046325684,
+           "height": 18.000000067055225,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#3e4c59",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "公開日",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "13",
+           "fontWeight": "600",
+           "lineHeight": "1.3846153846153846",
+           "tokens": {
+            "fill": "oshirase.color.label",
+            "fontSize": "oshirase.font.13"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d231d26",
+         "name": "配置・見出しセル（操作）",
+         "type": "board",
+         "x": 920,
+         "y": 194,
+         "width": 279.9999952316284,
+         "height": 40.00000059604645,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d26a3d6",
+           "name": "見出し（操作）",
+           "type": "text",
+           "x": 936,
+           "y": 205,
+           "width": 27.999999463558197,
+           "height": 18.000000067055225,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#3e4c59",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "操作",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "13",
+           "fontWeight": "600",
+           "lineHeight": "1.3846153846153846",
+           "tokens": {
+            "fill": "oshirase.color.label",
+            "fontSize": "oshirase.font.13"
+           },
+           "instance": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7d2b9c5d",
+       "name": "配置・1行目",
+       "type": "board",
+       "x": 80,
+       "y": 234,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d2e5667",
+         "name": "配置・1行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 234,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d3222eb",
+           "name": "1行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 246,
+           "width": 127,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "夏季休業のお知らせ",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d36f1f7",
+         "name": "配置・1行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 234,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d3a675c",
+           "name": "1行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 245,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d3a675d",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 247.9999996572733,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d3bc9b2",
+         "name": "配置・1行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 234,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d3f004f",
+           "name": "1行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 246,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-01",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d43c47f",
+         "name": "配置・1行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 234,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d48c3c0",
+           "name": "1行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 242,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d48c3c1",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 247,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d4ac88c",
+           "name": "1行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 242,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d4ac88d",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 247,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d4c90a4",
+         "name": "1行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 277,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7d4fb27e",
+       "name": "配置・2行目",
+       "type": "board",
+       "x": 80,
+       "y": 278,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d524aa5",
+         "name": "配置・2行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 278,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d5584ed",
+           "name": "2行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 290,
+           "width": 428,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "システムメンテナンスの予定について（7月の作業内容と影響範囲）",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d5a85b2",
+         "name": "配置・2行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 278,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d5e3ed5",
+           "name": "2行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 289,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d5e3ed6",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 291.9999996572733,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d5fdf24",
+         "name": "配置・2行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 278,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d632c7e",
+           "name": "2行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 290,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-02",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d67b59b",
+         "name": "配置・2行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 278,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d6c8ffc",
+           "name": "2行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 286,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d6c8ffd",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 291,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d6e4984",
+           "name": "2行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 286,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d6e4985",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 291,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d703346",
+         "name": "2行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 321,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7d7326ae",
+       "name": "配置・3行目",
+       "type": "board",
+       "x": 80,
+       "y": 321.9999694824219,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d75bf6b",
+         "name": "配置・3行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 321.9999694824219,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d796cde",
+           "name": "3行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 333.9999694824219,
+           "width": 169,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "新しい申請画面の利用開始",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d7dcd1a",
+         "name": "配置・3行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 321.9999694824219,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d80c9b3",
+           "name": "3行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 332.9999694824219,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d80c9b4",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 335.99996913969517,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d82f1f6",
+         "name": "配置・3行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 321.9999694824219,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d865c17",
+           "name": "3行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 333.9999694824219,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-03",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d8a946a",
+         "name": "配置・3行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 321.9999694824219,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d8f4a6f",
+           "name": "3行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 329.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d8f4a70",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 334.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d9109e3",
+           "name": "3行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 329.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7d9109e4",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 334.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d92a8fd",
+         "name": "3行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 364.9999694824219,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7d9577fa",
+       "name": "配置・4行目",
+       "type": "board",
+       "x": 80,
+       "y": 365.9999694824219,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7d983a6d",
+         "name": "配置・4行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 365.9999694824219,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7d9b7913",
+           "name": "4行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 377.9999694824219,
+           "width": 127,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "年末年始の窓口対応",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7da0259a",
+         "name": "配置・4行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 365.9999694824219,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7da37a04",
+           "name": "4行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 376.9999694824219,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#eef2f6",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.draftBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7da37a05",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 379.99996913969517,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#52606d",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "下書き",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.draftText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7da51a71",
+         "name": "配置・4行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 365.9999694824219,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7da82e30",
+           "name": "4行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 377.9999694824219,
+           "width": 29,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "未定",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dac5f8f",
+         "name": "配置・4行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 365.9999694824219,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7db135c1",
+           "name": "4行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 373.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7db135c2",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 378.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7db2e594",
+           "name": "4行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 373.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7db2e595",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 378.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7db45d34",
+         "name": "4行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 408.9999694824219,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7db7305e",
+       "name": "配置・5行目",
+       "type": "board",
+       "x": 80,
+       "y": 409.9999694824219,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7db99174",
+         "name": "配置・5行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 409.9999694824219,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dbd038a",
+           "name": "5行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 421.9999694824219,
+           "width": 99,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "利用規約の改定",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dc147eb",
+         "name": "配置・5行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 409.9999694824219,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dc53501",
+           "name": "5行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 420.9999694824219,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7dc53502",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 423.99996913969517,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dc6c367",
+         "name": "配置・5行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 409.9999694824219,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dc9e18a",
+           "name": "5行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 421.9999694824219,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-05",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dceb98b",
+         "name": "配置・5行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 409.9999694824219,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dd32bf6",
+           "name": "5行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 417.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7dd32bf7",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 422.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dd49077",
+           "name": "5行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 417.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7dd49078",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 422.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dd67dc0",
+         "name": "5行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 452.9999694824219,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7dd993c6",
+       "name": "配置・6行目",
+       "type": "board",
+       "x": 80,
+       "y": 453.9999694824219,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7ddbda64",
+         "name": "配置・6行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 453.9999694824219,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7ddef1c5",
+           "name": "6行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 465.9999694824219,
+           "width": 211,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "ログインできないときの確認手順",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7de41c89",
+         "name": "配置・6行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 453.9999694824219,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7de76a6e",
+           "name": "6行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 464.9999694824219,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7de76a6f",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 467.99996913969517,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7de8c6d9",
+         "name": "配置・6行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 453.9999694824219,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7dec0494",
+           "name": "6行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 465.9999694824219,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-06",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7df08bdc",
+         "name": "配置・6行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 453.9999694824219,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7df52682",
+           "name": "6行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 461.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7df52683",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 466.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7df6ad79",
+           "name": "6行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 461.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7df6ad7a",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 466.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7df87121",
+         "name": "6行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 496.9999694824219,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7dfb7f61",
+       "name": "配置・7行目",
+       "type": "board",
+       "x": 80,
+       "y": 497.9999694824219,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7dfdc28e",
+         "name": "配置・7行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 497.9999694824219,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e011c04",
+           "name": "7行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 509.9999694824219,
+           "width": 71,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "研修の案内",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e060f6f",
+         "name": "配置・7行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 497.9999694824219,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e0920f2",
+           "name": "7行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 508.9999694824219,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e0920f3",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 511.99996913969517,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e0ad441",
+         "name": "配置・7行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 497.9999694824219,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e0ded82",
+           "name": "7行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 509.9999694824219,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-07",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e125bda",
+         "name": "配置・7行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 497.9999694824219,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e177d7a",
+           "name": "7行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 505.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e177d7b",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 510.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e19087a",
+           "name": "7行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 505.9999694824219,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e19087b",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 510.9999694824219,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e1a8156",
+         "name": "7行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 540.9999694824219,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e1d6f40",
+       "name": "配置・8行目",
+       "type": "board",
+       "x": 80,
+       "y": 542,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e1f9f7a",
+         "name": "配置・8行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 542,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e228a96",
+           "name": "8行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 554,
+           "width": 127,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "新機能のテスト公開",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e271e94",
+         "name": "配置・8行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 542,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e2a26a6",
+           "name": "8行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 553,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#eef2f6",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.draftBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e2a26a7",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 555.9999996572733,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#52606d",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "下書き",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.draftText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e2c1638",
+         "name": "配置・8行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 542,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e2f5bd4",
+           "name": "8行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 554,
+           "width": 29,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "未定",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e339f9b",
+         "name": "配置・8行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 542,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e383362",
+           "name": "8行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 550,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e383363",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 555,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e3997d1",
+           "name": "8行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 550,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e3997d2",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 555,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e3b0edb",
+         "name": "8行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 585,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e3e1d42",
+       "name": "配置・9行目",
+       "type": "board",
+       "x": 80,
+       "y": 586,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e409916",
+         "name": "配置・9行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 586,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e43eff0",
+           "name": "9行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 598,
+           "width": 155,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "製品ロードマップの更新",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e481551",
+         "name": "配置・9行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 586,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e4b44a7",
+           "name": "9行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 597,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e4b44a8",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 599.9999996572733,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e4ce9d1",
+         "name": "配置・9行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 586,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e4ff003",
+           "name": "9行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 598,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-09",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e547cdf",
+         "name": "配置・9行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 586,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e58efeb",
+           "name": "9行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 594,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e58efec",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 599,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e5a6c1d",
+           "name": "9行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 594,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e5a6c1e",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 599,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e5c0d89",
+         "name": "9行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 629,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e5ed5b1",
+       "name": "配置・10行目",
+       "type": "board",
+       "x": 80,
+       "y": 630,
+       "width": 1119.9999809265137,
+       "height": 43.99999976158142,
+       "radius": 0,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [],
+       "strokes": [],
+       "shadows": [],
+       "tokens": {},
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e61222f",
+         "name": "配置・10行目の件名セル",
+         "type": "board",
+         "x": 80,
+         "y": 630,
+         "width": 480.0000190734863,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e642720",
+           "name": "10行目の件名",
+           "type": "text",
+           "x": 96,
+           "y": 642,
+           "width": 183,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "よくある質問を整理しました",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e696df9",
+         "name": "配置・10行目の状態セル",
+         "type": "board",
+         "x": 560,
+         "y": 630,
+         "width": 160.0000023841858,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e6ca512",
+           "name": "10行目の状態の札",
+           "type": "board",
+           "x": 576,
+           "y": 641,
+           "width": 57.999999727521526,
+           "height": 21.99999988079071,
+           "radius": 11,
+           "corners": [
+            11,
+            11,
+            11,
+            11
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#e3f4e8",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.10",
+            "paddingRight": "oshirase.space.10",
+            "fill": "oshirase.color.publicBg",
+            "borderRadiusTopLeft": "oshirase.radius.11",
+            "borderRadiusTopRight": "oshirase.radius.11",
+            "borderRadiusBottomRight": "oshirase.radius.11",
+            "borderRadiusBottomLeft": "oshirase.radius.11"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e6ca513",
+             "name": "ラベル",
+             "type": "text",
+             "x": 586,
+             "y": 643.9999996572733,
+             "width": 37.99999952316284,
+             "height": 16.000000715255737,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1b6e3a",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "公開中",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "12",
+             "fontWeight": "600",
+             "lineHeight": "1.3333333333333333",
+             "tokens": {
+              "fill": "oshirase.color.publicText",
+              "fontSize": "oshirase.font.12"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e6e6c3c",
+         "name": "配置・10行目の公開日セル",
+         "type": "board",
+         "x": 720,
+         "y": 630,
+         "width": 200,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e71d54f",
+           "name": "10行目の公開日",
+           "type": "text",
+           "x": 736,
+           "y": 642,
+           "width": 73,
+           "height": 20.000000834465027,
+           "radius": null,
+           "corners": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#1f2933",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [],
+           "shadows": [],
+           "characters": "2026-07-10",
+           "fontId": "gfont-noto-sans-jp",
+           "fontSize": "14",
+           "fontWeight": "400",
+           "lineHeight": "1.4285714285714286",
+           "tokens": {
+            "fill": "oshirase.color.text",
+            "fontSize": "oshirase.font.14"
+           },
+           "instance": false
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e776064",
+         "name": "配置・10行目の操作セル",
+         "type": "board",
+         "x": 920,
+         "y": 630,
+         "width": 279.9999952316284,
+         "height": 43.99999976158142,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "paddingLeft": "oshirase.space.16",
+          "columnGap": "oshirase.space.8",
+          "paddingRight": "oshirase.space.16"
+         },
+         "instance": false,
+         "layout": "flex",
+         "children": [
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e7be9b0",
+           "name": "10行目の編集ボタン",
+           "type": "board",
+           "x": 1072,
+           "y": 638,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#cbd2d9",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.border",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e7be9b1",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1084,
+             "y": 643,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#1f2933",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "編集",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.text",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          },
+          {
+           "id": "1352e19a-c6d6-801d-8009-2f9a7e7dae3e",
+           "name": "10行目の削除ボタン",
+           "type": "board",
+           "x": 1132,
+           "y": 638,
+           "width": 52.00000018732885,
+           "height": 28.00000011920929,
+           "radius": 4,
+           "corners": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "hidden": false,
+           "opacity": 1,
+           "fills": [
+            {
+             "fillColor": "#ffffff",
+             "fillOpacity": 1
+            }
+           ],
+           "strokes": [
+            {
+             "strokeColor": "#c81e1e",
+             "strokeOpacity": 1,
+             "strokeWidth": 1
+            }
+           ],
+           "shadows": [],
+           "tokens": {
+            "paddingLeft": "oshirase.space.12",
+            "paddingRight": "oshirase.space.12",
+            "fill": "oshirase.color.white",
+            "strokeColor": "oshirase.color.danger",
+            "borderRadiusTopLeft": "oshirase.radius.4",
+            "borderRadiusTopRight": "oshirase.radius.4",
+            "borderRadiusBottomRight": "oshirase.radius.4",
+            "borderRadiusBottomLeft": "oshirase.radius.4"
+           },
+           "instance": true,
+           "layout": "flex",
+           "children": [
+            {
+             "id": "1352e19a-c6d6-801d-8009-2f9a7e7dae3f",
+             "name": "ラベル",
+             "type": "text",
+             "x": 1144,
+             "y": 643,
+             "width": 27.999999523162842,
+             "height": 18,
+             "radius": null,
+             "corners": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "hidden": false,
+             "opacity": 1,
+             "fills": [
+              {
+               "fillColor": "#c81e1e",
+               "fillOpacity": 1
+              }
+             ],
+             "strokes": [],
+             "shadows": [],
+             "characters": "削除",
+             "fontId": "gfont-noto-sans-jp",
+             "fontSize": "13",
+             "fontWeight": "600",
+             "lineHeight": "1.3846153846153846",
+             "tokens": {
+              "fill": "oshirase.color.danger",
+              "fontSize": "oshirase.font.13"
+             },
+             "instance": true
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e7fb906",
+         "name": "10行目の下の線",
+         "type": "rectangle",
+         "x": 80,
+         "y": 673,
+         "width": 1119.9999809265137,
+         "height": 0.9999999776482582,
+         "radius": 0,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#e4e7eb",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "tokens": {
+          "fill": "oshirase.color.line"
+         },
+         "instance": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1352e19a-c6d6-801d-8009-2f9a7e82914c",
+     "name": "配置・ページ送り",
+     "type": "board",
+     "x": 80,
+     "y": 690.0000610351562,
+     "width": 1119.9999809265137,
+     "height": 31.999999284744263,
+     "radius": 0,
+     "corners": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "hidden": false,
+     "opacity": 1,
+     "fills": [],
+     "strokes": [],
+     "shadows": [],
+     "tokens": {
+      "columnGap": "oshirase.space.12",
+      "marginTop": "oshirase.space.16"
+     },
+     "instance": false,
+     "layout": "flex",
+     "children": [
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e86fc3e",
+       "name": "前へボタン",
+       "type": "board",
+       "x": 1045,
+       "y": 690.0000610351562,
+       "width": 51.99999809265137,
+       "height": 31.999999284744263,
+       "radius": 4,
+       "corners": [
+        4,
+        4,
+        4,
+        4
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#ffffff",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [
+        {
+         "strokeColor": "#cbd2d9",
+         "strokeOpacity": 1,
+         "strokeWidth": 1
+        }
+       ],
+       "shadows": [],
+       "tokens": {
+        "paddingLeft": "oshirase.space.12",
+        "paddingRight": "oshirase.space.12",
+        "fill": "oshirase.color.white",
+        "strokeColor": "oshirase.color.border",
+        "borderRadiusTopLeft": "oshirase.radius.4",
+        "borderRadiusTopRight": "oshirase.radius.4",
+        "borderRadiusBottomRight": "oshirase.radius.4",
+        "borderRadiusBottomLeft": "oshirase.radius.4"
+       },
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e8bacfc",
+         "name": "前への文字",
+         "type": "text",
+         "x": 1057,
+         "y": 697.0000610351562,
+         "width": 27.999999463558197,
+         "height": 18.000000067055225,
+         "radius": null,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#9aa5b1",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "characters": "前へ",
+         "fontId": "gfont-noto-sans-jp",
+         "fontSize": "13",
+         "fontWeight": "600",
+         "lineHeight": "1.3846153846153846",
+         "tokens": {
+          "fill": "oshirase.color.disabled",
+          "fontSize": "oshirase.font.13"
+         },
+         "instance": false
+        }
+       ]
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e91f6a9",
+       "name": "ページ表示",
+       "type": "text",
+       "x": 1109,
+       "y": 697.0000610351562,
+       "width": 27.000000655651093,
+       "height": 18.000000067055225,
+       "radius": null,
+       "corners": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#52606d",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [],
+       "shadows": [],
+       "characters": "1 / 3",
+       "fontId": "gfont-noto-sans-jp",
+       "fontSize": "13",
+       "fontWeight": "400",
+       "lineHeight": "1.3846153846153846",
+       "tokens": {
+        "fill": "oshirase.color.sub",
+        "fontSize": "oshirase.font.13"
+       },
+       "instance": false
+      },
+      {
+       "id": "1352e19a-c6d6-801d-8009-2f9a7e97105d",
+       "name": "次へボタン",
+       "type": "board",
+       "x": 1148,
+       "y": 690.0000610351562,
+       "width": 51.99999809265137,
+       "height": 31.999999284744263,
+       "radius": 4,
+       "corners": [
+        4,
+        4,
+        4,
+        4
+       ],
+       "hidden": false,
+       "opacity": 1,
+       "fills": [
+        {
+         "fillColor": "#ffffff",
+         "fillOpacity": 1
+        }
+       ],
+       "strokes": [
+        {
+         "strokeColor": "#cbd2d9",
+         "strokeOpacity": 1,
+         "strokeWidth": 1
+        }
+       ],
+       "shadows": [],
+       "tokens": {
+        "paddingLeft": "oshirase.space.12",
+        "paddingRight": "oshirase.space.12",
+        "fill": "oshirase.color.white",
+        "strokeColor": "oshirase.color.border",
+        "borderRadiusTopLeft": "oshirase.radius.4",
+        "borderRadiusTopRight": "oshirase.radius.4",
+        "borderRadiusBottomRight": "oshirase.radius.4",
+        "borderRadiusBottomLeft": "oshirase.radius.4"
+       },
+       "instance": false,
+       "layout": "flex",
+       "children": [
+        {
+         "id": "1352e19a-c6d6-801d-8009-2f9a7e9bc36c",
+         "name": "次への文字",
+         "type": "text",
+         "x": 1160,
+         "y": 697.0000610351562,
+         "width": 27.999999463558197,
+         "height": 18.000000067055225,
+         "radius": null,
+         "corners": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "hidden": false,
+         "opacity": 1,
+         "fills": [
+          {
+           "fillColor": "#1f2933",
+           "fillOpacity": 1
+          }
+         ],
+         "strokes": [],
+         "shadows": [],
+         "characters": "次へ",
+         "fontId": "gfont-noto-sans-jp",
+         "fontSize": "13",
+         "fontWeight": "600",
+         "lineHeight": "1.3846153846153846",
+         "tokens": {
+          "fill": "oshirase.color.text",
+          "fontSize": "oshirase.font.13"
+         },
+         "instance": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
