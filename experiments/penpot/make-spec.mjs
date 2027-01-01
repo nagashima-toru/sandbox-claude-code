@@ -30,7 +30,7 @@ parts.push(text({id: 'search-label', name: '検索欄のラベル', x: 80, y: 92
 parts.push(box({id: 'search-input', name: '検索欄', x: 80, y: 116, width: 320, height: 36, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, radius: 4}));
 
 // Count line.
-parts.push(text({id: 'count', name: '件数', x: 80, y: 168, content: `${NOTICES.length}件`, size: 13, lineHeight: 18, color: '#52606D'}));
+parts.push(text({id: 'count', name: '件数', x: 80, y: 168, content: `${NOTICES.length}件`, size: 13, weight: 400, lineHeight: 18, color: '#52606D'}));
 
 // Table: 1120 wide, header 40, ten rows of 44.
 const TABLE = {x: 80, y: 194, width: 1120, height: 40 + 44 * 10};
@@ -51,10 +51,10 @@ NOTICES.forEach((n, i) => {
   const top = 234 + 44 * i;
   const row = i + 1;
   parts.push(box({id: `row-${row}-line`, name: `${row}行目の下の線`, x: 80, y: top + 43, width: 1120, height: 1, fill: '#E4E7EB'}));
-  parts.push(text({id: `row-${row}-title`, name: `${row}行目の件名`, x: 96, y: top + 12, content: n.title, size: 14, lineHeight: 20, color: '#1F2933'}));
+  parts.push(text({id: `row-${row}-title`, name: `${row}行目の件名`, x: 96, y: top + 12, content: n.title, size: 14, weight: 400, lineHeight: 20, color: '#1F2933'}));
   const badge = n.status === '公開中' ? {fill: '#E3F4E8', color: '#1B6E3A'} : {fill: '#EEF2F6', color: '#52606D'};
   parts.push(box({id: `row-${row}-status`, name: `${row}行目の状態の札`, x: 576, y: top + 11, height: 22, radius: 11, fill: badge.fill, text: {fontId: FONT.fontId, content: n.status, size: 12, weight: 600, color: badge.color}}));
-  parts.push(text({id: `row-${row}-date`, name: `${row}行目の公開日`, x: 736, y: top + 12, content: n.date, size: 14, lineHeight: 20, color: '#1F2933'}));
+  parts.push(text({id: `row-${row}-date`, name: `${row}行目の公開日`, x: 736, y: top + 12, content: n.date, size: 14, weight: 400, lineHeight: 20, color: '#1F2933'}));
   parts.push(box({id: `row-${row}-edit`, name: `${row}行目の編集ボタン`, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '編集', size: 13, weight: 600, color: '#1F2933'}}));
   parts.push(box({id: `row-${row}-delete`, name: `${row}行目の削除ボタン`, right: 1184, y: top + 8, height: 28, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#C81E1E'}, text: {fontId: FONT.fontId, content: '削除', size: 13, weight: 600, color: '#C81E1E'}}));
 });
@@ -62,7 +62,7 @@ NOTICES.forEach((n, i) => {
 // Pager under the table, right-aligned to 1200. First page: 前へ is grey.
 const PAGER_Y = TABLE.y + TABLE.height + 16;
 parts.push(box({id: 'pager-next', name: '次へボタン', right: 1200, y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '次へ', size: 13, weight: 600, color: '#1F2933'}}));
-parts.push(text({id: 'pager-info', name: 'ページ表示', y: PAGER_Y + 7, content: '1 / 3', size: 13, lineHeight: 18, color: '#52606D'}));
+parts.push(text({id: 'pager-info', name: 'ページ表示', y: PAGER_Y + 7, content: '1 / 3', size: 13, weight: 400, lineHeight: 18, color: '#52606D'}));
 parts.push(box({id: 'pager-prev', name: '前へボタン', y: PAGER_Y, height: 32, radius: 4, fill: '#FFFFFF', stroke: {width: 1, color: '#CBD2D9'}, text: {fontId: FONT.fontId, content: '前へ', size: 13, weight: 600, color: '#9AA5B1'}}));
 
 const spec = {

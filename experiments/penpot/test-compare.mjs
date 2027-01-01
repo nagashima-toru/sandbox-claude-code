@@ -120,5 +120,28 @@ check('identical copy', compare(spec, base()), []);
   check('badge font id changed (one difference)', compare(spec, d), ['1行目の状態の札/fontId/value']);
 }
 
+// Parts whose weight the prompt gives as 400 (count, titles, dates, pager info): bold is one difference.
+for (const name of ['件数', '1行目の件名', '10行目の公開日', 'ページ表示']) {
+  const d = base();
+  find(d, name).weight = 700;
+  check(`${name} made bold (one difference)`, compare(spec, d), [`${name}/weight/value`]);
+}
+// Mixed per-corner radii or per-side border widths arrive as strings and must not pass.
+{
+  const d = base();
+  find(d, '検索欄').radius = '4/4/0/0';
+  check('mixed radius (one difference)', compare(spec, d), ['検索欄/radius/size']);
+}
+{
+  const d = base();
+  find(d, '見出し').radius = '4/4/0/0';
+  check('mixed radius the spec does not give (one difference)', compare(spec, d), ['見出し/radius/extra']);
+}
+{
+  const d = base();
+  find(d, '新規作成ボタン').stroke_width = '0/0/1/0';
+  check('one-side border the spec does not give (one difference)', compare(spec, d), ['新規作成ボタン/stroke_width/extra']);
+}
+
 console.log(failed === 0 ? 'ALL PASS' : `${failed} FAILED`);
 process.exit(failed === 0 ? 0 : 1);

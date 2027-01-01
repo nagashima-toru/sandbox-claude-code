@@ -69,7 +69,8 @@ export function compare(spec, drawnParts) {
         if (Math.abs(actual - expected) > tol.positionPx) diffs.push({id: part.name, field, expected, actual, reason: 'position'});
       } else if (SIZE.has(field)) {
         const exact = EXACT.has(field) || expected <= 2;
-        if (Math.abs(actual - expected) > (exact ? 0 : tol.sizePx)) diffs.push({id: part.name, field, expected, actual, reason: 'size'});
+        // Mixed corners or sides arrive as a string such as '4/4/0/0', which never matches.
+        if (typeof actual !== 'number' || Math.abs(actual - expected) > (exact ? 0 : tol.sizePx)) diffs.push({id: part.name, field, expected, actual, reason: 'size'});
       } else if (COLOR.has(field)) {
         const a = rgb(actual);
         const e = rgb(expected);
@@ -82,10 +83,10 @@ export function compare(spec, drawnParts) {
         diffs.push({id: part.name, field, expected, actual, reason: 'value'});
       }
     }
-    if (part.stroke === undefined && (got.stroke_width ?? 0) > 0) {
+    if (part.stroke === undefined && (got.stroke_width ?? 0) !== 0) {
       diffs.push({id: part.name, field: 'stroke_width', expected: 'なし', actual: got.stroke_width, reason: 'extra'});
     }
-    if (part.radius === undefined && (got.radius ?? 0) > 0) {
+    if (part.radius === undefined && (got.radius ?? 0) !== 0) {
       diffs.push({id: part.name, field: 'radius', expected: 'なし', actual: got.radius, reason: 'extra'});
     }
     if (part.shadow === undefined && hasShadow(got.shadow)) {
