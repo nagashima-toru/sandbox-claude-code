@@ -1,0 +1,4544 @@
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  min-width: 100%;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.text-node { background-clip: text !important; -webkit-background-clip: text !important; }
+
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  min-width: 100%;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.text-node { background-clip: text !important; -webkit-background-clip: text !important; }
+
+/* お知らせ */
+.2f9a7cd223d4 {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 80px;
+  padding-inline-end: 80px;
+  padding-block-start: 32px;
+  z-index: 0;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex-grow: 1;
+}
+
+/* 配置・ページ送り */
+.2f9a7e82914c {
+  position: relative;
+  width: 1120px;
+  height: 32px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  margin-block-start: 16px;
+}
+
+/* 表 */
+.2f9a7cfefa37 {
+  position: relative;
+  width: 1120px;
+  height: 480px;
+  background: #ffffffFF;
+  border: 1px solid #d9e2ecFF;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+  margin-block-start: 8px;
+}
+
+/* 件数 */
+.2f9a7cf872c1 {
+  height: 18px;
+  flex-shrink: 0;
+  margin-block-start: 16px;
+}
+.2f9a7cf872c1 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7cf872c1 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7cf872c1 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7cf872c1 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(82, 96, 109, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(82, 96, 109, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 検索欄 */
+.2f9a7cf64da9 {
+  position: relative;
+  width: 320px;
+  height: 36px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+  margin-block-start: 6px;
+}
+
+/* 検索欄のラベル */
+.2f9a7ceff18d {
+  height: 18px;
+  flex-shrink: 0;
+  margin-block-start: 24px;
+}
+.2f9a7ceff18d .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7ceff18d .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7ceff18d .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7ceff18d .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(62, 76, 89, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(62, 76, 89, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 配置・見出し行 */
+.2f9a7ce3c64d {
+  position: relative;
+  width: 1120px;
+  height: 36px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: space-between;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 背景 */
+.2f9a7cdee017 {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 1280px;
+  height: 800px;
+  background: #f7f8faFF;
+  flex-shrink: 0;
+}
+
+/* 次へボタン */
+.2f9a7e97105d {
+  position: relative;
+  width: auto;
+  height: 32px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ページ表示 */
+.2f9a7e91f6a9 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e91f6a9 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e91f6a9 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e91f6a9 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e91f6a9 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(82, 96, 109, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(82, 96, 109, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 前へボタン */
+.2f9a7e86fc3e {
+  position: relative;
+  width: auto;
+  height: 32px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 次への文字 */
+.2f9a7e9bc36c {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e9bc36c .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e9bc36c .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e9bc36c .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e9bc36c .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 前への文字 */
+.2f9a7e8bacfc {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e8bacfc .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e8bacfc .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e8bacfc .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e8bacfc .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(154, 165, 177, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(154, 165, 177, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 配置・10行目 */
+.c-10-2f9a7e5ed5b1 {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・9行目 */
+.c-9-2f9a7e3e1d42 {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・8行目 */
+.c-8-2f9a7e1d6f40 {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・7行目 */
+.c-7-2f9a7dfb7f61 {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・6行目 */
+.c-6-2f9a7dd993c6 {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・5行目 */
+.c-5-2f9a7db7305e {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・4行目 */
+.c-4-2f9a7d9577fa {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・3行目 */
+.c-3-2f9a7d7326ae {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・2行目 */
+.c-2-2f9a7d4fb27e {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・1行目 */
+.c-1-2f9a7d2b9c5d {
+  position: relative;
+  width: 1120px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 表の見出し行 */
+.2f9a7d0395ee {
+  position: relative;
+  width: 1120px;
+  height: 40px;
+  background: #eef2f6FF;
+  overflow: hidden;
+  display: flex;
+  align-items: start;
+  align-content: stretch;
+  justify-content: start;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 10行目の下の線 */
+.c-10-2f9a7e7fb906 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・10行目の操作セル */
+.c-10-2f9a7e776064 {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・10行目の公開日セル */
+.c-10-2f9a7e6e6c3c {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・10行目の状態セル */
+.c-10-2f9a7e696df9 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・10行目の件名セル */
+.c-10-2f9a7e61222f {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 10行目の削除ボタン */
+.c-10-2f9a7e7dae3e {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 10行目の編集ボタン */
+.c-10-2f9a7e7be9b0 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7e7dae3f {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e7dae3f .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e7dae3f .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e7dae3f .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e7dae3f .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7e7be9b1 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e7be9b1 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e7be9b1 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e7be9b1 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e7be9b1 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 10行目の公開日 */
+.c-10-2f9a7e71d54f {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-10-2f9a7e71d54f .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-10-2f9a7e71d54f .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-10-2f9a7e71d54f .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-10-2f9a7e71d54f .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 10行目の状態の札 */
+.c-10-2f9a7e6ca512 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7e6ca513 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7e6ca513 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e6ca513 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e6ca513 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e6ca513 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 10行目の件名 */
+.c-10-2f9a7e642720 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-10-2f9a7e642720 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-10-2f9a7e642720 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-10-2f9a7e642720 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-10-2f9a7e642720 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 9行目の下の線 */
+.c-9-2f9a7e5c0d89 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・9行目の操作セル */
+.c-9-2f9a7e547cdf {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・9行目の公開日セル */
+.c-9-2f9a7e4ce9d1 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・9行目の状態セル */
+.c-9-2f9a7e481551 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・9行目の件名セル */
+.c-9-2f9a7e409916 {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 9行目の削除ボタン */
+.c-9-2f9a7e5a6c1d {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 9行目の編集ボタン */
+.c-9-2f9a7e58efeb {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7e5a6c1e {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e5a6c1e .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e5a6c1e .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e5a6c1e .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e5a6c1e .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7e58efec {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e58efec .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e58efec .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e58efec .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e58efec .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 9行目の公開日 */
+.c-9-2f9a7e4ff003 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-9-2f9a7e4ff003 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-9-2f9a7e4ff003 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-9-2f9a7e4ff003 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-9-2f9a7e4ff003 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 9行目の状態の札 */
+.c-9-2f9a7e4b44a7 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7e4b44a8 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7e4b44a8 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e4b44a8 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e4b44a8 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e4b44a8 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 9行目の件名 */
+.c-9-2f9a7e43eff0 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-9-2f9a7e43eff0 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-9-2f9a7e43eff0 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-9-2f9a7e43eff0 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-9-2f9a7e43eff0 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 8行目の下の線 */
+.c-8-2f9a7e3b0edb {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・8行目の操作セル */
+.c-8-2f9a7e339f9b {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・8行目の公開日セル */
+.c-8-2f9a7e2c1638 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・8行目の状態セル */
+.c-8-2f9a7e271e94 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・8行目の件名セル */
+.c-8-2f9a7e1f9f7a {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 8行目の削除ボタン */
+.c-8-2f9a7e3997d1 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 8行目の編集ボタン */
+.c-8-2f9a7e383362 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7e3997d2 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e3997d2 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e3997d2 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e3997d2 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e3997d2 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7e383363 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e383363 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e383363 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e383363 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e383363 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 8行目の公開日 */
+.c-8-2f9a7e2f5bd4 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-8-2f9a7e2f5bd4 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-8-2f9a7e2f5bd4 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-8-2f9a7e2f5bd4 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-8-2f9a7e2f5bd4 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 8行目の状態の札 */
+.c-8-2f9a7e2a26a6 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #eef2f6FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7e2a26a7 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7e2a26a7 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e2a26a7 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e2a26a7 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e2a26a7 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(82, 96, 109, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(82, 96, 109, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 8行目の件名 */
+.c-8-2f9a7e228a96 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-8-2f9a7e228a96 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-8-2f9a7e228a96 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-8-2f9a7e228a96 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-8-2f9a7e228a96 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 7行目の下の線 */
+.c-7-2f9a7e1a8156 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・7行目の操作セル */
+.c-7-2f9a7e125bda {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・7行目の公開日セル */
+.c-7-2f9a7e0ad441 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・7行目の状態セル */
+.c-7-2f9a7e060f6f {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・7行目の件名セル */
+.c-7-2f9a7dfdc28e {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 7行目の削除ボタン */
+.c-7-2f9a7e19087a {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 7行目の編集ボタン */
+.c-7-2f9a7e177d7a {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7e19087b {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e19087b .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e19087b .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e19087b .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e19087b .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7e177d7b {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7e177d7b .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e177d7b .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e177d7b .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e177d7b .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 7行目の公開日 */
+.c-7-2f9a7e0ded82 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-7-2f9a7e0ded82 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-7-2f9a7e0ded82 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-7-2f9a7e0ded82 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-7-2f9a7e0ded82 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 7行目の状態の札 */
+.c-7-2f9a7e0920f2 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7e0920f3 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7e0920f3 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7e0920f3 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7e0920f3 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7e0920f3 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 7行目の件名 */
+.c-7-2f9a7e011c04 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-7-2f9a7e011c04 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-7-2f9a7e011c04 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-7-2f9a7e011c04 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-7-2f9a7e011c04 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 6行目の下の線 */
+.c-6-2f9a7df87121 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・6行目の操作セル */
+.c-6-2f9a7df08bdc {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・6行目の公開日セル */
+.c-6-2f9a7de8c6d9 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・6行目の状態セル */
+.c-6-2f9a7de41c89 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・6行目の件名セル */
+.c-6-2f9a7ddbda64 {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 6行目の削除ボタン */
+.c-6-2f9a7df6ad79 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 6行目の編集ボタン */
+.c-6-2f9a7df52682 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7df6ad7a {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7df6ad7a .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7df6ad7a .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7df6ad7a .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7df6ad7a .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7df52683 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7df52683 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7df52683 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7df52683 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7df52683 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 6行目の公開日 */
+.c-6-2f9a7dec0494 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-6-2f9a7dec0494 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-6-2f9a7dec0494 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-6-2f9a7dec0494 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-6-2f9a7dec0494 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 6行目の状態の札 */
+.c-6-2f9a7de76a6e {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7de76a6f {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7de76a6f .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7de76a6f .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7de76a6f .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7de76a6f .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 6行目の件名 */
+.c-6-2f9a7ddef1c5 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-6-2f9a7ddef1c5 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-6-2f9a7ddef1c5 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-6-2f9a7ddef1c5 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-6-2f9a7ddef1c5 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 5行目の下の線 */
+.c-5-2f9a7dd67dc0 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・5行目の操作セル */
+.c-5-2f9a7dceb98b {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・5行目の公開日セル */
+.c-5-2f9a7dc6c367 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・5行目の状態セル */
+.c-5-2f9a7dc147eb {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・5行目の件名セル */
+.c-5-2f9a7db99174 {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 5行目の削除ボタン */
+.c-5-2f9a7dd49077 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 5行目の編集ボタン */
+.c-5-2f9a7dd32bf6 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7dd49078 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7dd49078 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7dd49078 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7dd49078 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7dd49078 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7dd32bf7 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7dd32bf7 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7dd32bf7 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7dd32bf7 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7dd32bf7 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 5行目の公開日 */
+.c-5-2f9a7dc9e18a {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-5-2f9a7dc9e18a .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-5-2f9a7dc9e18a .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-5-2f9a7dc9e18a .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-5-2f9a7dc9e18a .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 5行目の状態の札 */
+.c-5-2f9a7dc53501 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7dc53502 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7dc53502 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7dc53502 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7dc53502 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7dc53502 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 5行目の件名 */
+.c-5-2f9a7dbd038a {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-5-2f9a7dbd038a .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-5-2f9a7dbd038a .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-5-2f9a7dbd038a .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-5-2f9a7dbd038a .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 4行目の下の線 */
+.c-4-2f9a7db45d34 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・4行目の操作セル */
+.c-4-2f9a7dac5f8f {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・4行目の公開日セル */
+.c-4-2f9a7da51a71 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・4行目の状態セル */
+.c-4-2f9a7da0259a {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・4行目の件名セル */
+.c-4-2f9a7d983a6d {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 4行目の削除ボタン */
+.c-4-2f9a7db2e594 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 4行目の編集ボタン */
+.c-4-2f9a7db135c1 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7db2e595 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7db2e595 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7db2e595 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7db2e595 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7db2e595 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7db135c2 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7db135c2 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7db135c2 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7db135c2 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7db135c2 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 4行目の公開日 */
+.c-4-2f9a7da82e30 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-4-2f9a7da82e30 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-4-2f9a7da82e30 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-4-2f9a7da82e30 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-4-2f9a7da82e30 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 4行目の状態の札 */
+.c-4-2f9a7da37a04 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #eef2f6FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7da37a05 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7da37a05 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7da37a05 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7da37a05 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7da37a05 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(82, 96, 109, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(82, 96, 109, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 4行目の件名 */
+.c-4-2f9a7d9b7913 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-4-2f9a7d9b7913 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-4-2f9a7d9b7913 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-4-2f9a7d9b7913 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-4-2f9a7d9b7913 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 3行目の下の線 */
+.c-3-2f9a7d92a8fd {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・3行目の操作セル */
+.c-3-2f9a7d8a946a {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・3行目の公開日セル */
+.c-3-2f9a7d82f1f6 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・3行目の状態セル */
+.c-3-2f9a7d7dcd1a {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・3行目の件名セル */
+.c-3-2f9a7d75bf6b {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 3行目の削除ボタン */
+.c-3-2f9a7d9109e3 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 3行目の編集ボタン */
+.c-3-2f9a7d8f4a6f {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7d9109e4 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d9109e4 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d9109e4 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d9109e4 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d9109e4 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7d8f4a70 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d8f4a70 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d8f4a70 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d8f4a70 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d8f4a70 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 3行目の公開日 */
+.c-3-2f9a7d865c17 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-3-2f9a7d865c17 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-3-2f9a7d865c17 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-3-2f9a7d865c17 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-3-2f9a7d865c17 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 3行目の状態の札 */
+.c-3-2f9a7d80c9b3 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7d80c9b4 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7d80c9b4 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d80c9b4 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d80c9b4 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d80c9b4 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 3行目の件名 */
+.c-3-2f9a7d796cde {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-3-2f9a7d796cde .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-3-2f9a7d796cde .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-3-2f9a7d796cde .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-3-2f9a7d796cde .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 2行目の下の線 */
+.c-2-2f9a7d703346 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・2行目の操作セル */
+.c-2-2f9a7d67b59b {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・2行目の公開日セル */
+.c-2-2f9a7d5fdf24 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・2行目の状態セル */
+.c-2-2f9a7d5a85b2 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・2行目の件名セル */
+.c-2-2f9a7d524aa5 {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 2行目の削除ボタン */
+.c-2-2f9a7d6e4984 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 2行目の編集ボタン */
+.c-2-2f9a7d6c8ffc {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7d6e4985 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d6e4985 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d6e4985 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d6e4985 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d6e4985 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7d6c8ffd {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d6c8ffd .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d6c8ffd .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d6c8ffd .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d6c8ffd .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 2行目の公開日 */
+.c-2-2f9a7d632c7e {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-2-2f9a7d632c7e .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-2-2f9a7d632c7e .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-2-2f9a7d632c7e .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-2-2f9a7d632c7e .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 2行目の状態の札 */
+.c-2-2f9a7d5e3ed5 {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7d5e3ed6 {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7d5e3ed6 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d5e3ed6 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d5e3ed6 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d5e3ed6 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 2行目の件名 */
+.c-2-2f9a7d5584ed {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-2-2f9a7d5584ed .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-2-2f9a7d5584ed .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-2-2f9a7d5584ed .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-2-2f9a7d5584ed .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 1行目の下の線 */
+.c-1-2f9a7d4c90a4 {
+  position: absolute;
+  left: 0px;
+  top: 43px;
+  width: 1120px;
+  height: 1px;
+  background: #e4e7ebFF;
+  flex-shrink: 0;
+}
+
+/* 配置・1行目の操作セル */
+.c-1-2f9a7d43c47f {
+  position: relative;
+  width: 280px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: end;
+  column-gap: 8px;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・1行目の公開日セル */
+.c-1-2f9a7d3bc9b2 {
+  position: relative;
+  width: 200px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・1行目の状態セル */
+.c-1-2f9a7d36f1f7 {
+  position: relative;
+  width: 160px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・1行目の件名セル */
+.c-1-2f9a7d2e5667 {
+  position: relative;
+  width: 480px;
+  height: 44px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 1行目の削除ボタン */
+.c-1-2f9a7d4ac88c {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #c81e1eFF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* 1行目の編集ボタン */
+.c-1-2f9a7d48c3c0 {
+  position: relative;
+  width: auto;
+  height: 28px;
+  background: #ffffffFF;
+  border: 1px solid #cbd2d9FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 12px;
+  padding-inline-end: 12px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 52px;
+  min-inline-size: 52px;
+}
+
+/* ラベル */
+.2f9a7d4ac88d {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d4ac88d .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d4ac88d .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d4ac88d .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d4ac88d .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(200, 30, 30, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(200, 30, 30, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ラベル */
+.2f9a7d48c3c1 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d48c3c1 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d48c3c1 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d48c3c1 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d48c3c1 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 1行目の公開日 */
+.c-1-2f9a7d3f004f {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-1-2f9a7d3f004f .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-1-2f9a7d3f004f .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-1-2f9a7d3f004f .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-1-2f9a7d3f004f .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 1行目の状態の札 */
+.c-1-2f9a7d3a675c {
+  position: relative;
+  width: auto;
+  height: 22px;
+  background: #e3f4e8FF;
+  border-start-start-radius: 11px;
+  border-start-end-radius: 11px;
+  border-end-start-radius: 11px;
+  border-end-end-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 10px;
+  padding-inline-end: 10px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 58px;
+  min-inline-size: 58px;
+}
+
+/* ラベル */
+.2f9a7d3a675d {
+  height: 16px;
+  flex-shrink: 0;
+}
+.2f9a7d3a675d .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d3a675d .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d3a675d .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d3a675d .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(27, 110, 58, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 12px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(27, 110, 58, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 1行目の件名 */
+.c-1-2f9a7d3222eb {
+  height: 20px;
+  flex-shrink: 0;
+}
+.c-1-2f9a7d3222eb .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.c-1-2f9a7d3222eb .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.c-1-2f9a7d3222eb .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.c-1-2f9a7d3222eb .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400;
+}
+
+/* 配置・見出しセル（操作） */
+.2f9a7d231d26 {
+  position: relative;
+  width: 280px;
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・見出しセル（公開日） */
+.2f9a7d1a06d9 {
+  position: relative;
+  width: 200px;
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・見出しセル（状態） */
+.2f9a7d113c38 {
+  position: relative;
+  width: 160px;
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 配置・見出しセル（件名） */
+.2f9a7d07205d {
+  position: relative;
+  width: 480px;
+  height: 40px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: start;
+  padding-inline-start: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  flex-shrink: 0;
+}
+
+/* 見出し（操作） */
+.2f9a7d26a3d6 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d26a3d6 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d26a3d6 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d26a3d6 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d26a3d6 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(62, 76, 89, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(62, 76, 89, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 見出し（公開日） */
+.2f9a7d1dbe2e {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d1dbe2e .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d1dbe2e .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d1dbe2e .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d1dbe2e .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(62, 76, 89, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(62, 76, 89, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 見出し（状態） */
+.2f9a7d1479d1 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d1479d1 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d1479d1 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d1479d1 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d1479d1 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(62, 76, 89, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(62, 76, 89, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 見出し（件名） */
+.2f9a7d0b4569 {
+  height: 18px;
+  flex-shrink: 0;
+}
+.2f9a7d0b4569 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7d0b4569 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7d0b4569 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3846153846153846;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7d0b4569 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(62, 76, 89, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 13px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(62, 76, 89, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* 新規作成ボタン */
+.2f9a7cee4661 {
+  position: relative;
+  width: auto;
+  height: 36px;
+  background: #0b5fa5FF;
+  border-start-start-radius: 4px;
+  border-start-end-radius: 4px;
+  border-end-start-radius: 4px;
+  border-end-end-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  align-content: stretch;
+  justify-content: center;
+  padding-inline-start: 16px;
+  padding-inline-end: 16px;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  min-width: 89px;
+  min-inline-size: 89px;
+}
+
+/* 見出し */
+.2f9a7ce7bcf8 {
+  height: 32px;
+  flex-shrink: 0;
+}
+.2f9a7ce7bcf8 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7ce7bcf8 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7ce7bcf8 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.3333333333333333;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7ce7bcf8 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(31, 41, 51, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 24px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(31, 41, 51, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 700;
+}
+
+/* ラベル */
+.2f9a7cee4662 {
+  height: 20px;
+  flex-shrink: 0;
+}
+.2f9a7cee4662 .root-0 {
+  
+  
+  display: flex;
+  white-space: break-spaces;
+  align-items: flex-start;
+}
+.2f9a7cee4662 .root-0-paragraph-set-0 {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: inherit;
+  
+  margin-right: 1px;
+  vertical-align: top;
+}
+.2f9a7cee4662 .root-0-paragraph-set-0-paragraph-0 {
+  font-size: 0;
+  line-height: 1.4285714285714286;
+  margin: 0;
+  text-align: left;
+}
+.2f9a7cee4662 .root-0-paragraph-set-0-paragraph-0-text-0 {
+  color: rgba(255, 255, 255, 1);
+  text-transform: none;
+  
+  line-break: auto;
+  overflow-wrap: initial;
+  white-space: pre;
+  font-size: 14px;
+  text-rendering: geometricPrecision;
+  caret-color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  letter-spacing: 0px;
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 600;
+}

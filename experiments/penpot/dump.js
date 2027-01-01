@@ -2,6 +2,7 @@
 // read-penpot.mjs replaces __PAGE__ with the page name.
 const page = penpotUtils.getPageByName('__PAGE__');
 const dump = (s) => ({
+  id: s.id,
   name: s.name,
   type: s.type,
   x: s.x,

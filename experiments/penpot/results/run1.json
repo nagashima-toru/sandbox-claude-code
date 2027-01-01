@@ -1,0 +1,23 @@
+{
+ "summary": {
+  "parts": 75,
+  "drawnParts": 75,
+  "missingParts": 0,
+  "extraParts": 0,
+  "valueDifferences": 0
+ },
+ "artboard": {
+  "width": 1280,
+  "height": 800
+ },
+ "hidden": [],
+ "outside": [
+  "新規作成ボタン",
+  "編集ボタン",
+  "削除ボタン",
+  "状態の札（公開中）",
+  "状態の札（下書き）",
+  "検索欄"
+ ],
+ "diffs": []
+}

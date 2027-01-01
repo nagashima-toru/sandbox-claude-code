@@ -1,0 +1,3801 @@
+{
+ "chromium": "161.0.8219.4",
+ "penpotArtboard": {
+  "width": 1280,
+  "height": 800
+ },
+ "as-is": {
+  "parts": 75,
+  "missingParts": 0,
+  "extraElements": 576,
+  "coveredParts": 4,
+  "covered": [
+   "検索欄",
+   "前へボタン",
+   "ページ表示",
+   "次へボタン"
+  ],
+  "differences": 479,
+  "byField": {
+   "width": 52,
+   "height": 15,
+   "right": 75,
+   "fill": 7,
+   "x": 74,
+   "y": 74,
+   "size": 41,
+   "weight": 39,
+   "lineHeight": 8,
+   "fontId": 41,
+   "color": 41,
+   "radius": 4,
+   "stroke_width": 4,
+   "stroke": 4
+  },
+  "artboard": {
+   "width": 1120,
+   "height": 912
+  },
+  "fonts": [
+   {
+    "family": "Hiragino Kaku Gothic ProN",
+    "webFont": false
+   }
+  ],
+  "diffs": [
+   {
+    "id": "背景",
+    "field": "width",
+    "expected": 1280,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "背景",
+    "field": "height",
+    "expected": 800,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "背景",
+    "field": "right",
+    "expected": 1280,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "背景",
+    "field": "fill",
+    "expected": "#F7F8FA",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "見出し",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "見出し",
+    "field": "y",
+    "expected": 34,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "見出し",
+    "field": "width",
+    "expected": 97,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "見出し",
+    "field": "height",
+    "expected": 32,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "見出し",
+    "field": "right",
+    "expected": 177,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "見出し",
+    "field": "size",
+    "expected": 24,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "見出し",
+    "field": "weight",
+    "expected": 700,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "見出し",
+    "field": "lineHeight",
+    "expected": 32,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "見出し",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "見出し",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "x",
+    "expected": 1111,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "y",
+    "expected": 32,
+    "actual": 56,
+    "reason": "position"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "width",
+    "expected": 89,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "height",
+    "expected": 36,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "radius",
+    "expected": 4,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "fill",
+    "expected": "#0B5FA5",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "size",
+    "expected": 14,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "color",
+    "expected": "#FFFFFF",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "新規作成ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "y",
+    "expected": 92,
+    "actual": 96,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "width",
+    "expected": 28,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "right",
+    "expected": 108,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "検索欄のラベル",
+    "field": "color",
+    "expected": "#3E4C59",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "検索欄",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄",
+    "field": "y",
+    "expected": 116,
+    "actual": 136,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄",
+    "field": "width",
+    "expected": 320,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "検索欄",
+    "field": "height",
+    "expected": 36,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "検索欄",
+    "field": "right",
+    "expected": 400,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "検索欄",
+    "field": "radius",
+    "expected": 4,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "検索欄",
+    "field": "fill",
+    "expected": "#FFFFFF",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "検索欄",
+    "field": "stroke_width",
+    "expected": 1,
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "検索欄",
+    "field": "stroke",
+    "expected": "#CBD2D9",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "件数",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "件数",
+    "field": "y",
+    "expected": 168,
+    "actual": 136,
+    "reason": "position"
+   },
+   {
+    "id": "件数",
+    "field": "width",
+    "expected": 29,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "件数",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "件数",
+    "field": "right",
+    "expected": 109,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "件数",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "件数",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "件数",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "件数",
+    "field": "color",
+    "expected": "#52606D",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "表",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "表",
+    "field": "y",
+    "expected": 194,
+    "actual": 176,
+    "reason": "position"
+   },
+   {
+    "id": "表",
+    "field": "height",
+    "expected": 480,
+    "actual": 600,
+    "reason": "size"
+   },
+   {
+    "id": "表",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "表",
+    "field": "fill",
+    "expected": "#FFFFFF",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "表",
+    "field": "stroke_width",
+    "expected": 1,
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "表",
+    "field": "stroke",
+    "expected": "#D9E2EC",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "表の見出し行",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "表の見出し行",
+    "field": "y",
+    "expected": 194,
+    "actual": 176,
+    "reason": "position"
+   },
+   {
+    "id": "表の見出し行",
+    "field": "height",
+    "expected": 40,
+    "actual": 144,
+    "reason": "size"
+   },
+   {
+    "id": "表の見出し行",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "表の見出し行",
+    "field": "fill",
+    "expected": "#EEF2F6",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "x",
+    "expected": 96,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "y",
+    "expected": 205,
+    "actual": 176,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "width",
+    "expected": 28,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "right",
+    "expected": 124,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（件名）",
+    "field": "color",
+    "expected": "#3E4C59",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "x",
+    "expected": 576,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "y",
+    "expected": 205,
+    "actual": 216,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "width",
+    "expected": 28,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "right",
+    "expected": 604,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（状態）",
+    "field": "color",
+    "expected": "#3E4C59",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "x",
+    "expected": 736,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "y",
+    "expected": 205,
+    "actual": 256,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "width",
+    "expected": 41,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "right",
+    "expected": 777,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（公開日）",
+    "field": "color",
+    "expected": "#3E4C59",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "x",
+    "expected": 936,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "y",
+    "expected": 205,
+    "actual": 296,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "width",
+    "expected": 28,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "right",
+    "expected": 964,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "見出し（操作）",
+    "field": "color",
+    "expected": "#3E4C59",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "1行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の件名",
+    "field": "y",
+    "expected": 246,
+    "actual": 348,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の件名",
+    "field": "right",
+    "expected": 223,
+    "actual": 143,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "y",
+    "expected": 245,
+    "actual": 347,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "1行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "y",
+    "expected": 246,
+    "actual": 348,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "y",
+    "expected": 242,
+    "actual": 344,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "1行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "y",
+    "expected": 242,
+    "actual": 344,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "1行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "1行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の下の線",
+    "field": "y",
+    "expected": 277,
+    "actual": 379,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の件名",
+    "field": "y",
+    "expected": 290,
+    "actual": 392,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の件名",
+    "field": "right",
+    "expected": 524,
+    "actual": 443.55,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "y",
+    "expected": 289,
+    "actual": 391,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "2行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "y",
+    "expected": 290,
+    "actual": 392,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "y",
+    "expected": 286,
+    "actual": 388,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "2行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "y",
+    "expected": 286,
+    "actual": 388,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "2行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "2行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の下の線",
+    "field": "y",
+    "expected": 321,
+    "actual": 423,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の件名",
+    "field": "y",
+    "expected": 334,
+    "actual": 436,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の件名",
+    "field": "right",
+    "expected": 265,
+    "actual": 185,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "y",
+    "expected": 333,
+    "actual": 435,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "3行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "y",
+    "expected": 334,
+    "actual": 436,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "y",
+    "expected": 330,
+    "actual": 432,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "3行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "y",
+    "expected": 330,
+    "actual": 432,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "3行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "3行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の下の線",
+    "field": "y",
+    "expected": 365,
+    "actual": 467,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の件名",
+    "field": "y",
+    "expected": 378,
+    "actual": 480,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の件名",
+    "field": "right",
+    "expected": 223,
+    "actual": 143,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "y",
+    "expected": 377,
+    "actual": 479,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "color",
+    "expected": "#52606D",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "4行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "4行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の公開日",
+    "field": "y",
+    "expected": 378,
+    "actual": 480,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の公開日",
+    "field": "right",
+    "expected": 765,
+    "actual": 685,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "y",
+    "expected": 374,
+    "actual": 476,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "4行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "y",
+    "expected": 374,
+    "actual": 476,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "4行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "4行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の下の線",
+    "field": "y",
+    "expected": 409,
+    "actual": 511,
+    "reason": "position"
+   },
+   {
+    "id": "4行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の件名",
+    "field": "y",
+    "expected": 422,
+    "actual": 524,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の件名",
+    "field": "right",
+    "expected": 195,
+    "actual": 115,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "y",
+    "expected": 421,
+    "actual": 523,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "5行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "y",
+    "expected": 422,
+    "actual": 524,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "y",
+    "expected": 418,
+    "actual": 520,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "5行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "y",
+    "expected": 418,
+    "actual": 520,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "5行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "5行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の下の線",
+    "field": "y",
+    "expected": 453,
+    "actual": 555,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の件名",
+    "field": "y",
+    "expected": 466,
+    "actual": 568,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の件名",
+    "field": "width",
+    "expected": 211,
+    "actual": 209.61,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の件名",
+    "field": "right",
+    "expected": 307,
+    "actual": 225.61,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "y",
+    "expected": 465,
+    "actual": 567,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "6行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "y",
+    "expected": 466,
+    "actual": 568,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "y",
+    "expected": 462,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "6行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "y",
+    "expected": 462,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "6行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "6行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の下の線",
+    "field": "y",
+    "expected": 497,
+    "actual": 599,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の件名",
+    "field": "y",
+    "expected": 510,
+    "actual": 612,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の件名",
+    "field": "right",
+    "expected": 167,
+    "actual": 87,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "y",
+    "expected": 509,
+    "actual": 611,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "7行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "y",
+    "expected": 510,
+    "actual": 612,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "y",
+    "expected": 506,
+    "actual": 608,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "7行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "y",
+    "expected": 506,
+    "actual": 608,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "7行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "7行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の下の線",
+    "field": "y",
+    "expected": 541,
+    "actual": 643,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の件名",
+    "field": "y",
+    "expected": 554,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の件名",
+    "field": "right",
+    "expected": 223,
+    "actual": 142.31,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "y",
+    "expected": 553,
+    "actual": 655,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "color",
+    "expected": "#52606D",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "8行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "8行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の公開日",
+    "field": "y",
+    "expected": 554,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の公開日",
+    "field": "right",
+    "expected": 765,
+    "actual": 685,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "y",
+    "expected": 550,
+    "actual": 652,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "8行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "y",
+    "expected": 550,
+    "actual": 652,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "8行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "8行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の下の線",
+    "field": "y",
+    "expected": 585,
+    "actual": 687,
+    "reason": "position"
+   },
+   {
+    "id": "8行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の件名",
+    "field": "y",
+    "expected": 598,
+    "actual": 700,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の件名",
+    "field": "right",
+    "expected": 251,
+    "actual": 170.17,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "y",
+    "expected": 597,
+    "actual": 699,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "9行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "y",
+    "expected": 598,
+    "actual": 700,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "y",
+    "expected": 594,
+    "actual": 696,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "9行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "y",
+    "expected": 594,
+    "actual": 696,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "9行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "9行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の下の線",
+    "field": "y",
+    "expected": 629,
+    "actual": 731,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の件名",
+    "field": "x",
+    "expected": 96,
+    "actual": 16,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の件名",
+    "field": "y",
+    "expected": 642,
+    "actual": 744,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の件名",
+    "field": "right",
+    "expected": 279,
+    "actual": 199,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "x",
+    "expected": 576,
+    "actual": 496,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "y",
+    "expected": 641,
+    "actual": 743,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "width",
+    "expected": 58,
+    "actual": 68,
+    "reason": "size"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "right",
+    "expected": 634,
+    "actual": 564,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "size",
+    "expected": 12,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "color",
+    "expected": "#1B6E3A",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "10行目の状態の札",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "x",
+    "expected": 736,
+    "actual": 656,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "y",
+    "expected": 642,
+    "actual": 744,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 740.61,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "x",
+    "expected": 1072,
+    "actual": 980,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "y",
+    "expected": 638,
+    "actual": 740,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "right",
+    "expected": 1124,
+    "actual": 1038,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "10行目の編集ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "x",
+    "expected": 1132,
+    "actual": 1046,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "y",
+    "expected": 638,
+    "actual": 740,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 58,
+    "reason": "size"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "right",
+    "expected": 1184,
+    "actual": 1104,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "color",
+    "expected": "#C81E1E",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "10行目の削除ボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "10行目の下の線",
+    "field": "x",
+    "expected": 80,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の下の線",
+    "field": "y",
+    "expected": 673,
+    "actual": 775,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の下の線",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "x",
+    "expected": 1045,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "y",
+    "expected": 690,
+    "actual": 792,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "前へボタン",
+    "field": "height",
+    "expected": 32,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "前へボタン",
+    "field": "right",
+    "expected": 1097,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "radius",
+    "expected": 4,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "前へボタン",
+    "field": "fill",
+    "expected": "#FFFFFF",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "前へボタン",
+    "field": "stroke_width",
+    "expected": 1,
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "前へボタン",
+    "field": "stroke",
+    "expected": "#CBD2D9",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "前へボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "前へボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "前へボタン",
+    "field": "color",
+    "expected": "#9AA5B1",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "前へボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "ページ表示",
+    "field": "x",
+    "expected": 1109,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "ページ表示",
+    "field": "y",
+    "expected": 697,
+    "actual": 832,
+    "reason": "position"
+   },
+   {
+    "id": "ページ表示",
+    "field": "width",
+    "expected": 27,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "ページ表示",
+    "field": "height",
+    "expected": 18,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "ページ表示",
+    "field": "right",
+    "expected": 1136,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "ページ表示",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "ページ表示",
+    "field": "lineHeight",
+    "expected": 18,
+    "actual": "normal",
+    "reason": "value"
+   },
+   {
+    "id": "ページ表示",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   },
+   {
+    "id": "ページ表示",
+    "field": "color",
+    "expected": "#52606D",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "次へボタン",
+    "field": "x",
+    "expected": 1148,
+    "actual": 0,
+    "reason": "position"
+   },
+   {
+    "id": "次へボタン",
+    "field": "y",
+    "expected": 690,
+    "actual": 872,
+    "reason": "position"
+   },
+   {
+    "id": "次へボタン",
+    "field": "width",
+    "expected": 52,
+    "actual": 1120,
+    "reason": "size"
+   },
+   {
+    "id": "次へボタン",
+    "field": "height",
+    "expected": 32,
+    "actual": 24,
+    "reason": "size"
+   },
+   {
+    "id": "次へボタン",
+    "field": "right",
+    "expected": 1200,
+    "actual": 1120,
+    "reason": "position"
+   },
+   {
+    "id": "次へボタン",
+    "field": "radius",
+    "expected": 4,
+    "actual": 0,
+    "reason": "size"
+   },
+   {
+    "id": "次へボタン",
+    "field": "fill",
+    "expected": "#FFFFFF",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "次へボタン",
+    "field": "stroke_width",
+    "expected": 1,
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "次へボタン",
+    "field": "stroke",
+    "expected": "#CBD2D9",
+    "actual": "なし",
+    "reason": "missing-value"
+   },
+   {
+    "id": "次へボタン",
+    "field": "size",
+    "expected": 13,
+    "actual": 16,
+    "reason": "value"
+   },
+   {
+    "id": "次へボタン",
+    "field": "weight",
+    "expected": 600,
+    "actual": 400,
+    "reason": "value"
+   },
+   {
+    "id": "次へボタン",
+    "field": "color",
+    "expected": "#1F2933",
+    "actual": "#000000",
+    "reason": "color"
+   },
+   {
+    "id": "次へボタン",
+    "field": "fontId",
+    "expected": "gfont-noto-sans-jp",
+    "actual": "Times",
+    "reason": "value"
+   }
+  ]
+ },
+ "escaped": {
+  "parts": 75,
+  "missingParts": 0,
+  "extraElements": 576,
+  "coveredParts": 74,
+  "covered": [
+   "見出し",
+   "新規作成ボタン",
+   "検索欄のラベル",
+   "検索欄",
+   "件数",
+   "表",
+   "表の見出し行",
+   "見出し（件名）",
+   "見出し（状態）",
+   "見出し（公開日）",
+   "見出し（操作）",
+   "1行目の件名",
+   "1行目の状態の札",
+   "1行目の公開日",
+   "1行目の編集ボタン",
+   "1行目の削除ボタン",
+   "1行目の下の線",
+   "2行目の件名",
+   "2行目の状態の札",
+   "2行目の公開日",
+   "2行目の編集ボタン",
+   "2行目の削除ボタン",
+   "2行目の下の線",
+   "3行目の件名",
+   "3行目の状態の札",
+   "3行目の公開日",
+   "3行目の編集ボタン",
+   "3行目の削除ボタン",
+   "3行目の下の線",
+   "4行目の件名",
+   "4行目の状態の札",
+   "4行目の公開日",
+   "4行目の編集ボタン",
+   "4行目の削除ボタン",
+   "4行目の下の線",
+   "5行目の件名",
+   "5行目の状態の札",
+   "5行目の公開日",
+   "5行目の編集ボタン",
+   "5行目の削除ボタン",
+   "5行目の下の線",
+   "6行目の件名",
+   "6行目の状態の札",
+   "6行目の公開日",
+   "6行目の編集ボタン",
+   "6行目の削除ボタン",
+   "6行目の下の線",
+   "7行目の件名",
+   "7行目の状態の札",
+   "7行目の公開日",
+   "7行目の編集ボタン",
+   "7行目の削除ボタン",
+   "7行目の下の線",
+   "8行目の件名",
+   "8行目の状態の札",
+   "8行目の公開日",
+   "8行目の編集ボタン",
+   "8行目の削除ボタン",
+   "8行目の下の線",
+   "9行目の件名",
+   "9行目の状態の札",
+   "9行目の公開日",
+   "9行目の編集ボタン",
+   "9行目の削除ボタン",
+   "9行目の下の線",
+   "10行目の件名",
+   "10行目の状態の札",
+   "10行目の公開日",
+   "10行目の編集ボタン",
+   "10行目の削除ボタン",
+   "10行目の下の線",
+   "前へボタン",
+   "ページ表示",
+   "次へボタン"
+  ],
+  "differences": 23,
+  "byField": {
+   "width": 11,
+   "right": 10,
+   "x": 2
+  },
+  "artboard": {
+   "width": 1280,
+   "height": 722
+  },
+  "fonts": [
+   {
+    "family": "Hiragino Kaku Gothic ProN",
+    "webFont": false
+   }
+  ],
+  "diffs": [
+   {
+    "id": "件数",
+    "field": "width",
+    "expected": 29,
+    "actual": 31.09,
+    "reason": "size"
+   },
+   {
+    "id": "件数",
+    "field": "right",
+    "expected": 109,
+    "actual": 111.09,
+    "reason": "position"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "1行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "2行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "3行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "5行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "6行目の件名",
+    "field": "width",
+    "expected": 211,
+    "actual": 209.61,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "6行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "7行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "9行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "width",
+    "expected": 73,
+    "actual": 84.61,
+    "reason": "size"
+   },
+   {
+    "id": "10行目の公開日",
+    "field": "right",
+    "expected": 809,
+    "actual": 821.61,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "x",
+    "expected": 1045,
+    "actual": 1037.09,
+    "reason": "position"
+   },
+   {
+    "id": "前へボタン",
+    "field": "right",
+    "expected": 1097,
+    "actual": 1090.09,
+    "reason": "position"
+   },
+   {
+    "id": "ページ表示",
+    "field": "x",
+    "expected": 1109,
+    "actual": 1102.09,
+    "reason": "position"
+   },
+   {
+    "id": "ページ表示",
+    "field": "width",
+    "expected": 27,
+    "actual": 32.91,
+    "reason": "size"
+   }
+  ]
+ },
+ "escaped-font": {
+  "parts": 75,
+  "missingParts": 0,
+  "extraElements": 576,
+  "coveredParts": 74,
+  "covered": [
+   "見出し",
+   "新規作成ボタン",
+   "検索欄のラベル",
+   "検索欄",
+   "件数",
+   "表",
+   "表の見出し行",
+   "見出し（件名）",
+   "見出し（状態）",
+   "見出し（公開日）",
+   "見出し（操作）",
+   "1行目の件名",
+   "1行目の状態の札",
+   "1行目の公開日",
+   "1行目の編集ボタン",
+   "1行目の削除ボタン",
+   "1行目の下の線",
+   "2行目の件名",
+   "2行目の状態の札",
+   "2行目の公開日",
+   "2行目の編集ボタン",
+   "2行目の削除ボタン",
+   "2行目の下の線",
+   "3行目の件名",
+   "3行目の状態の札",
+   "3行目の公開日",
+   "3行目の編集ボタン",
+   "3行目の削除ボタン",
+   "3行目の下の線",
+   "4行目の件名",
+   "4行目の状態の札",
+   "4行目の公開日",
+   "4行目の編集ボタン",
+   "4行目の削除ボタン",
+   "4行目の下の線",
+   "5行目の件名",
+   "5行目の状態の札",
+   "5行目の公開日",
+   "5行目の編集ボタン",
+   "5行目の削除ボタン",
+   "5行目の下の線",
+   "6行目の件名",
+   "6行目の状態の札",
+   "6行目の公開日",
+   "6行目の編集ボタン",
+   "6行目の削除ボタン",
+   "6行目の下の線",
+   "7行目の件名",
+   "7行目の状態の札",
+   "7行目の公開日",
+   "7行目の編集ボタン",
+   "7行目の削除ボタン",
+   "7行目の下の線",
+   "8行目の件名",
+   "8行目の状態の札",
+   "8行目の公開日",
+   "8行目の編集ボタン",
+   "8行目の削除ボタン",
+   "8行目の下の線",
+   "9行目の件名",
+   "9行目の状態の札",
+   "9行目の公開日",
+   "9行目の編集ボタン",
+   "9行目の削除ボタン",
+   "9行目の下の線",
+   "10行目の件名",
+   "10行目の状態の札",
+   "10行目の公開日",
+   "10行目の編集ボタン",
+   "10行目の削除ボタン",
+   "10行目の下の線",
+   "前へボタン",
+   "ページ表示",
+   "次へボタン"
+  ],
+  "differences": 1,
+  "byField": {
+   "x": 1
+  },
+  "artboard": {
+   "width": 1280,
+   "height": 722
+  },
+  "fonts": [
+   {
+    "family": "Noto Sans JP Thin",
+    "webFont": true
+   }
+  ],
+  "diffs": [
+   {
+    "id": "前へボタン",
+    "field": "x",
+    "expected": 1045,
+    "actual": 1043.66,
+    "reason": "position"
+   }
+  ]
+ },
+ "tree-only": {
+  "parts": 75,
+  "missingParts": 0,
+  "extraElements": 0,
+  "coveredParts": 3,
+  "covered": [
+   "検索欄のラベル",
+   "件数",
+   "10行目の下の線"
+  ],
+  "differences": 1,
+  "byField": {
+   "x": 1
+  },
+  "artboard": {
+   "width": 1280,
+   "height": 800
+  },
+  "fonts": [
+   {
+    "family": "Noto Sans JP Thin",
+    "webFont": true
+   }
+  ],
+  "diffs": [
+   {
+    "id": "前へボタン",
+    "field": "x",
+    "expected": 1045,
+    "actual": 1043.66,
+    "reason": "position"
+   }
+  ]
+ }
+}

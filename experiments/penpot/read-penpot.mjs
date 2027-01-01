@@ -11,7 +11,7 @@ for (const v of vars) {
   const [key, ...value] = v.split('=');
   code = code.replaceAll(`__${key}__`, value.join('='));
 }
-const prompt = `Penpot の MCP の execute_code を1回だけ呼んでください。code には、次の <code> の中身を、1文字も変えずに渡してください。ほかのことはしないでください。呼んだ後は「済」とだけ答えてください。\n<code>\n${code}</code>`;
+const prompt = `Penpot の MCP の execute_code を1回だけ呼んでください。引数は code だけです（sessionId は付けない）。code には、次の <code> の中身を、1文字も変えずに渡してください。ほかのことはしないでください。呼んだ後は「済」とだけ答えてください。\n<code>\n${code}</code>`;
 const stdout = execFileSync(
   'claude',
   ['-p', prompt, '--model', 'claude-haiku-5-5', '--tools', '', '--setting-sources', 'user', '--permission-mode', 'dontAsk',
@@ -28,6 +28,9 @@ const call = blocks.find((b) => b.type === 'tool_use' && b.name === 'mcp__penpot
 const result = blocks.find((b) => b.type === 'tool_result' && b.tool_use_id === call?.id);
 if (!call || !result || result.is_error) throw new Error(`no result: ${JSON.stringify(result?.content ?? null).slice(0, 500)}`);
 if (call.input.code.trim() !== code.trim()) throw new Error('the model changed the script');
-const text = typeof result.content === 'string' ? result.content : result.content.map((c) => c.text ?? '').join('');
+let text = typeof result.content === 'string' ? result.content : result.content.map((c) => c.text ?? '').join('');
+// Claude Code saves a large tool result to a file and leaves its path in the log.
+const saved = /Full output saved to: (.+)/.exec(text)?.[1];
+if (saved) text = readFileSync(saved.trim(), 'utf8');
 writeFileSync(out, JSON.stringify(JSON.parse(text).result, null, 1) + '\n');
 console.log(`saved ${out} (cost $${events.find((e) => e.type === 'result')?.total_cost_usd?.toFixed(3)})`);
